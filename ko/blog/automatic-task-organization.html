@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ko" data-generated="blurts-content">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>날짜, 유형, 영역, 우선순위별로 정리된 할 일 보기 | Blurts</title>
+<meta name="description" content="따로 분류하는 시간을 들이지 않아도 Blurts가 기록된 할 일을 분류하고 심부름, 대기 항목, 약속, 완료한 일을 묶는 방식을 알아보세요.">
+<link rel="canonical" href="https://blurts.app/ko/blog/automatic-task-organization.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Blurts">
+<meta property="og:title" content="날짜, 유형, 영역, 우선순위별로 정리된 할 일 보기 | Blurts">
+<meta property="og:description" content="따로 분류하는 시간을 들이지 않아도 Blurts가 기록된 할 일을 분류하고 심부름, 대기 항목, 약속, 완료한 일을 묶는 방식을 알아보세요.">
+<meta property="og:url" content="https://blurts.app/ko/blog/automatic-task-organization.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="날짜, 유형, 영역, 우선순위별로 정리된 할 일 보기 | Blurts">
+<meta name="twitter:description" content="따로 분류하는 시간을 들이지 않아도 Blurts가 기록된 할 일을 분류하고 심부름, 대기 항목, 약속, 완료한 일을 묶는 방식을 알아보세요.">
+<link rel="icon" type="image/svg+xml" href="/assets/blurts-mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&amp;family=Instrument+Sans:ital,wght@0,400..700;1,400..700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/tokens.css">
+<link rel="stylesheet" href="/css/content.css?v=daaee5ce32">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9QP1NHP4F2">
+</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-9QP1NHP4F2');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "날짜, 유형, 영역, 우선순위별로 정리된 할 일 보기", "description": "따로 분류하는 시간을 들이지 않아도 Blurts가 기록된 할 일을 분류하고 심부름, 대기 항목, 약속, 완료한 일을 묶는 방식을 알아보세요.", "datePublished": "2026-11-09T12:00:00-05:00", "dateModified": "2026-11-09T12:00:00-05:00", "mainEntityOfPage": "https://blurts.app/ko/blog/automatic-task-organization.html", "author": {"@type": "Organization", "name": "Blurts 팀", "url": "https://blurts.app/ko/"}, "publisher": {"@type": "Organization", "name": "Blurts", "url": "https://blurts.app/ko/"}, "inLanguage": "ko", "articleSection": "기능 안내"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://blurts.app/ko/"}, {"@type": "ListItem", "position": 2, "name": "블로그", "item": "https://blurts.app/ko/blog/"}, {"@type": "ListItem", "position": 3, "name": "날짜, 유형, 영역, 우선순위별로 정리된 할 일 보기", "item": "https://blurts.app/ko/blog/automatic-task-organization.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "할 일 영역을 직접 만들 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "검토한 편집기에서 제공하는 영역은 Business, Health, Work, Family예요. 이 안내서는 임의의 사용자 지정 영역을 만들 수 있다고 설명하지 않아요."}}, {"@type": "Question", "name": "Routine 할 일은 자동으로 반복되나요?", "acceptedAnswer": {"@type": "Answer", "text": "검토한 구현에서는 반복 할 일을 생성하는 동작이 확인되지 않았어요. Routine은 분류예요."}}, {"@type": "Question", "name": "“While you’re out”이 가끔만 보이는 이유는 무엇인가요?", "acceptedAnswer": {"@type": "Answer", "text": "같은 날짜 그룹에 심부름이 여러 개 있으면 함께 묶어요. 심부름이 하나뿐이면 일반 목록에 그대로 표시될 수 있어요."}}]}</script>
+<!-- i18n-head:start --><link rel="alternate" hreflang="en" href="https://blurts.app/blog/automatic-task-organization.html"><link rel="alternate" hreflang="es" href="https://blurts.app/es/blog/automatic-task-organization.html"><link rel="alternate" hreflang="de" href="https://blurts.app/de/blog/automatic-task-organization.html"><link rel="alternate" hreflang="ko" href="https://blurts.app/ko/blog/automatic-task-organization.html"><link rel="alternate" hreflang="ja" href="https://blurts.app/ja/blog/automatic-task-organization.html"><link rel="alternate" hreflang="ru" href="https://blurts.app/ru/blog/automatic-task-organization.html"><link rel="alternate" hreflang="fr" href="https://blurts.app/fr/blog/automatic-task-organization.html"><link rel="alternate" hreflang="pt-BR" href="https://blurts.app/pt-BR/blog/automatic-task-organization.html"><link rel="alternate" hreflang="x-default" href="https://blurts.app/blog/automatic-task-organization.html"><meta property="og:locale" content="ko_KR"><link rel="stylesheet" href="/css/i18n.css?v=84b7d42a3a"><script>window.BLURTS_LANGUAGE="ko";window.BLURTS_STRINGS={"Get Blurts for {platform}": "{platform}용 Blurts 다운로드", "Also on {platform}.": "{platform}에서도 이용할 수 있어요.", "Session ID: {id}": "세션 ID: {id}", "Authorization Failed": "인증 실패", "Something went wrong during authorization.": "인증 중 문제가 발생했습니다.", "Need help?": "도움이 필요하신가요?", "Please close this page and try signing in to Blurts again.": "이 페이지를 닫고 Blurts에 다시 로그인해 주세요.", "Missing Authorization Code": "인증 코드가 없습니다", "We didn't receive an authorization code from Notion.": "Notion에서 인증 코드를 받지 못했습니다.", "What to do:": "해결 방법:", "Close this page and try signing in to Blurts again. If the problem persists, please restart the Blurts app.": "이 페이지를 닫고 Blurts에 다시 로그인해 보세요. 문제가 계속되면 Blurts 앱을 다시 시작해 주세요.", "Authorization Successful!": "인증 완료!", "Opening Blurts app...": "Blurts 앱을 여는 중...", "App didn't open?": "앱이 열리지 않나요?", "If the Blurts app didn't open automatically, please open it manually. You can close this page now.": "Blurts 앱이 자동으로 열리지 않으면 직접 열어주세요. 이제 이 페이지를 닫아도 됩니다.", "Network error. Please try again or email us directly at support@blurts.app": "네트워크 오류입니다. 다시 시도하거나 support@blurts.app으로 직접 이메일을 보내주세요.", "Language": "언어", "Choose your language": "언어 선택", "App screenshots are shown in their original language.": "앱 스크린샷은 원래 언어로 표시됩니다."};
+function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.keys(values||{}).forEach(function(k){text=text.split('{'+k+'}').join(values[k]);});return text;}
+</script><script defer src="/js/i18n.js?v=a052dee056"></script><!-- i18n-head:end --></head>
+<body class="editorial"><!-- i18n-bar:start --><div class="locale-bar"><details class="language-menu"><summary aria-label="언어 선택"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg><span>한국어</span><svg class="language-chevron" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="m3 4.5 3 3 3-3"/></svg></summary><div class="language-options" aria-label="언어"><a href="/blog/automatic-task-organization.html" lang="en" hreflang="en">English</a><a href="/es/blog/automatic-task-organization.html" lang="es" hreflang="es">Español</a><a href="/de/blog/automatic-task-organization.html" lang="de" hreflang="de">Deutsch</a><a href="/ko/blog/automatic-task-organization.html" lang="ko" hreflang="ko" aria-current="true">한국어</a><a href="/ja/blog/automatic-task-organization.html" lang="ja" hreflang="ja">日本語</a><a href="/ru/blog/automatic-task-organization.html" lang="ru" hreflang="ru">Русский</a><a href="/fr/blog/automatic-task-organization.html" lang="fr" hreflang="fr">Français</a><a href="/pt-BR/blog/automatic-task-organization.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></div></details></div><!-- i18n-bar:end -->
+<a class="site-skip" href="#main">본문으로 건너뛰기</a>
+<header class="site-header">
+<nav class="site-nav" aria-label="주요 탐색">
+<a class="site-brand" href="/ko/" aria-label="Blurts 홈">
+<svg viewbox="0 0 48 48" aria-hidden="true">
+<g fill="var(--orange)">
+<rect x="4.5" y="14.5" width="5" height="19" rx="2.5"></rect>
+<rect x="11.5" y="8.5" width="5" height="31" rx="2.5"></rect>
+<rect x="18.5" y="16.5" width="5" height="15" rx="2.5"></rect>
+</g>
+<g fill="currentColor">
+<rect x="28" y="13.5" width="16" height="5" rx="1.1"></rect>
+<rect x="28" y="21.5" width="14" height="5" rx="1.1"></rect>
+<rect x="28" y="29.5" width="12" height="5" rx="1.1"></rect>
+</g>
+</svg>blurts</a>
+<div class="site-links">
+<a href="/ko/features/">기능</a>
+<a href="/ko/compare/">비교</a>
+<a href="/ko/blog/">블로그</a>
+<details class="site-menu">
+<summary>둘러보기<svg class="menu-caret" width="12" height="12" viewbox="0 0 12 12" aria-hidden="true" focusable="false">
+<path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</summary>
+<div class="menu-links"><a href="/ko/use-cases/">활용 사례</a> <a href="/ko/features/#integrations">연동</a> <a href="/ko/blog/#alternatives">대체 앱</a> <a href="/ko/blog/#brain">뇌와 행동</a> <a href="/ko/blog/#guides">실용 가이드</a> <a href="/ko/#how">사용 방법</a> <a href="/ko/#lang">언어</a> <a href="/ko/#price">요금</a> <a href="/ko/#qs">질문</a></div>
+</details>
+</div>
+<a class="site-cta" href="/ko/#start" onclick="gtag(&#x27;event&#x27;,&#x27;click&#x27;,{event_category:&#x27;Nav&#x27;,event_label:&#x27;Get Blurts&#x27;});">Blurts 다운로드</a>
+</nav>
+</header>
+<main id="main" class="content-wrap">
+<div class="breadcrumbs"><a href="/ko/">홈</a> / <a href="/ko/blog/">블로그</a> / 기능 안내</div>
+<article>
+<header class="article-head">
+<span class="eyebrow">기능 안내</span>
+<h1>날짜, 유형, 영역, 우선순위별로 정리된 할 일 보기</h1>
+<p class="intro">따로 분류하는 시간을 들이지 않아도 Blurts가 기록된 할 일을 분류하고 심부름, 대기 항목, 약속, 완료한 일을 묶는 방식을 알아보세요.</p>
+<div class="article-meta"><span>Blurts 팀 작성</span> <time datetime="2026-11-09">2026년 11월 9일</time> <span>읽는 시간 3분</span></div>
+</header>
+<div class="article-layout">
+<div class="article-body">
+<section aria-labelledby="let-the-list-supply-an-initial-structure">
+<h2 id="let-the-list-supply-an-initial-structure">목록이 먼저 틀을 잡도록 하기</h2>
+<p>하나의 녹음에 업무, 심부름, 약속, 기다리고 있는 일이 함께 담길 수 있어요. Blurts는 이 할 일들이 모두 똑같은 줄로 나열되지 않도록 먼저 구조를 잡아줘요. 유형, 영역, 우선순위를 파악한 뒤 날짜와 함께 사용해 할 일 목록을 정리해요.</p>
+<p>분류는 말한 내용을 바탕으로 한 제안이에요. 기록한 내용을 확인하는 수고를 덜어줄 때 유용하지만, 삶을 판단하거나 무엇을 해야 할지 자동으로 결정하는 것은 아니에요. 처음 해석이 잘못되었다면 Edit에서 수정할 수 있어요.</p>
+</section>
+<section aria-labelledby="understand-the-available-fields">
+<h2 id="understand-the-available-fields">사용 가능한 필드 이해하기</h2>
+<p>현재 할 일 유형은 Task, Routine, Waiting On, Appointment, Errand예요. 영역은 Business, Health, Work, Family예요. 우선순위는 낮음, 보통, 높음으로 나뉘어요. 긴급한 정도가 명확하지 않으면 추출 시 기본적으로 보통 우선순위를 사용해요. 이 항목들은 미리 정해진 필드이며, 새 분류를 무제한으로 만드는 사용자 지정 태그 시스템은 아니에요.</p>
+<p>기록한 뒤 목록을 열어 대표적인 항목 몇 개를 살펴보세요. 심부름은 외출 중에 할 행동, 약속은 정해진 일정, 대기 항목은 다른 사람에게 달린 일을 나타내야 해요. 할 일이 여러 영역에 걸친다면, 나중에 확인할 때 가장 찾기 쉬운 분류를 선택하세요.</p>
+<ul>
+<li>Edit에서 Type, Area 또는 Priority를 변경하세요.</li>
+<li>원래 의도한 시점을 나타내는 경우에만 마감일을 남겨두세요.</li>
+<li>Routine은 자동 반복을 보장하는 기능이 아니라 분류로 이해하세요.</li>
+</ul>
+</section>
+<figure class="screenshot">
+<a href="/assets/screenshots/blurts-tasks.png" aria-label="스크린샷 원본 크기로 열기">
+<img src="/assets/screenshots/blurts-tasks.png" alt="Work 할 일 두 개와 This Week 섹션이 있는 Blurts 할 일 목록." width="1206" height="2622" loading="lazy" decoding="async">
+</a>
+<figcaption>이 안내를 위해 추가한 데모 할 일을 사용한 실제 시뮬레이터 스크린샷이에요. 목록의 할 일에 따라 묶이는 방식이 달라져요.<p class="screenshot-language-note">앱 스크린샷은 원래 언어로 표시됩니다.</p></figcaption>
+</figure>
+<section aria-labelledby="how-the-list-changes-shape">
+<h2 id="how-the-list-changes-shape">목록이 달라지는 방식</h2>
+<p>기본 정렬은 우선순위, 시점, 기록한 순서를 차례로 고려해요. 여러 심부름은 “While you’re out” 아래에 묶일 수 있고, 대기 중인 항목은 접힌 섹션에 모여요. 완료한 할 일도 별도의 접힌 섹션이 있어요. 시간이 정해진 약속은 시간을 눈에 띄게 표시해 다른 항목 사이에서도 빠르게 알아볼 수 있어요.</p>
+<p>여러 영역에 걸친 미완료 할 일이 충분히 많아 묶는 것이 도움이 될 때 영역별 제목을 사용해요. 목록이 작으면 각 할 일의 세부 정보에 영역만 표시하고 한 목록으로 유지할 수 있어요. 따라서 다른 기능을 켜지 않았더라도 할 일의 수에 따라 보이는 구조가 달라질 수 있어요.</p>
+</section>
+<section aria-labelledby="try-it-with-a-real-mixed-capture">
+<h2 id="try-it-with-a-real-mixed-capture">여러 종류의 실제 할 일로 시험해 보기</h2>
+<p>문서 관련 후속 작업 하나, 쇼핑 심부름 두 가지, 동료의 답변을 기다리고 있다는 메모를 녹음한다고 생각해 보세요. 할 일이 나타나면 유형과 영역을 살펴보세요. 지금 할 수 있는 일, 외출할 때 처리할 일, 다른 사람의 응답이 필요한 일을 구분할 수 있는 목록이 되면 유용해요.</p>
+<p>대기 항목이 일반 할 일로 해석되었다면 유형을 수정하세요. 모든 일이 똑같이 중요해 보이면 녹음할 때마다 급하다는 말을 덧붙이기보다는 실제 약속과 책임에 따라 우선순위를 설정하세요. 분류는 무엇을 할지 결정하기 위한 출발점이며, 그 결정을 대신하지 않아요.</p>
+</section>
+<section aria-labelledby="avoid-reading-extra-automation-into-the-labels">
+<h2 id="avoid-reading-extra-automation-into-the-labels">분류에 추가 자동화 기능이 있다고 오해하지 않기</h2>
+<p>Appointment 분류가 달력 일정을 만드는 것은 아니에요. Routine 분류가 끝없이 반복되는 할 일을 만드는 것도 아니고요. Waiting On은 언급한 사람에게 메시지를 보내지 않아요. 이 필드들은 목록이 더 유용하게 표시되도록 할 일의 성격을 나타내요.</p>
+<p>표시 범위를 좁히고 싶으면 Lens로 기존 영역을 필터링하거나 정렬 순서를 바꾸세요. 기본 할 일은 옮기지 않고 보이는 내용만 바뀌어요. 항목이 사라진 것 같다면 다시 녹음하기 전에 접힌 섹션, 현재 Lens 설정, 보관함을 확인하세요.</p>
+</section>
+<section class="faq" aria-labelledby="questions">
+<h2 id="questions">자주 묻는 질문</h2>
+<h3>할 일 영역을 직접 만들 수 있나요?</h3>
+<p>검토한 편집기에서 제공하는 영역은 Business, Health, Work, Family예요. 이 안내서는 임의의 사용자 지정 영역을 만들 수 있다고 설명하지 않아요.</p>
+<h3>Routine 할 일은 자동으로 반복되나요?</h3>
+<p>검토한 구현에서는 반복 할 일을 생성하는 동작이 확인되지 않았어요. Routine은 분류예요.</p>
+<h3>“While you’re out”이 가끔만 보이는 이유는 무엇인가요?</h3>
+<p>같은 날짜 그룹에 심부름이 여러 개 있으면 함께 묶어요. 심부름이 하나뿐이면 일반 목록에 그대로 표시될 수 있어요.</p>
+</section>
+<div class="article-cta">
+<h2>지금 떠오른 생각 하나로 시작해 보세요.</h2>
+<p>실제로 해야 하는 일 하나로 시작하세요. 결과를 확인하고 이 흐름이 일상에 맞는지 판단해 보세요.</p>
+<a href="/ko/#start">Blurts 다운로드</a>
+</div>
+</div>
+<aside class="article-toc" aria-label="이 페이지에서">
+<strong>이 페이지에서</strong>
+<ol>
+<li><a href="#let-the-list-supply-an-initial-structure">목록이 먼저 틀을 잡도록 하기</a></li>
+<li><a href="#understand-the-available-fields">사용 가능한 필드 이해하기</a></li>
+<li><a href="#how-the-list-changes-shape">목록이 달라지는 방식</a></li>
+<li><a href="#try-it-with-a-real-mixed-capture">여러 종류의 실제 할 일로 시험해 보기</a></li>
+<li><a href="#avoid-reading-extra-automation-into-the-labels">분류에 추가 자동화 기능이 있다고 오해하지 않기</a></li>
+<li><a href="#questions">자주 묻는 질문</a></li>
+</ol>
+</aside>
+</div>
+</article>
+<section class="related">
+<h2>더 알아보기</h2>
+<div class="card-grid">
+<article class="editorial-card">
+<span class="card-kicker">기능 안내</span>
+<h3><a href="/ko/blog/voice-to-tasks.html">Blurts로 말로 쏟아낸 생각을 할 일로 바꾸기</a></h3>
+<p>짧은 녹음 하나로 여러 가지 할 일을 담고, Blurts에서 유용한 세부 정보와 함께 깔끔하게 정리된 할 일을 확인하세요. 사용 흐름과 한계를 알아보세요.</p>
+<a class="read-link" href="/ko/blog/voice-to-tasks.html" aria-label="「Blurts로 말로 쏟아낸 생각을 할 일로 바꾸기」 읽기">가이드 읽기 →</a>
+</article>
+<article class="editorial-card">
+<span class="card-kicker">기능 안내</span>
+<h3><a href="/ko/blog/lens-task-filters.html">Lens로 Blurts 할 일 목록에서 필요한 일에 집중하기</a></h3>
+<p>기본 할 일을 옮기지 않고도 Blurts의 할 일을 영역별로 필터링하고, 우선순위순과 시간순을 전환하며, 대기 항목을 표시할 수 있어요.</p>
+<a class="read-link" href="/ko/blog/lens-task-filters.html" aria-label="「Lens로 Blurts 할 일 목록에서 필요한 일에 집중하기」 읽기">가이드 읽기 →</a>
+</article>
+</div>
+</section>
+</main>
+<footer class="discovery-footer" aria-label="Blurts 알아보기">
+<div class="footer-columns">
+<div class="footer-column">
+<h2>비교</h2>
+<ul>
+<li><a href="/ko/blog/blurts-vs-todoist.html">Todoist와 비교</a></li>
+<li><a href="/ko/blog/blurts-vs-ticktick.html">TickTick과 비교</a></li>
+<li><a href="/ko/blog/blurts-vs-apple-reminders.html">Apple Reminders와 비교</a></li>
+<li><a href="/ko/blog/blurts-vs-google-tasks.html">Google Tasks와 비교</a></li>
+<li><a href="/ko/blog/blurts-vs-microsoft-to-do.html">Microsoft To Do와 비교</a></li>
+<li><a href="/ko/blog/blurts-vs-notion.html">Notion과 비교</a></li>
+<li><a href="/ko/blog/blurts-vs-otter.html">Otter와 비교</a></li>
+</ul>
+</div>
+<div class="footer-column">
+<h2>기능</h2>
+<ul>
+<li><a href="/ko/features/">Blurts 전체 기능</a></li>
+<li><a href="/ko/blog/voice-to-tasks.html">음성 기록</a></li>
+<li><a href="/ko/blog/multilingual-task-capture.html">다국어 기록</a></li>
+<li><a href="/ko/blog/live-transcription.html">실시간 받아쓰기 미리보기</a></li>
+<li><a href="/ko/blog/natural-language-due-dates.html">마감 날짜와 시간</a></li>
+<li><a href="/ko/blog/automatic-task-organization.html">할 일 정리</a></li>
+<li><a href="/ko/blog/lens-task-filters.html">Lens 필터 및 정렬</a></li>
+<li><a href="/ko/blog/edit-complete-tasks.html">할 일 수정 및 완료</a></li>
+<li><a href="/ko/blog/sign-in-with-apple.html">Apple 로그인</a></li>
+</ul>
+</div>
+<div class="footer-column">
+<h2>연동</h2>
+<ul>
+<li><a href="/ko/blog/notion-integration.html">Notion 연동</a></li>
+<li><a href="/ko/blog/google-tasks-integration.html">Google Tasks 연동</a></li>
+<li><a href="/ko/blog/microsoft-planner-integration.html">Microsoft Planner 연동</a></li>
+</ul>
+</div>
+<div class="footer-column">
+<h2>활용 사례 및 가이드</h2>
+<ul>
+<li><a href="/ko/use-cases/">나에게 맞는 흐름 찾기</a></li>
+<li><a href="/ko/blog/#alternatives">대체 앱</a></li>
+<li><a href="/ko/blog/#brain">뇌와 행동</a></li>
+<li><a href="/ko/blog/how-to-break-down-tasks-adhd-executive-dysfunction.html">막막한 할 일을 잘게 나누기</a></li>
+<li><a href="/ko/blog/how-to-build-a-neurodivergent-friendly-productivity-system.html">실제로 쓸 수 있는 할 일 시스템 만들기</a></li>
+<li><a href="/ko/blog/how-to-capture-tasks-before-you-forget-them.html">잊기 전에 기록하기</a></li>
+<li><a href="/ko/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html">마지막 단계 끝내기</a></li>
+<li><a href="/ko/blog/how-to-stay-focused-on-tasks-neurodivergent.html">할 일에 다시 집중하기</a></li>
+</ul>
+</div>
+</div>
+<div class="footer-base"><span>© 2026 Blurts · 두서없이 말해도, 정리는 깔끔하게.</span> <span> <a href="/ko/privacy.html">개인정보 처리방침</a> · <a href="mailto:support@blurts.app">지원</a> </span></div>
+</footer>
+</body>
+</html>

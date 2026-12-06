@@ -1,0 +1,781 @@
+[
+  {
+    "slug": "why-your-brain-chooses-easy-tasks",
+    "title": "Why your brain chooses easy tasks when important work is waiting",
+    "description": "Why clearing small tasks can feel more appealing than starting important work, what experiments actually show, and a practical way to test a different order.",
+    "category": "Brain & behavior",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "cta": false,
+    "sourceNote": "Research checked December 5, 2026. Laboratory choices illuminate possible mechanisms; the everyday examples and experiments below are practical applications, not findings from those studies.",
+    "sections": [
+      {
+        "heading": "The inbox is empty. The important document is still blank.",
+        "paragraphs": [
+          "You sit down to write a proposal. Before starting, you answer a short message, rename a file, clear three notifications, and reorganize a folder. Each action is useful. An hour later, the proposal remains untouched, and you have a convincing collection of completed things to show for the morning.",
+          "The puzzle is not that you failed to understand the proposal's importance. You may understand it perfectly. The smaller jobs offer a visible entrance and a recognizable finish. The proposal asks you to decide what to say, tolerate an imperfect draft, and work for a while before anything looks complete. Compare the choices at the point of starting, and their appeal looks less mysterious."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Effort and importance are different properties",
+        "paragraphs": [
+          "In six experiments, [Kool and colleagues studied choices between tasks with different cognitive demands](https://pmc.ncbi.nlm.nih.gov/articles/PMC2970648/). Participants often favored the less demanding option. These were controlled information-processing tasks, not employees deciding which company project mattered most. The result supports the idea that mental effort can influence choice; it does not establish that every delayed project is an attempt to avoid effort.",
+          "For your own list, distinguish value from entry cost. A short reply may have low value but require almost no preparation. An important document may require finding a source, choosing a structure, and deciding whose feedback to request. Calling both items tasks hides this difference. One is ready to execute; the other still contains several decisions."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Getting something off the list can become its own goal",
+        "paragraphs": [
+          "A different set of experiments gives a useful warning about apparent efficiency. [Rosenbaum, Gong, and Potts asked university students to carry one of two buckets](https://journals.sagepub.com/doi/10.1177/0956797614532657). Many chose the bucket closer to their starting position, even when that meant carrying it farther. The authors called this pre-crastination and proposed that completing a subgoal quickly could reduce a mental burden. The bucket experiments do not prove why you answer email first, but they show that getting started sooner and minimizing total work need not be the same choice.",
+          "That distinction matters when you judge a day by the number of checkmarks. Twenty tiny completions and one useful proposal are different outcomes, not interchangeable units of productivity. You can enjoy the small completions while still asking whether they displaced something you had intended to advance."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Make the important task easier to enter",
+        "paragraphs": [
+          "Try changing the first action rather than demanding more determination. Replace 'work on proposal' with 'open the previous proposal and write three headings for this client.' You have not made the whole project easy. You have made its entrance visible. Give that action a small, realistic space in the day before you begin an open-ended clearing session.",
+          "A useful starting action produces material the project needs. Choosing a font, organizing every reference, or installing a new planning tool may feel like preparation without moving the proposal forward. Ask what will exist afterward: three headings, one rough paragraph, a comparison table, or one question sent to the person who can answer it. Choose that output deliberately."
+        ],
+        "bullets": [
+          "Identify one important outcome for the next work period.",
+          "Name the first action that creates a useful piece of that outcome.",
+          "Reserve a short block for it, then handle small tasks in a separate batch.",
+          "At the end, record what changed in the important work, not just how many items you closed."
+        ]
+      },
+      {
+        "heading": "Compare two ordinary mornings",
+        "paragraphs": [
+          "On one morning, follow your usual order. On another comparable morning, begin with the concrete action you chose. Keep the work block modest enough to fit your real responsibilities. Note the start delay, the output you produced, and whether the small tasks still received adequate attention. This is a personal workflow experiment, not a test of your character or a replication of the research.",
+          "Sometimes the easy task really should come first: it may unblock a colleague, prevent a missed pickup, or fit the only available minute. The question is whether you chose it for that consequence or because it offered the quickest finish. If an important task repeatedly cannot enter your schedule, examine its scope, dependencies, and actual priority before assuming you simply need to try harder."
+        ],
+        "bullets": []
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Are small tasks always a form of procrastination?",
+        "a": "No. Small tasks can be important, time-sensitive, or necessary preparation. The useful question is what they displace and whether that trade matches your priorities."
+      },
+      {
+        "q": "Should I always do the hardest task first?",
+        "a": "No universal order follows from these studies. Try giving important work a clear first action and a protected opportunity, then judge the result in your own circumstances."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Kool et al. (2010): Cognitive demand and task choice",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2970648/"
+      },
+      {
+        "label": "Rosenbaum et al. (2014): Pre-crastination experiments",
+        "url": "https://journals.sagepub.com/doi/10.1177/0956797614532657"
+      }
+    ]
+  },
+  {
+    "slug": "why-your-brain-likes-tasks-at-night",
+    "title": "Why your brain suddenly likes tasks at night",
+    "description": "An evening burst of motivation can involve body-clock timing, fewer interruptions, or both. Learn how to distinguish them without sacrificing sleep.",
+    "category": "Brain & behavior",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "cta": false,
+    "sourceNote": "Research checked December 5, 2026. Chronotype and interruption studies test different questions; neither establishes that late-night work is best for everyone.",
+    "sections": [
+      {
+        "heading": "The task did not change, but the evening did",
+        "paragraphs": [
+          "All afternoon, opening the document felt impossible. At nine in the evening, the house is quiet, messages have slowed, and suddenly the same document seems interesting. You begin wondering whether your brain only works after everyone else has gone to bed.",
+          "There are several possibilities worth separating. Your preferred timing may be later. You may finally have uninterrupted space. The work may feel more voluntary once daytime demands stop. Or the appealing evening activity may be imagining tomorrow's project, while the daytime activity involved its difficult details. These are hypotheses to examine, not conclusions you can draw from the clock alone."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Body-clock differences are real, but they are not a personality test",
+        "paragraphs": [
+          "[Facer-Childs, Boiling, and Balanos tested 56 healthy early and late chronotypes](https://pubmed.ncbi.nlm.nih.gov/30357501/) at several times of day. They measured sleepiness, vigilance, executive performance, and grip strength, using more than a casual self-description to characterize sleep timing. Late chronotypes performed worse than early chronotypes on the morning measures. This supports considering timing when comparing performance.",
+          "It does not show that everyone who enjoys a quiet evening has a late chronotype, that midnight is a universal creative peak, or that reducing sleep improves work. The study measured particular tasks in healthy volunteers at specified times. Your evening enthusiasm and your ability to produce careful work are also different things: feeling ready is useful information, but it is not the finished result."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Quiet can look like a change in your brain",
+        "paragraphs": [
+          "In a controlled workplace-style experiment, [Mark, Gudith, and Klocke studied interrupted work](https://www.ics.uci.edu/~gmark/chi08-mark.pdf). Participants sometimes compensated by working faster, while reporting more stress, frustration, effort, and time pressure. That was an interruption experiment, not a comparison of morning and evening work. It nevertheless gives a reason to examine what your daytime environment demands before assigning the entire difference to your body clock.",
+          "Make a concrete comparison. At two in the afternoon, are you writing while watching messages and expecting a delivery? At nine, are you doing one thing with permission to ignore everything else? If so, the time and the conditions changed together. Calling the result a night-only talent may hide an opportunity to improve the daytime conditions."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Run a timing experiment without borrowing from sleep",
+        "paragraphs": [
+          "For a week, record a few comparable work periods rather than trying to overhaul your schedule. Pick something recognizable, such as drafting a paragraph or reviewing a page, and note when you started, how alert you felt, how often you were interrupted, and what you completed. Include whether the previous night's sleep was typical for you. Keep your usual sleep opportunity intact.",
+          "Then try a daytime block that borrows the conditions of your productive evening: the same materials ready, one defined output, messages closed when feasible, and no requirement to finish the whole project. If it feels easier, quiet or task setup may explain part of the pattern. If later blocks remain more effective under comparable conditions, you have a useful scheduling observation, not a diagnosis."
+        ],
+        "bullets": [
+          "Compare similar work, rather than late-night brainstorming with daytime accounting.",
+          "Track usable output alongside enthusiasm.",
+          "Record interruptions and sleep opportunity so they do not disappear from the comparison.",
+          "Stop the experiment from becoming a reason to extend work into needed rest."
+        ]
+      },
+      {
+        "heading": "Keep the useful evening idea without starting a second workday",
+        "paragraphs": [
+          "When a project suddenly feels possible near bedtime, capture its entrance: the question you want to answer, the first sentence, or the file to open. Leave enough context that tomorrow's version of you can understand the attraction. A note saying 'great new plan' asks you to reconstruct the entire evening insight; 'compare the two onboarding paths using the support tickets' gives you somewhere to begin.",
+          "You can also distinguish a genuine commitment from a pleasant possibility. Write 'consider this approach' when you have not decided to do it. The next day, evaluate whether the idea still deserves time. The aim is to make your schedule responsive to evidence about your own work, while preserving the boundary between having energy for an idea and owing it the rest of your night."
+        ],
+        "bullets": []
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Does late-night motivation prove I am a night owl?",
+        "a": "No. Chronotype concerns patterns of sleep and circadian timing. A quiet environment, fewer demands, and the type of task may also explain evening motivation."
+      },
+      {
+        "q": "Should I stay up whenever I feel productive?",
+        "a": "The studies cited here do not support sacrificing sleep. Capture the useful idea and compare work periods that fit within a sustainable schedule."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Facer-Childs et al. (2018): Chronotype and performance in healthy volunteers",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30357501/"
+      },
+      {
+        "label": "Mark et al. (2008): The cost of interrupted work",
+        "url": "https://www.ics.uci.edu/~gmark/chi08-mark.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "why-your-brain-gets-ideas-before-sleep",
+    "title": "Why your brain gets ideas just before you fall asleep",
+    "description": "What sleep-onset creativity studies actually found, why a promising bedtime thought still needs checking, and how to capture it without turning sleep into work.",
+    "category": "Brain & behavior",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "cta": false,
+    "sourceNote": "Research checked December 5, 2026. Sleep-onset findings concern specific laboratory tasks and measured sleep states; they are not instructions to interrupt or restrict sleep.",
+    "sections": [
+      {
+        "heading": "The useful sentence arrives after you close the laptop",
+        "paragraphs": [
+          "You spent the afternoon trying to explain a difficult idea. Nothing sounded right. Later, with the light off and your thoughts becoming less orderly, an unexpected comparison appears. For a moment, the explanation feels obvious. By morning, you remember that you had an idea but not what it was.",
+          "The transition into sleep is interesting to creativity researchers, but the popular version of the story often runs ahead of the evidence. An unusual association, a feeling of insight, a correct solution, and a finished piece of creative work are different outcomes. A bedtime thought can be worth saving without being treated as a revelation that requires you to get back to work."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "What the N1 experiment tested",
+        "paragraphs": [
+          "In [Lacaux and colleagues’ 2021 study](https://pubmed.ncbi.nlm.nih.gov/34878849/), 103 participants encountered a mathematical task with a hidden shortcut. During a rest interval, researchers measured sleep stages. Among participants considered in the post-rest comparison, those who briefly entered the first sleep stage, N1, were more likely to discover the hidden rule than those who remained awake; the advantage was absent in those who reached deeper sleep.",
+          "The task had a specific discoverable rule. It was not a test of writing a novel, making a business decision, or having an interesting thought in bed. Comparing the sleep stages people reached also does not make the headline a personal recipe. The defensible conclusion is narrower: the sleep-onset period was associated with a particular kind of insight under those experimental conditions."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "A second study asked a different creativity question",
+        "paragraphs": [
+          "A [2023 experiment by Haar Horowitz and colleagues](https://www.nature.com/articles/s41598-023-31361-w) used auditory prompts around sleep onset to introduce a theme into dream reports. Participants later completed creative tasks related to that theme. The study found advantages associated with N1 sleep and targeted dream incubation, including responses connecting more distant concepts. This was a controlled protocol with theme-related outcomes, not evidence that every spontaneous dream is useful.",
+          "One possible interpretation is that this transition changes which associations become available. That is an explanatory possibility, not proof that you can identify a special brain state from how an idea feels. Nor do these studies establish that thoughts formed at bedtime are more accurate. An attractive connection still needs to meet the constraints of the problem when you review it."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Preserve a clue, not an entire overnight project",
+        "paragraphs": [
+          "Try a capture method that ends quickly. Keep a small notebook or another familiar, low-effort option nearby. Record the central connection and the question it might answer. For example: “Explain the subscription as a library card: access continues while membership does.” Add “check where the comparison fails” if that is important. Then leave the evaluation for a planned review.",
+          "This is a practical accommodation for an idea that has already arrived, not a method for inducing N1 or repeatedly waking yourself. You do not need to copy the laboratory apparatus, keep dropping objects, or pursue every fragment. If recording thoughts expands into a long planning session, move the planning earlier and make the bedtime note smaller."
+        ],
+        "bullets": [
+          "Capture the idea in one or two sentences.",
+          "Include its intended use so the fragment makes sense tomorrow.",
+          "Mark it as an idea to evaluate, rather than an instruction you must obey.",
+          "Return to resting instead of searching for proof that the idea is brilliant."
+        ]
+      },
+      {
+        "heading": "Check the idea in daylight",
+        "paragraphs": [
+          "For several naturally occurring ideas, compare your first impression with the next-day result. Could you understand the note? Did it produce a useful sentence, alternative, or question? Did it overlook a constraint? You can learn what is worth recording without scoring the quality of your sleep or trying to manufacture a nightly breakthrough.",
+          "Keep generation and verification distinct. A surprising metaphor may help explain a concept but fail as a literal description. A product idea may be original but impossible within the budget. A thought that does not survive review has still served a purpose: you tested it cheaply. The useful habit is giving an unexpected idea a small, retrievable place, while allowing the night to remain a night."
+        ],
+        "bullets": []
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Does feeling drowsy mean I am in N1 sleep?",
+        "a": "Not reliably. The research used measures of sleep state; a subjective feeling cannot establish which stage you reached."
+      },
+      {
+        "q": "Should I interrupt sleep to improve creativity?",
+        "a": "These findings do not justify that recommendation. The practical suggestion here is only to save a naturally occurring idea briefly and review it later."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Lacaux et al. (2021): Sleep onset and hidden-rule insight",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34878849/"
+      },
+      {
+        "label": "Haar Horowitz et al. (2023): Targeted dream incubation and creative performance",
+        "url": "https://www.nature.com/articles/s41598-023-31361-w"
+      }
+    ]
+  },
+  {
+    "slug": "why-your-brain-keeps-unfinished-tasks-in-mind",
+    "title": "Why your brain keeps returning to unfinished tasks",
+    "description": "Unfinished work can intrude on your thoughts, but the famous Zeigarnik explanation needs qualification. Try giving the next step a believable place.",
+    "category": "Brain & behavior",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "cta": false,
+    "sourceNote": "Research checked December 5, 2026. This article distinguishes recall, intrusive thoughts, and task resumption rather than treating them as a single universal Zeigarnik effect.",
+    "sections": [
+      {
+        "heading": "The email follows you into dinner",
+        "paragraphs": [
+          "You close your laptop with one difficult email still unanswered. During dinner, you remember the opening line you have not written. Later, while folding laundry, you wonder whether the recipient is waiting. The email is absent from the room but keeps returning to the conversation in your head.",
+          "Look closely at what remains open in this example. You may need information before you can answer, a decision about what to promise, or time to write a careful response. Those are useful distinctions even before choosing a psychological explanation. The next step should address the particular uncertainty, rather than simply add another reminder that the email exists."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "The Zeigarnik effect is not a universal memory law",
+        "paragraphs": [
+          "The classic Zeigarnik claim concerns better recall for interrupted than completed tasks. A [2025 meta-analysis by Ghibellini and Meier](https://www.nature.com/articles/s41599-025-05000-w) examined research using the interrupted-task paradigm and did not find a general recall advantage that held across conditions. The same analysis found a more consistent tendency to resume interrupted tasks, usually called the Ovsiankina effect. Those are different outcomes.",
+          "That distinction matters for your email. Recalling it during dinner does not guarantee that you will remember it when you have the missing information and time to reply. Plan for that useful moment rather than relying on its occasional return to mind."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "A plan can matter even before the work is finished",
+        "paragraphs": [
+          "In [Masicampo and Baumeister’s experiments](https://pubmed.ncbi.nlm.nih.gov/21688924/), activated unfulfilled goals interfered with unrelated tasks, including reading and solving anagrams. Making specific plans reduced the interference in those studies. The work supports distinguishing an unresolved intention from one with an identified next step. It does not guarantee that writing any list will silence every concern.",
+          "For your email, “deal with this” leaves most of the decisions open. “Tomorrow after the team call, ask Priya for the missing delivery date, then draft the reply” records an action, a dependency, and a place to resume. You have not completed the email. You have made the state of the work more understandable."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Try a small unfinished-work review",
+        "paragraphs": [
+          "Choose one concern that has returned several times today. Write what remains unresolved in plain language. Then separate what you can do from what you are waiting for. If the next move belongs to another person, record the question or response you need, rather than scheduling an action you cannot yet perform.",
+          "Give your own next action a realistic review point. That can be after a particular meeting, during a daily list check, or at a specific time if the timing matters. Avoid an elaborate plan whose first requirement is another planning session. The note should make returning easier, not create a second project called managing the first project."
+        ],
+        "bullets": [
+          "What is unfinished, specifically?",
+          "What is the next action under my control?",
+          "What information or person am I waiting for?",
+          "Where and when will I encounter this note again?"
+        ]
+      },
+      {
+        "heading": "A parked task still needs a place to return",
+        "paragraphs": [
+          "Test the note during your next ordinary break. If the thought returns, ask whether it contains new information. Add a useful detail once; if it is only a repeat, the existing note is still there. Later, actually use the review point you chose. Otherwise you cannot tell whether the problem was the note, an unrealistic plan, or a reminder you never encountered.",
+          "Some concerns need a decision to stop, reduce scope, or renegotiate a commitment. They do not all need completion. You might decide that the optional report no longer serves a purpose, or that a promised answer requires more time. Record that decision and communicate it where necessary. An honest decision is more useful than repeatedly moving a vague task to tomorrow.",
+          "If the concern is an emotionally difficult conversation, a plan may clarify the logistics without resolving the feeling. That is not evidence that you planned incorrectly. Use this experiment for organizing work; do not expect a task list to settle grief, conflict, or every source of worry."
+        ],
+        "bullets": []
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Should I deliberately leave work unfinished to remember it?",
+        "a": "The evidence does not support relying on unfinished status as a dependable reminder. Leave an explicit cue and a next step when you need to return."
+      },
+      {
+        "q": "Does a written plan count as completing the task?",
+        "a": "No. Planning can change how you manage an intention, but the actual obligation remains until it is fulfilled, changed, or deliberately released."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ghibellini and Meier (2025): Meta-analysis of interrupted-task recall and resumption",
+        "url": "https://www.nature.com/articles/s41599-025-05000-w"
+      },
+      {
+        "label": "Masicampo and Baumeister (2011): Plans and unfulfilled goals",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21688924/"
+      }
+    ]
+  },
+  {
+    "slug": "why-your-brain-forgets-why-you-entered-a-room",
+    "title": "Why your brain forgets why you entered a room",
+    "description": "What doorway experiments reveal about memory and event boundaries, why later findings are mixed, and how to carry a useful cue into the next room.",
+    "category": "Brain & behavior",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "cta": false,
+    "sourceNote": "Research checked December 5, 2026. Doorway studies measure particular memory tasks; the everyday examples and cue experiments below are applications, not a diagnosis or a universal doorway effect.",
+    "sections": [
+      {
+        "heading": "You arrive in the kitchen with no idea what you wanted",
+        "paragraphs": [
+          "You leave your desk to fetch something. In the kitchen, you notice a mug, straighten a towel, and stop. You know you came for a reason, but the reason is missing. A moment later, the printer on your desk comes back to mind: you wanted scissors to open the paper package.",
+          "This familiar experience is often called the doorway effect. That label can make the doorway sound like a switch that deletes a thought. A more useful question is what changed between forming the intention and trying to retrieve it. The room changed, but so did the objects in view, the actions you considered, and possibly the thing receiving your attention. A single lapse cannot tell you which change mattered."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "A new room can mark a new event",
+        "paragraphs": [
+          "[Radvansky, Krawietz, and Tamplin tested students moving objects through virtual and real rooms](https://memorylab.nd.edu/assets/258705/radvansky_krawietz_tamplin_2011_qjep_.pdf). Recognition of recently handled objects was sometimes worse after crossing a doorway than after moving within a room. Their interpretation was that a location change can prompt an update to the mental representation of the current event, making information from the previous event less accessible. This was an object-memory experiment, not a direct test of forgetting why you walked into your kitchen.",
+          "For the kitchen trip, compare the cues available in each room. At your desk, the unopened paper package made the need for scissors obvious. In the kitchen, the mug and towel suggest different actions. You can use that concrete difference when designing a reminder, without assuming that the doorway itself is responsible for the lapse."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "The effect does not appear every time researchers look",
+        "paragraphs": [
+          "[McFadyen and colleagues ran four experiments using virtual environments, video, and real movement](https://link.springer.com/article/10.1186/s40359-021-00536-3). They did not find a general doorway-related memory impairment. With an added working-memory task, a boundary affected false alarms to mismatched object probes, rather than consistently reducing correct recognition. Their findings make the simple claim that doorways cause forgetting difficult to defend. The demands of the task and what counts as a memory error matter.",
+          "That uncertainty is useful outside the laboratory. If you lose an intention during a transition, you do not need to settle the scientific explanation before helping yourself remember it. You can change the information available at the destination. Instead of relying on the destination to remind you why you came, take a small cue with you."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Carry the purpose, not just the destination",
+        "paragraphs": [
+          "Before leaving, name the action and its object: scissors for the printer-paper package. That is more informative than kitchen. If the intention must survive several stops, put it in a short note you can actually see when you need it. You might carry the empty package, provided doing so is convenient. The point is to make the purpose available where the action happens.",
+          "Try this on a few ordinary transitions, without turning every trip across the house into a memory test. Compare occasions when you use a specific cue with occasions when you rely on memory alone. Notice whether side tasks intervene. A cue may fail because you never see it, because its wording is vague, or because you have already changed your plan. Those are different problems to adjust for."
+        ],
+        "bullets": [
+          "Choose one intention before you change locations.",
+          "Use a short action-and-object phrase that will still make sense at the destination.",
+          "Keep unrelated stops separate when the intention is easy to lose.",
+          "If you forget, pause and reconstruct the previous activity rather than guessing at random tasks."
+        ]
+      },
+      {
+        "heading": "Returning can provide a clue, but it is not a guaranteed fix",
+        "paragraphs": [
+          "Going back to your desk may expose the package, document, or conversation that originally prompted the trip. Treat that as a chance to encounter a helpful cue, not a rule that returning through a doorway restores the thought. In the Radvansky study, returning to the original room did not produce the expected recognition benefit. What you encounter on returning can matter more to your practical recovery than the trip itself.",
+          "For everyday planning, the useful habit is modest: when an intention needs to travel, give it something to travel with. You are arranging a reminder for a particular situation, not proving that your memory is good or bad."
+        ],
+        "bullets": []
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Does walking through a doorway erase a memory?",
+        "a": "No. The research concerns changes in memory accessibility on specific tasks, and later experiments have not found a consistent general effect. Erasure is an inaccurate description."
+      },
+      {
+        "q": "Should I always return to the previous room?",
+        "a": "Returning may expose a useful cue, but it is not guaranteed to help. Try reconstructing what you were doing and what object or next step that activity required."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Radvansky et al. (2011): Doorways and object recognition",
+        "url": "https://memorylab.nd.edu/assets/258705/radvansky_krawietz_tamplin_2011_qjep_.pdf"
+      },
+      {
+        "label": "McFadyen et al. (2021): Four tests of doorway-related forgetting",
+        "url": "https://link.springer.com/article/10.1186/s40359-021-00536-3"
+      }
+    ]
+  },
+  {
+    "slug": "why-your-brain-avoids-overwhelming-tasks",
+    "title": "Why your brain avoids tasks that feel overwhelming",
+    "description": "How avoiding a task can offer short-term emotional relief, what procrastination studies do and do not show, and a small experiment for finding the real obstacle.",
+    "category": "Brain & behavior",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "cta": false,
+    "sourceNote": "Research checked December 5, 2026. These studies address emotion regulation and procrastination in particular samples. The practical exercise is an everyday planning experiment, not a tested treatment or an explanation for every delay.",
+    "sections": [
+      {
+        "heading": "You open the form, then clean the kitchen",
+        "paragraphs": [
+          "The application matters. You have time to work on it, and the deadline is visible. Yet after reading the first question, you close the tab and begin cleaning. Cleaning offers a clear sequence and a finish. The application asks you to explain your experience, choose what to leave out, and risk being judged. When you leave the tab, the uncomfortable part briefly leaves your attention too.",
+          "That relief is worth noticing. A delay can solve the immediate problem of feeling uncertain or exposed while making the later practical problem harder. This does not make every delay emotional avoidance. You may lack a document, need another person’s decision, or have more work than your available hours can hold. A useful response begins by identifying the obstacle rather than attaching a character judgment to the delay."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Feeling better now can compete with a later goal",
+        "paragraphs": [
+          "In [experiments by Tice, Bratslavsky, and Baumeister](https://www.apa.org/pubs/journals/releases/psp80153.pdf), emotional distress influenced choices involving immediate gratification. In the procrastination experiment, participants could spend time on diversions instead of preparing for a test. Believing that their mood could not change altered the pattern, supporting a role for attempts to improve mood. This was a controlled laboratory situation with an experimentally introduced belief; it does not show that every postponed form, assignment, or conversation has the same cause.",
+          "Applied cautiously, this suggests a better question than “Why am I so lazy?” Ask what becomes easier to feel when you switch away. Is the task boring, ambiguous, embarrassing, or simply too large to picture? Each answer points to a different adjustment. More reminders will not necessarily answer an unclear question, and a smaller checklist will not supply a missing decision."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Emotion skills may help, with limits to the evidence",
+        "paragraphs": [
+          "[Eckert and colleagues studied emotion-regulation skills and procrastination](https://doi.org/10.1016/j.lindif.2016.10.001). Their randomized training study analyzed 83 adults, most of whom were employed. A brief online program was followed by a small reduction in self-reported procrastination compared with a waiting-list group. The study had no long-term follow-up or active comparison program, so it cannot establish durable effects or isolate the training from expectancy effects. It supports investigating how people handle unpleasant task-related feelings, rather than treating time management as the whole explanation.",
+          "You do not have to make the task feel pleasant before taking any action. For a planning experiment, aim for an action small enough to attempt while some discomfort remains. The action should reveal something useful about the job: whether the instructions are clear, which information is missing, or what a rough answer might contain."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Separate the feeling from the next decision",
+        "paragraphs": [
+          "Choose one task you have been avoiding. Write a plain description of what happens when you approach it: “I do not know how detailed the answer should be,” or “I am worried the first draft will look weak.” Then choose a response matched to that obstacle. Ask for an example if the requirement is unclear. Draft three unpolished sentences if the blank page is the obstacle. Request the missing document if you cannot proceed without it.",
+          "Give the attempt a realistic boundary, such as one question or a short work period. At the end, decide what changed. You might have a draft, a precise question, or evidence that the work needs more time than you allowed. Even discovering a genuine dependency is more informative than repeatedly moving an unchanged task to tomorrow."
+        ],
+        "bullets": [
+          "Name the task-related feeling or uncertainty in one sentence.",
+          "Check for a practical blocker before assuming the problem is motivation.",
+          "Choose one action that produces information or a usable piece of work.",
+          "Evaluate the output and the obstacle; do not require the discomfort to disappear."
+        ]
+      },
+      {
+        "heading": "Check whether the task itself needs to change",
+        "paragraphs": [
+          "If the same task remains unworkable after several small attempts, revisit the commitment. Is the requested outcome defined? Does it fit your time and resources? Can someone clarify the standard, share the work, or renegotiate the deadline? A task that genuinely exceeds your capacity will not become feasible because you have found a better way to describe your feelings.",
+          "Use the experiment to distinguish a difficult beginning from an impossible arrangement. That distinction gives you something specific to change: the first action, the missing support, or the commitment itself."
+        ],
+        "bullets": []
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is procrastination always an emotion-regulation problem?",
+        "a": "No. The research supports an emotional route to some delays, not a single explanation. Unclear instructions, competing responsibilities, missing resources, and deliberate reprioritization also matter."
+      },
+      {
+        "q": "Does breaking a task into pieces always solve avoidance?",
+        "a": "No. A smaller action helps only if it addresses the obstacle. If you need information, permission, or less work overall, those conditions need attention too."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Tice et al. (2001): Emotional distress and self-control experiments",
+        "url": "https://www.apa.org/pubs/journals/releases/psp80153.pdf"
+      },
+      {
+        "label": "Eckert et al. (2016): Emotion-regulation training and procrastination",
+        "url": "https://doi.org/10.1016/j.lindif.2016.10.001"
+      }
+    ]
+  },
+  {
+    "slug": "why-your-brain-puts-urgent-tasks-before-important-work",
+    "title": "Why your brain puts urgent tasks before important work",
+    "description": "Why a short deadline can attract attention even when the payoff is smaller, what recent replication adds, and how to compare urgency with real consequences.",
+    "category": "Brain & behavior",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "cta": false,
+    "sourceNote": "Research checked December 5, 2026, including the September 2026 independent urgency-effect replication. Controlled payoff choices and voluntary survey responses do not establish an ideal deadline policy for every workplace.",
+    "sections": [
+      {
+        "heading": "The flashing request wins the afternoon",
+        "paragraphs": [
+          "You planned to finish a proposal that could change next month’s work. Then a request arrives with “before 3 p.m.” in the subject line. You rearrange the afternoon, complete the request, and leave the proposal untouched. Later, you discover that the requested update would have been equally useful tomorrow.",
+          "The short window supplied a ready-made reason to act. The proposal’s importance required you to think about consequences further ahead. Sometimes that trade is correct: a brief response can unblock a team or prevent a real loss. The question is whether the deadline communicates a consequence or merely supplies a more noticeable signal than the work beside it."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Urgency can matter even when it adds no value",
+        "paragraphs": [
+          "[Zhu, Yang, and Hsee tested a mere urgency effect in five experiments](https://doi.org/10.1093/jcr/ucy008). Participants sometimes selected tasks with lower payoffs when those tasks appeared to expire sooner, even after the researchers controlled reasons that could justify choosing them. These were designed choices with comparable, measurable rewards. They show that urgency framing can influence decisions; they do not mean that a real deadline with customers, colleagues, or penalties attached is irrelevant.",
+          "A [2026 independent replication by Mills, Cubitt, and Starmer included 2,374 participants](https://academic.oup.com/jcr/advance-article-abstract/doi/10.1093/jcr/ucag026/8817231). The effect remained across additional controls and a changed setup, although the controls reduced its size. This strengthens the finding within that experimental setting. It still leaves a gap between choosing a laboratory task and deciding how to handle competing obligations whose value is uncertain or shared with other people."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "A deadline changes timing, but not in one predictable direction",
+        "paragraphs": [
+          "Deadlines are also more complicated than “shorter is better.” In a [field experiment by Knowles and colleagues](https://mpra.ub.uni-muenchen.de/109501/1/MPRA_paper_109501.pdf), people were invited to complete a short survey that generated a charitable donation. Response rates were lowest with a one-month deadline and highest with no stated deadline; a one-week deadline was another condition. This was an optional, brief charitable task. It is not evidence that removing deadlines improves complex projects or obligations with genuine cutoff dates.",
+          "For your own work, separate three things: the final external deadline, a useful time to begin, and a checkpoint for reviewing progress. A proposal due Friday may need a first draft Tuesday because feedback takes time. Inventing an urgent label for every step makes it harder to see which dates correspond to an actual dependency."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Compare the consequences before comparing the clocks",
+        "paragraphs": [
+          "When two tasks compete, write one sentence about what happens if each waits. “The supplier cannot ship until I confirm the address” is a concrete consequence. “The message feels old” describes pressure without establishing the same cost. If the deadline is unclear, ask what it supports and when the result will be used. You can make a better choice when those details are explicit.",
+          "Use the answer to choose a sequence that fits the whole situation. A quick confirmation may deserve immediate attention. A cosmetic update may belong after the proposal draft. An important task without a deadline may need a reserved work period because nothing external will force it onto today’s schedule. That reservation is a planning decision, not proof that the work has become urgent."
+        ],
+        "bullets": [
+          "Identify the concrete consequence of delay for each competing task.",
+          "Distinguish a real cutoff from a preference or an attention-grabbing label.",
+          "Include preparation time and other people’s dependencies in the comparison.",
+          "Reserve a realistic first work period for important tasks that lack an external countdown."
+        ]
+      },
+      {
+        "heading": "Audit a week of urgent choices",
+        "paragraphs": [
+          "For several days, record one task you chose mainly because it felt urgent. At the end of the week, ask whether its deadline was genuine, whether you understood the consequence, and what it displaced. Include choices that worked well. The aim is to improve your judgment, not to prove that responding quickly was a mistake.",
+          "If most urgent work is legitimate, the problem may be capacity rather than attention. You may need fewer simultaneous commitments or agreement about what can wait. If urgency repeatedly turns out to be cosmetic, try requiring a consequence before it determines your order. Compare the amount of important work that moves forward, along with whether real obligations are still met."
+        ],
+        "bullets": []
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Should I ignore tasks with short deadlines?",
+        "a": "No. Check the consequence of missing the deadline. The experiments concern urgency that does not justify choosing a lower-value task, not emergencies or commitments with real costs."
+      },
+      {
+        "q": "Is setting an earlier personal deadline always helpful?",
+        "a": "No. A checkpoint can support a plan, but an invented date is not automatically motivating. Use dates that connect to preparation, feedback, or an achievable work period."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Zhu et al. (2018): The mere urgency effect",
+        "url": "https://doi.org/10.1093/jcr/ucy008"
+      },
+      {
+        "label": "Mills et al. (2026): Independent urgency-effect replication",
+        "url": "https://academic.oup.com/jcr/advance-article-abstract/doi/10.1093/jcr/ucag026/8817231"
+      },
+      {
+        "label": "Knowles et al. (2021 manuscript): Deadlines in a charitable-task field experiment",
+        "url": "https://mpra.ub.uni-muenchen.de/109501/1/MPRA_paper_109501.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "why-your-brain-gets-ideas-in-the-shower-or-on-a-walk",
+    "title": "Why your brain gets ideas in the shower or on a walk",
+    "description": "What walking and creative-incubation experiments suggest about fresh ideas, why mind wandering is not a guaranteed solution, and how to test a useful break.",
+    "category": "Brain & behavior",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "cta": false,
+    "sourceNote": "Research checked December 5, 2026. Walking experiments and video-based incubation studies address specific creative tasks. The shower example is an everyday scene, not a claim that the cited experiments tested showering.",
+    "sections": [
+      {
+        "heading": "The idea arrives after you stop staring at the problem",
+        "paragraphs": [
+          "You have rewritten the opening of a presentation six times. Nothing feels clear. Later, while walking to pick up groceries, you think of explaining the whole project through one customer’s morning. The structure suddenly seems obvious. It is easy to conclude that your best thinking happens only when you stop trying.",
+          "That conclusion leaves out useful details. You had already spent time learning the problem. The walk changed the activity and the material in front of you. The new idea still needed testing when you returned. A break can be one part of creative work without being a substitute for understanding the problem or checking whether a promising answer actually works."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Walking can help generate possibilities",
+        "paragraphs": [
+          "[Oppezzo and Schwartz compared walking and sitting in four experiments](https://aaalab.stanford.edu/assets/papers/2014/Give_your_ideas_some_legs.pdf). Adults generated alternative uses for objects and, in another task, creative analogies. Walking helped with this kind of divergent idea generation, including on an indoor treadmill. It did not provide the same benefit on a task requiring one correct word connecting other words. The evidence concerns particular creativity measures, not a general increase in intelligence or proof that walking solves every difficult problem.",
+          "That distinction helps you choose what to do during a break. “What are several ways to explain this?” invites possibilities. “Which calculation is correct?” requires checking constraints and evidence. Your presentation may benefit from both modes, at different moments. Generating a vivid customer story does not tell you whether the numbers in it are accurate."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "The shower study used videos, not showers",
+        "paragraphs": [
+          "In [Irving and colleagues’ research on the shower effect](https://doi.org/10.1037/aca0000516), university students generated unusual object uses, then watched a boring or moderately engaging video. More freely moving thought was associated with producing more ideas in the engaging condition, but not the boring condition. That concerns idea quantity; it does not establish a general improvement in originality. This was not a shower experiment or evidence that deliberately making your mind wander causes better ideas. The authors did not test a complete explanation of the underlying process.",
+          "One possible interpretation is that an activity can leave room for new associations while providing enough structure to keep thought from becoming completely unconstrained. Treat this as a candidate explanation, not a switch you can reliably flip. A walk full of difficult calls, a quiet walk, and a walk spent rehearsing the same worry are different experiences even if the route is identical."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Give the break a question, then leave room for a response",
+        "paragraphs": [
+          "Try the experiment on a problem that needs several possible answers. Before taking a normal break, write the question and your current approach. For example: “How could we explain this change to someone who has only two minutes?” Include one constraint, such as the person’s existing knowledge. This gives you something concrete to return to without requiring you to rehearse it throughout the break.",
+          "Choose an ordinary activity that fits your circumstances: a comfortable walk, a familiar chore, or simply a change of setting. You are testing your own work pattern, so there is no need to imitate a laboratory protocol or assume that another activity is scientifically equivalent to walking. If an idea appears, save enough to reconstruct it once you can conveniently do so. If none appears, let the break remain a break."
+        ],
+        "bullets": [
+          "State the problem before stepping away, including one useful constraint.",
+          "Choose a manageable break that does not require constant problem-solving.",
+          "Record any candidate idea briefly when convenient.",
+          "Return to the original question and evaluate the idea against it."
+        ]
+      },
+      {
+        "heading": "Measure what survives the return to work",
+        "paragraphs": [
+          "After the break, write down the possibilities you can use. Does the customer story make the presentation clearer? Does it omit an important group? Can you turn it into an actual opening paragraph? A thought can feel surprising and still fail the task. Evaluating it is part of the work, not a reason to dismiss the break.",
+          "Across a few comparable tasks, compare a normal break with continuing to work for the same period. Notice useful outputs rather than counting only moments that felt inspired. You may find that breaks help with generating alternatives but offer little help when you need missing information. In that case, the next step is to obtain the information, not wait for a more dramatic flash of insight."
+        ],
+        "bullets": []
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Did researchers prove that showers produce better ideas?",
+        "a": "No. The cited shower-effect study used videos and object-use tasks. Applying it to an actual shower is an interpretation, not a directly tested result."
+      },
+      {
+        "q": "Should I let my mind wander whenever I am stuck?",
+        "a": "Not automatically. A break may suit idea generation, but missing knowledge, an unresolved decision, or an error that needs careful checking can require a different response."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Oppezzo and Schwartz (2014): Walking and creative idea generation",
+        "url": "https://aaalab.stanford.edu/assets/papers/2014/Give_your_ideas_some_legs.pdf"
+      },
+      {
+        "label": "Irving et al. (2022): Creative incubation during moderately engaging activities",
+        "url": "https://doi.org/10.1037/aca0000516"
+      }
+    ]
+  },
+  {
+    "slug": "why-your-brain-struggles-to-return-after-interruptions",
+    "title": "Why your brain struggles to return after interruptions",
+    "description": "How attention residue differs from rebuilding your place in a task, what interruption studies measured, and a practical way to leave yourself a useful restart note.",
+    "category": "Brain & behavior",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "cta": false,
+    "sourceNote": "Research checked December 5, 2026. Studies distinguish performance on the interrupting task from later resumption of the original task. The suggested restart note is a practical adaptation, not a guaranteed recovery time.",
+    "sections": [
+      {
+        "heading": "The call ends, but the paragraph has lost its place",
+        "paragraphs": [
+          "You are halfway through comparing two options when a call arrives. Ten minutes later, you return to the same document. The words are still there, but you cannot remember which assumption you were about to check. You reread the section, open the spreadsheet again, and gradually rebuild the comparison.",
+          "The interruption took ten minutes. Reconstructing your place adds another kind of work. You may also have spent part of the call thinking about the unfinished comparison, or come back still thinking about something the caller said. These experiences can overlap, but they are not identical. Separating them makes it easier to choose a useful response."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Some attention can remain with another task",
+        "paragraphs": [
+          "[Sophie Leroy describes attention residue](https://www.uwb.edu/faculty/sophie-leroy/) as attention remaining with another task instead of fully settling on the current one. An unfinished activity or concern about getting back to it can contribute. This gives a name to the experience of physically attending a conversation while mentally continuing a different piece of work. It does not provide a fixed number of minutes that everyone needs to recover after every interruption.",
+          "The practical distinction is between carrying something forward and retrieving something you left behind. During the call, you might be distracted by the comparison. After the call, you might struggle to recover its next step. A plan for where to resume could be useful in both situations, but evidence for one outcome should not be presented as proof of the other."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Preparation has been tested in different ways",
+        "paragraphs": [
+          "In [Leroy and Glomb’s four studies](https://pubsonline.informs.org/doi/abs/10.1287/orsc.2017.1184), anticipating time pressure when returning to unfinished work made it harder to focus on the interrupting task. Briefly planning the return reduced that interference. The important outcome here was performance on the work that interrupted the original task. Calling the intervention ready-to-resume does not mean this paper established a universal reduction in the time needed to restart the original work.",
+          "[Trafton and colleagues examined resumption more directly](https://gregtrafton.com/papers/preparing.to.resume.pdf). Seventeen Naval Research Laboratory employees performed computer-based resource-allocation and assessment tasks. An eight-second warning before interruption allowed more preparation and initially faster resumption; participants without the warning improved with practice. This small study supports the value of a preparation opportunity in that setting. It does not show that every phone call needs exactly eight seconds of preparation or that a note guarantees the same benefit."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Leave enough information to begin again",
+        "paragraphs": [
+          "For an ordinary interruption that allows a brief pause, try leaving a note at the work itself. Record the current position, the unresolved question, and the next action. For example: “Compared delivery costs through row 18. Check whether option B includes returns. Next: open the supplier’s terms.” This is more useful than “finish comparison,” which merely repeats the name of the unfinished job.",
+          "Keep the note proportionate to the task. You do not need a report describing everything you have done. Preserve the information that would otherwise require reconstruction, and place it where you will encounter it on return. A document comment, a line in your notes, or a marked worksheet can work if you reliably find it. The format matters less than whether the note points to a real next action."
+        ],
+        "bullets": [
+          "Write where you stopped and what remains uncertain.",
+          "Name the next action using the relevant file, object, or question.",
+          "Leave the note beside the work or in the place you normally use to resume it.",
+          "When you return, read the note and check whether the interruption changed the plan."
+        ]
+      },
+      {
+        "heading": "Test the restart, then examine the interruptions",
+        "paragraphs": [
+          "Use this approach during a few comparable work periods. Notice whether you restart without rereading as much, repeat fewer decisions, or stay more present during the interruption. Those observations are more useful than trying to match a famous recovery-time statistic. Include the effort of writing the note: if it becomes elaborate, shorten it until it serves the actual transition.",
+          "A restart habit cannot solve every interruption problem. If colleagues need immediate answers throughout the day, agree on response expectations or a time for nonurgent questions where possible. If the interruptions are necessary, account for them when planning how much work fits. Improving the transition and reducing unnecessary transitions are separate choices; you may need both."
+        ],
+        "bullets": []
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is there a universal recovery time after an interruption?",
+        "a": "No. These studies use different tasks and measures. They do not establish one recovery duration for every person, interruption, or kind of work."
+      },
+      {
+        "q": "Do I need to finish a task before switching?",
+        "a": "Often that is impractical. A brief record of your position and next action is a reasonable experiment when a transition cannot wait for completion."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sophie Leroy: Author’s explanation of attention residue",
+        "url": "https://www.uwb.edu/faculty/sophie-leroy/"
+      },
+      {
+        "label": "Leroy and Glomb (2018): Return plans and attention during interruptions",
+        "url": "https://pubsonline.informs.org/doi/abs/10.1287/orsc.2017.1184"
+      },
+      {
+        "label": "Trafton et al. (2003): Preparing to resume an interrupted task",
+        "url": "https://gregtrafton.com/papers/preparing.to.resume.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "why-writing-tasks-down-helps-your-brain",
+    "title": "Why writing tasks down helps your brain remember what comes next",
+    "description": "How external reminders support future intentions, what a bedtime list study really found, and how to make a note useful when it is time to act.",
+    "category": "Brain & behavior",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "cta": false,
+    "sourceNote": "Research checked December 5, 2026. Reminder experiments and a single-night writing study address different outcomes. The workflow below is a practical application, not a claim that any particular app or writing method was tested.",
+    "sections": [
+      {
+        "heading": "Remembering the errand becomes another errand",
+        "paragraphs": [
+          "You need to return a library book, send a document, and ask someone about Friday. None can happen right now. As you work on something else, you keep repeating the three items so you will not lose them. Then you write them down. The actions remain unfinished, but you have created a place to look instead of relying only on remembering them spontaneously.",
+          "The useful part is not the appearance of a neat list. It is the relationship between the note and a later opportunity to act. A reminder that you will never see, or a note so vague that you cannot interpret it tomorrow, may preserve words without preserving a usable intention. Writing is a starting point; arranging the return matters too."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "A reminder moves part of the job into the environment",
+        "paragraphs": [
+          "Remembering to do something later is often called prospective memory. In [four online experiments involving 1,196 participants, Gilbert studied external reminders](https://samgilbert.net/pubs/Gilbert2015QJEP.pdf) for brief future intentions in a computer task. Participants could reposition items to help remember special actions. Reminders improved performance, and people adjusted their use when memory demands or distraction changed. This was not a comparison of notebooks, voice capture, and task apps, and it does not establish that handwriting is uniquely effective.",
+          "Offloading is a useful description of the arrangement: some information you would otherwise have to retain is now available outside your head. For your library book, the written intention might be paired with the book placed by the bag you will take. For the document, a reminder might appear when you have the file and enough time to send it. These are practical examples of designing the situation around the intended action."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "A bedtime list has a specific, limited research result",
+        "paragraphs": [
+          "In [Scullin and colleagues’ sleep-laboratory study](https://pmc.ncbi.nlm.nih.gov/articles/PMC5758411/), 57 healthy adults aged 18–30 spent five minutes writing either future tasks or recently completed activities. The future-task group fell asleep faster that night. There was no group that did no writing, and the study covered one laboratory night. It therefore cannot show that a nightly list treats insomnia, works for everyone, or is better than every alternative evening routine. It also does not settle exactly why the difference occurred.",
+          "For everyday planning, keep the ambition smaller than those claims. You can test whether a brief note helps you leave tomorrow’s logistics in a place you will revisit. If making a list turns into a lengthy planning session, change the time or scope. Capturing the few actions you need to remember and reorganizing your entire life are different activities."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Write a note that a future version of you can use",
+        "paragraphs": [
+          "Imagine reading your note when the original context has faded. “Friday” may mean a meeting, a deadline, or a question you meant to ask. “Ask Maya whether Friday’s review needs the revised chart” carries the action, the person, and the missing information. You do not need a paragraph, but you do need enough meaning to avoid solving the same puzzle again.",
+          "Next, decide where the note should reappear. A date is useful when the action has a real timing requirement. A list reviewed before leaving home may suit errands. A note beside a draft may suit its next editing step. Choose a review point you already have a reason to visit, and keep the number of capture locations manageable enough that you can find what you saved."
+        ],
+        "bullets": [
+          "Capture the action and the object or person it concerns.",
+          "Add only the context needed to understand it later.",
+          "Choose a realistic cue or review point for the opportunity to act.",
+          "After acting, update or remove the reminder so it no longer competes with current intentions."
+        ]
+      },
+      {
+        "heading": "Test whether the reminder reaches the right moment",
+        "paragraphs": [
+          "For one week, use this approach for a small set of ordinary intentions. When one is missed, inspect the failure precisely. Did you forget to capture it? Did the note remain in a place you did not check? Did you see it when you lacked the necessary file or time? Or did you decide that the action no longer mattered? Each case calls for a different change.",
+          "Judge the system by whether useful actions happen with less repeated checking, not by the length of the list. A growing record of obligations is not automatically a better memory aid. Review what still belongs there, clarify ambiguous entries, and remove commitments that no longer make sense. The aim is a dependable route from intention to action."
+        ],
+        "bullets": []
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is paper better than a digital list?",
+        "a": "The cited reminder experiments do not establish that. Choose a format you can capture into and reliably encounter when the action becomes possible."
+      },
+      {
+        "q": "Does writing a task down guarantee I will do it?",
+        "a": "No. A note can preserve information and provide a cue, but completing the action still requires an opportunity, resources, and a decision to follow through."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Gilbert (2015): External reminders for delayed intentions",
+        "url": "https://samgilbert.net/pubs/Gilbert2015QJEP.pdf"
+      },
+      {
+        "label": "Scullin et al. (2018): Future-task and completed-activity writing before sleep",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5758411/"
+      }
+    ]
+  }
+]

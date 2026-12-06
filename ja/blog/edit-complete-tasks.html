@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ja" data-generated="blurts-content">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blurtsでタスクを編集・完了・再開・削除する | Blurts</title>
+<meta name="description" content="Blurtsのタスク編集、完了操作、取り消し、接続先での明確な動作を使い、記録したタスクを正確に保ちましょう。">
+<link rel="canonical" href="https://blurts.app/ja/blog/edit-complete-tasks.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Blurts">
+<meta property="og:title" content="Blurtsでタスクを編集・完了・再開・削除する | Blurts">
+<meta property="og:description" content="Blurtsのタスク編集、完了操作、取り消し、接続先での明確な動作を使い、記録したタスクを正確に保ちましょう。">
+<meta property="og:url" content="https://blurts.app/ja/blog/edit-complete-tasks.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Blurtsでタスクを編集・完了・再開・削除する | Blurts">
+<meta name="twitter:description" content="Blurtsのタスク編集、完了操作、取り消し、接続先での明確な動作を使い、記録したタスクを正確に保ちましょう。">
+<link rel="icon" type="image/svg+xml" href="/assets/blurts-mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&amp;family=Instrument+Sans:ital,wght@0,400..700;1,400..700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/tokens.css">
+<link rel="stylesheet" href="/css/content.css?v=daaee5ce32">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9QP1NHP4F2">
+</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-9QP1NHP4F2');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Blurtsでタスクを編集・完了・再開・削除する", "description": "Blurtsのタスク編集、完了操作、取り消し、接続先での明確な動作を使い、記録したタスクを正確に保ちましょう。", "datePublished": "2026-11-09T12:00:00-05:00", "dateModified": "2026-11-09T12:00:00-05:00", "mainEntityOfPage": "https://blurts.app/ja/blog/edit-complete-tasks.html", "author": {"@type": "Organization", "name": "Blurtsチーム", "url": "https://blurts.app/ja/"}, "publisher": {"@type": "Organization", "name": "Blurts", "url": "https://blurts.app/ja/"}, "inLanguage": "ja", "articleSection": "機能ガイド"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://blurts.app/ja/"}, {"@type": "ListItem", "position": 2, "name": "ブログ", "item": "https://blurts.app/ja/blog/"}, {"@type": "ListItem", "position": 3, "name": "Blurtsでタスクを編集・完了・再開・削除する", "item": "https://blurts.app/ja/blog/edit-complete-tasks.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "文字を入力して修正できますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。編集画面にはタイトルと説明のテキスト入力欄があります。ただし、文字で新しいタスクを作る専用画面があるという意味ではありません。"}}, {"@type": "Question", "name": "間違ったタスクを完了にしたらどうしますか？", "acceptedAnswer": {"@type": "Answer", "text": "短時間表示されるUndoを使うか、完了セクションを開いて項目を未完了に戻してください。"}}, {"@type": "Question", "name": "Notionでの変更は自動でBlurtsに戻りますか？", "acceptedAnswer": {"@type": "Answer", "text": "ここでは逆方向の同期は保証していません。説明しているのは、接続に成功した場合にBlurtsから関連する送信先へ更新を送る流れです。"}}]}</script>
+<!-- i18n-head:start --><link rel="alternate" hreflang="en" href="https://blurts.app/blog/edit-complete-tasks.html"><link rel="alternate" hreflang="es" href="https://blurts.app/es/blog/edit-complete-tasks.html"><link rel="alternate" hreflang="de" href="https://blurts.app/de/blog/edit-complete-tasks.html"><link rel="alternate" hreflang="ko" href="https://blurts.app/ko/blog/edit-complete-tasks.html"><link rel="alternate" hreflang="ja" href="https://blurts.app/ja/blog/edit-complete-tasks.html"><link rel="alternate" hreflang="ru" href="https://blurts.app/ru/blog/edit-complete-tasks.html"><link rel="alternate" hreflang="fr" href="https://blurts.app/fr/blog/edit-complete-tasks.html"><link rel="alternate" hreflang="pt-BR" href="https://blurts.app/pt-BR/blog/edit-complete-tasks.html"><link rel="alternate" hreflang="x-default" href="https://blurts.app/blog/edit-complete-tasks.html"><meta property="og:locale" content="ja_JP"><link rel="stylesheet" href="/css/i18n.css?v=84b7d42a3a"><script>window.BLURTS_LANGUAGE="ja";window.BLURTS_STRINGS={"Get Blurts for {platform}": "{platform}用Blurtsを入手", "Also on {platform}.": "{platform}でも使えます。", "Session ID: {id}": "セッションID：{id}", "Authorization Failed": "認証に失敗しました", "Something went wrong during authorization.": "認証中に問題が発生しました。", "Need help?": "お困りですか？", "Please close this page and try signing in to Blurts again.": "このページを閉じて、Blurtsへのサインインをもう一度お試しください。", "Missing Authorization Code": "認証コードがありません", "We didn't receive an authorization code from Notion.": "Notionから認証コードを受け取れませんでした。", "What to do:": "対処方法：", "Close this page and try signing in to Blurts again. If the problem persists, please restart the Blurts app.": "このページを閉じて、Blurtsへのサインインをもう一度お試しください。問題が続く場合は、Blurtsアプリを再起動してください。", "Authorization Successful!": "認証が完了しました！", "Opening Blurts app...": "Blurtsアプリを開いています...", "App didn't open?": "アプリが開きませんか？", "If the Blurts app didn't open automatically, please open it manually. You can close this page now.": "Blurtsアプリが自動で開かない場合は、手動で開いてください。このページは閉じて構いません。", "Network error. Please try again or email us directly at support@blurts.app": "ネットワークエラーです。もう一度お試しいただくか、support@blurts.appに直接メールしてください。", "Language": "言語", "Choose your language": "言語を選択", "App screenshots are shown in their original language.": "アプリのスクリーンショットは元の言語で表示しています。"};
+function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.keys(values||{}).forEach(function(k){text=text.split('{'+k+'}').join(values[k]);});return text;}
+</script><script defer src="/js/i18n.js?v=a052dee056"></script><!-- i18n-head:end --></head>
+<body class="editorial"><!-- i18n-bar:start --><div class="locale-bar"><details class="language-menu"><summary aria-label="言語を選択"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg><span>日本語</span><svg class="language-chevron" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="m3 4.5 3 3 3-3"/></svg></summary><div class="language-options" aria-label="言語"><a href="/blog/edit-complete-tasks.html" lang="en" hreflang="en">English</a><a href="/es/blog/edit-complete-tasks.html" lang="es" hreflang="es">Español</a><a href="/de/blog/edit-complete-tasks.html" lang="de" hreflang="de">Deutsch</a><a href="/ko/blog/edit-complete-tasks.html" lang="ko" hreflang="ko">한국어</a><a href="/ja/blog/edit-complete-tasks.html" lang="ja" hreflang="ja" aria-current="true">日本語</a><a href="/ru/blog/edit-complete-tasks.html" lang="ru" hreflang="ru">Русский</a><a href="/fr/blog/edit-complete-tasks.html" lang="fr" hreflang="fr">Français</a><a href="/pt-BR/blog/edit-complete-tasks.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></div></details></div><!-- i18n-bar:end -->
+<a class="site-skip" href="#main">本文へスキップ</a>
+<header class="site-header">
+<nav class="site-nav" aria-label="メイン">
+<a class="site-brand" href="/ja/" aria-label="Blurtsホーム">
+<svg viewbox="0 0 48 48" aria-hidden="true">
+<g fill="var(--orange)">
+<rect x="4.5" y="14.5" width="5" height="19" rx="2.5"></rect>
+<rect x="11.5" y="8.5" width="5" height="31" rx="2.5"></rect>
+<rect x="18.5" y="16.5" width="5" height="15" rx="2.5"></rect>
+</g>
+<g fill="currentColor">
+<rect x="28" y="13.5" width="16" height="5" rx="1.1"></rect>
+<rect x="28" y="21.5" width="14" height="5" rx="1.1"></rect>
+<rect x="28" y="29.5" width="12" height="5" rx="1.1"></rect>
+</g>
+</svg>blurts</a>
+<div class="site-links">
+<a href="/ja/features/">機能</a>
+<a href="/ja/compare/">比較</a>
+<a href="/ja/blog/">ブログ</a>
+<details class="site-menu">
+<summary>見る<svg class="menu-caret" width="12" height="12" viewbox="0 0 12 12" aria-hidden="true" focusable="false">
+<path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</summary>
+<div class="menu-links"><a href="/ja/use-cases/">活用例</a> <a href="/ja/features/#integrations">連携</a> <a href="/ja/blog/#alternatives">代替アプリ</a> <a href="/ja/blog/#brain">脳と行動</a> <a href="/ja/blog/#guides">実践ガイド</a> <a href="/ja/#how">使い方</a> <a href="/ja/#lang">言語</a> <a href="/ja/#price">料金</a> <a href="/ja/#qs">質問</a></div>
+</details>
+</div>
+<a class="site-cta" href="/ja/#start" onclick="gtag(&#x27;event&#x27;,&#x27;click&#x27;,{event_category:&#x27;Nav&#x27;,event_label:&#x27;Get Blurts&#x27;});">Blurtsを入手</a>
+</nav>
+</header>
+<main id="main" class="content-wrap">
+<div class="breadcrumbs"><a href="/ja/">ホーム</a> / <a href="/ja/blog/">ブログ</a> / 機能ガイド</div>
+<article>
+<header class="article-head">
+<span class="eyebrow">機能ガイド</span>
+<h1>Blurtsでタスクを編集・完了・再開・削除する</h1>
+<p class="intro">Blurtsのタスク編集、完了操作、取り消し、接続先での明確な動作を使い、記録したタスクを正確に保ちましょう。</p>
+<div class="article-meta"><span>Blurtsチーム</span> <time datetime="2026-11-09">2026年11月9日</time> <span>読了目安3分</span></div>
+</header>
+<div class="article-layout">
+<div class="article-body">
+<section aria-labelledby="make-the-captured-task-match-the-real-commitment">
+<h2 id="make-the-captured-task-match-the-real-commitment">記録したタスクを、実際に引き受けた内容に合わせる</h2>
+<p>音声での記録は出発点です。名前を直し、曖昧な行動を具体化し、予定が変わって日付を変えることもあります。Blurtsのタスク編集機能は、明日見直す項目が不完全な最初の解釈ではなく、本当にやるつもりの内容を表すようにするためのものです。</p>
+<p>現在は、記録の結果を表示する前に保存します。そのため編集はメインのタスク一覧で行います。タスクを完了し、完了した項目を再開し、残したくないものを削除することもできます。それぞれ意味が違うので、実際の状況に合う操作を選んでください。</p>
+</section>
+<section aria-labelledby="use-the-task-menu-to-edit-details">
+<h2 id="use-the-task-menu-to-edit-details">タスクメニューで詳細を編集する</h2>
+<p>タスクのメニューからEditを選びます。タイトル、任意の説明、種類、領域、優先度、日付、時刻を変更できます。タイトルにはひと目で分かる行動を、説明には補足の文脈を入れましょう。空のタイトルは保存できないので、余計な詳細を削るときも明確な行動を残してください。</p>
+<p>たとえば「Alexと話す」を「Alexに会場の確定をお願いする」にできます。本当の期限がある場合だけ日付を付けましょう。次の行動が相手側にあるなら種類をWaiting Onに、自分の行動があるならTaskに戻します。保存して一覧の中で確認してください。</p>
+<ul>
+<li>編集にはメニューのEditを使ってください。タスクの行をタップすると、完了状態が変わる場合があります。</li>
+<li>時刻を加えるときは、先に日付を指定してください。</li>
+<li>まとまり方に影響する項目を変更したら、一覧をもう一度確認してください。</li>
+</ul>
+</section>
+<figure class="screenshot">
+<a href="/assets/screenshots/blurts-edit-task.png" aria-label="スクリーンショットを原寸で開く">
+<img src="/assets/screenshots/blurts-edit-task.png" alt="タイトル、説明、種類、領域、優先度、日付、時刻が表示されたEdit Task画面。" width="1206" height="2622" loading="lazy" decoding="async">
+</a>
+<figcaption>編集可能なデモタスクを表示した、実際のシミュレーターのスクリーンショットです。撮影中にタスクの変更は保存していません。<p class="screenshot-language-note">アプリのスクリーンショットは元の言語で表示しています。</p></figcaption>
+</figure>
+<section aria-labelledby="complete-work-and-correct-an-accidental-completion">
+<h2 id="complete-work-and-correct-an-accidental-completion">作業を完了し、誤った完了操作を戻す</h2>
+<p>完了用の操作や、対応するスワイプでタスクを完了できます。済んだ仕事は折りたたまれた完了セクションに移ります。完了後にUndoが短時間表示されるので、誤操作ならすぐに使ってください。完了項目を未完了に戻して、再開することもできます。</p>
+<p>タスクの完了は、自分が済んだと考える仕事を記録する操作です。タイトルにある行動を実行するものではありません。「仕入先にメールする」を完了にしても、メールは送られません。まだ必要な仕事で文言が違うだけなら、一覧から消すために完了にせず、編集してください。</p>
+</section>
+<section aria-labelledby="delete-deliberately">
+<h2 id="delete-deliberately">意図を持って削除する</h2>
+<p>誤ってできた重複や、残さないと決めた行動など、タスク自体が不要になった場合にDeleteを使います。Blurtsは削除を確認します。これは完了にしたり、古い項目をアーカイブで見つけたりすることとは異なります。完了のUndoを、削除全般の復元手段として頼らないでください。</p>
+<p>NotionやGoogle Tasksに関連付けられたタスクでは、Blurtsは送信先にも編集、完了状態の変更、削除の処理を試みます。Notionでの削除は、関連ページのアーカイブとして行います。外部の処理はBlurts内の変更とは別に失敗する場合があるため、整合性が大切なら送信先を確認してください。</p>
+</section>
+<section aria-labelledby="know-where-synchronization-ends">
+<h2 id="know-where-synchronization-ends">同期の範囲を理解する</h2>
+<p>現在のMicrosoft Plannerの流れは、新しく記録したタスクを送信するものです。その後のBlurtsでの編集・完了・削除がPlannerを更新するとは、このガイドは保証しません。送信したPlannerのタスクは、必要に応じてそこで管理してください。同じく、NotionやGoogleへ更新を送れることは、それらでの編集が自動でBlurtsへ戻ることを意味しません。</p>
+<p>端末内には変更が見えるのに接続先のコピーが違う場合は、接続と送信先を確認してください。更新失敗の原因を調べる代わりに、削除と作成を繰り返さないでください。完了かどうか判断する場所を1つに保てば、食い違うコピーの管理が新たなタスクになるのを防げます。</p>
+</section>
+<section class="faq" aria-labelledby="questions">
+<h2 id="questions">よくある質問</h2>
+<h3>文字を入力して修正できますか？</h3>
+<p>はい。編集画面にはタイトルと説明のテキスト入力欄があります。ただし、文字で新しいタスクを作る専用画面があるという意味ではありません。</p>
+<h3>間違ったタスクを完了にしたらどうしますか？</h3>
+<p>短時間表示されるUndoを使うか、完了セクションを開いて項目を未完了に戻してください。</p>
+<h3>Notionでの変更は自動でBlurtsに戻りますか？</h3>
+<p>ここでは逆方向の同期は保証していません。説明しているのは、接続に成功した場合にBlurtsから関連する送信先へ更新を送る流れです。</p>
+</section>
+<div class="article-cta">
+<h2>今ある思いつきで、試してみてください。</h2>
+<p>実際にやる必要のあることから始めてください。結果を確認し、この流れが自分の日常に合うか判断しましょう。</p>
+<a href="/ja/#start">Blurtsを入手</a>
+</div>
+</div>
+<aside class="article-toc" aria-label="このページの内容">
+<strong>このページの内容</strong>
+<ol>
+<li><a href="#make-the-captured-task-match-the-real-commitment">記録したタスクを、実際に引き受けた内容に合わせる</a></li>
+<li><a href="#use-the-task-menu-to-edit-details">タスクメニューで詳細を編集する</a></li>
+<li><a href="#complete-work-and-correct-an-accidental-completion">作業を完了し、誤った完了操作を戻す</a></li>
+<li><a href="#delete-deliberately">意図を持って削除する</a></li>
+<li><a href="#know-where-synchronization-ends">同期の範囲を理解する</a></li>
+<li><a href="#questions">よくある質問</a></li>
+</ol>
+</aside>
+</div>
+</article>
+<section class="related">
+<h2>さらに見る</h2>
+<div class="card-grid">
+<article class="editorial-card">
+<span class="card-kicker">機能ガイド</span>
+<h3><a href="/ja/blog/voice-to-tasks.html">Blurtsで思いつくまま話したことをタスクにする</a></h3>
+<p>短い録音1回で複数の用件を記録し、役立つ詳細が付いた整ったタスクをBlurtsで確認できます。その流れと制約を説明します。</p>
+<a class="read-link" href="/ja/blog/voice-to-tasks.html" aria-label="「Blurtsで思いつくまま話したことをタスクにする」を読む">ガイドを読む →</a>
+</article>
+<article class="editorial-card">
+<span class="card-kicker">機能ガイド</span>
+<h3><a href="/ja/blog/lens-task-filters.html">LensでBlurtsのタスク一覧を絞り込む</a></h3>
+<p>元のタスクを移動させずに、Blurtsのタスクを領域で絞り込み、優先度順と時刻順を切り替え、待ちの項目を表示できます。</p>
+<a class="read-link" href="/ja/blog/lens-task-filters.html" aria-label="「LensでBlurtsのタスク一覧を絞り込む」を読む">ガイドを読む →</a>
+</article>
+</div>
+</section>
+</main>
+<footer class="discovery-footer" aria-label="Blurtsを詳しく見る">
+<div class="footer-columns">
+<div class="footer-column">
+<h2>比較</h2>
+<ul>
+<li><a href="/ja/blog/blurts-vs-todoist.html">Todoistとの比較</a></li>
+<li><a href="/ja/blog/blurts-vs-ticktick.html">TickTickとの比較</a></li>
+<li><a href="/ja/blog/blurts-vs-apple-reminders.html">Apple Remindersとの比較</a></li>
+<li><a href="/ja/blog/blurts-vs-google-tasks.html">Google Tasksとの比較</a></li>
+<li><a href="/ja/blog/blurts-vs-microsoft-to-do.html">Microsoft To Doとの比較</a></li>
+<li><a href="/ja/blog/blurts-vs-notion.html">Notionとの比較</a></li>
+<li><a href="/ja/blog/blurts-vs-otter.html">Otterとの比較</a></li>
+</ul>
+</div>
+<div class="footer-column">
+<h2>機能</h2>
+<ul>
+<li><a href="/ja/features/">Blurtsの全機能</a></li>
+<li><a href="/ja/blog/voice-to-tasks.html">音声で記録</a></li>
+<li><a href="/ja/blog/multilingual-task-capture.html">多言語で記録</a></li>
+<li><a href="/ja/blog/live-transcription.html">リアルタイム文字起こしプレビュー</a></li>
+<li><a href="/ja/blog/natural-language-due-dates.html">期限の日付と時刻</a></li>
+<li><a href="/ja/blog/automatic-task-organization.html">タスクの整理</a></li>
+<li><a href="/ja/blog/lens-task-filters.html">Lensの絞り込みと並べ替え</a></li>
+<li><a href="/ja/blog/edit-complete-tasks.html">タスクの編集と完了</a></li>
+<li><a href="/ja/blog/sign-in-with-apple.html">Appleでのサインイン</a></li>
+</ul>
+</div>
+<div class="footer-column">
+<h2>連携</h2>
+<ul>
+<li><a href="/ja/blog/notion-integration.html">Notion連携</a></li>
+<li><a href="/ja/blog/google-tasks-integration.html">Google Tasks連携</a></li>
+<li><a href="/ja/blog/microsoft-planner-integration.html">Microsoft Planner連携</a></li>
+</ul>
+</div>
+<div class="footer-column">
+<h2>活用例とガイド</h2>
+<ul>
+<li><a href="/ja/use-cases/">自分に合う使い方を探す</a></li>
+<li><a href="/ja/blog/#alternatives">代替アプリ</a></li>
+<li><a href="/ja/blog/#brain">脳と行動</a></li>
+<li><a href="/ja/blog/how-to-break-down-tasks-adhd-executive-dysfunction.html">手に余るタスクを小さく分ける</a></li>
+<li><a href="/ja/blog/how-to-build-a-neurodivergent-friendly-productivity-system.html">使い続けられるタスク管理の仕組みを作る</a></li>
+<li><a href="/ja/blog/how-to-capture-tasks-before-you-forget-them.html">忘れる前に記録する</a></li>
+<li><a href="/ja/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html">最後のひと手間を終える</a></li>
+<li><a href="/ja/blog/how-to-stay-focused-on-tasks-neurodivergent.html">タスクに集中し直す</a></li>
+</ul>
+</div>
+</div>
+<div class="footer-base"><span>© 2026 Blurts · まとまらないまま話しても、すっきりしたタスクに。</span> <span> <a href="/ja/privacy.html">プライバシー</a> · <a href="mailto:support@blurts.app">サポート</a> </span></div>
+</footer>
+</body>
+</html>

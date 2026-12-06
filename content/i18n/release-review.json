@@ -1,0 +1,19 @@
+{
+  "status": "awaiting-owner-confirmation",
+  "scope": [
+    "/privacy.html",
+    "/delete-account.html"
+  ],
+  "reason": "Owner said they will provide confirmed guarantees; no guarantees supplied yet. Existing policy language is translated for review, not certified by this implementation.",
+  "items": [
+    "Whether account deletion automatically cancels subscriptions and prevents all future charges",
+    "AI transcription provider audio retention / any contracted zero retention",
+    "Whether end-to-end encryption is actually provided; HTTPS/TLS alone is not E2EE",
+    "Existing deletion timeframe and scope, audio/log retention durations, export rights/process and provider list"
+  ],
+  "knownFixes": [
+    "Removed placeholder deletion POST and fabricated successful-submission state; retained existing support-email route",
+    "Corrected unsupported Todoist integration mentions"
+  ],
+  "releaseReady": false
+}

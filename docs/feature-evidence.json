@@ -712,6 +712,80 @@
         "Apple authorization and account recovery/merging were not exercised.",
         "The identified Apple option does not establish Apple Reminders task delivery."
       ]
+    },
+    {
+      "id": "shared-grocery-list",
+      "status": "current",
+      "verifiedAt": "2026-12-05",
+      "availabilityEvidence": "User requested the new feature guide; current mobile/backend source reviewed. No successful live two-person capture/delivery or timed rollover test is claimed.",
+      "evidence": [
+        {
+          "file": "thoughtCatcher-mobile/lib/screens/app_shell.dart",
+          "line": 95,
+          "excerpt": "icon: Icon(Icons.shopping_basket_outlined), label: 'Groceries'),",
+          "claim": "Groceries is a navigation destination in the current app shell."
+        },
+        {
+          "file": "thoughtCatcher-mobile/lib/screens/grocery_list_screen.dart",
+          "line": 41,
+          "excerpt": "_poll = Timer.periodic(const Duration(seconds: 5), (_) {",
+          "claim": "The active foreground view polls for updates; no instantaneous synchronization guarantee."
+        },
+        {
+          "file": "thoughtCatcher-mobile/lib/screens/grocery_list_screen.dart",
+          "line": 209,
+          "excerpt": "label: const Text('Copy invite link'),",
+          "claim": "Sharing exposes a copyable invitation link."
+        },
+        {
+          "file": "thoughtCatcher-mobile/lib/screens/grocery_list_screen.dart",
+          "line": 148,
+          "excerpt": "child: const Text('Join list')),",
+          "claim": "Recipients confirm joining the list."
+        },
+        {
+          "file": "thoughtCatcher-mobile/lib/widgets/grocery_voice_sheet.dart",
+          "line": 119,
+          "excerpt": "if (_seconds >= 120) _stop();",
+          "claim": "Grocery recording stops at 120 seconds."
+        },
+        {
+          "file": "thoughtCatcher/lib/grocery/model.ts",
+          "line": 90,
+          "excerpt": "archiveDueAt: first ? new Date(new Date(first).getTime() + 24 * 60 * 60 * 1000).toISOString() : null,",
+          "claim": "The first current check schedules archive after 24 hours."
+        },
+        {
+          "file": "thoughtCatcher/lib/grocery/model.ts",
+          "line": 96,
+          "excerpt": "next.items = list.items.filter(item => !item.checkedAt).map(item => ({ ...item, id: randomUUID() }));",
+          "claim": "Unchecked items carry to a new list."
+        },
+        {
+          "file": "thoughtCatcher/lib/grocery/store.ts",
+          "line": 77,
+          "excerpt": "if (list.memberIds.length >= 20) throw new GroceryError(400, 'This list already has 20 shoppers.');",
+          "claim": "Active lists allow at most 20 members."
+        },
+        {
+          "file": "thoughtCatcher/lib/grocery/store.ts",
+          "line": 56,
+          "excerpt": "// Previous members can view the archive but cannot discover the new invite.",
+          "claim": "Previous members do not receive the new invitation automatically."
+        },
+        {
+          "file": "thoughtCatcher/lib/grocery/taskLink.ts",
+          "line": 73,
+          "excerpt": "? checkAllItems(list, updates.status === 'completed', task.userId, now)",
+          "claim": "Completing a linked shopping task checks its products together."
+        }
+      ],
+      "limitations": [
+        "Online processing and shared updates required.",
+        "List groups are broad supermarket sections, not store-specific aisles.",
+        "Fresh trip requires a new share link and collaborators must join again.",
+        "Simulator accessibility timed out twice; no grocery screenshot available."
+      ]
     }
   ],
   "unsupported": [

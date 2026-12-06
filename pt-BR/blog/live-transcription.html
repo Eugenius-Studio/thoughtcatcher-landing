@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-generated="blurts-content">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Veja palavras ao vivo enquanto grava no Blurts | Blurts</title>
+<meta name="description" content="Entenda a prévia de transcrição em tempo real do Blurts, os requisitos do dispositivo, o comportamento alternativo e por que as tarefas finais podem diferir das palavras exibidas durante a gravação.">
+<link rel="canonical" href="https://blurts.app/pt-BR/blog/live-transcription.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Blurts">
+<meta property="og:title" content="Veja palavras ao vivo enquanto grava no Blurts | Blurts">
+<meta property="og:description" content="Entenda a prévia de transcrição em tempo real do Blurts, os requisitos do dispositivo, o comportamento alternativo e por que as tarefas finais podem diferir das palavras exibidas durante a gravação.">
+<meta property="og:url" content="https://blurts.app/pt-BR/blog/live-transcription.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Veja palavras ao vivo enquanto grava no Blurts | Blurts">
+<meta name="twitter:description" content="Entenda a prévia de transcrição em tempo real do Blurts, os requisitos do dispositivo, o comportamento alternativo e por que as tarefas finais podem diferir das palavras exibidas durante a gravação.">
+<link rel="icon" type="image/svg+xml" href="/assets/blurts-mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&amp;family=Instrument+Sans:ital,wght@0,400..700;1,400..700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/tokens.css">
+<link rel="stylesheet" href="/css/content.css?v=daaee5ce32">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9QP1NHP4F2">
+</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-9QP1NHP4F2');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Veja as palavras em tempo real enquanto grava no Blurts", "description": "Entenda a prévia de transcrição em tempo real do Blurts, os requisitos do dispositivo, o comportamento alternativo e por que as tarefas finais podem diferir das palavras exibidas durante a gravação.", "datePublished": "2026-11-09T12:00:00-05:00", "dateModified": "2026-11-09T12:00:00-05:00", "mainEntityOfPage": "https://blurts.app/pt-BR/blog/live-transcription.html", "author": {"@type": "Organization", "name": "Equipe Blurts", "url": "https://blurts.app/pt-BR/"}, "publisher": {"@type": "Organization", "name": "Blurts", "url": "https://blurts.app/pt-BR/"}, "inLanguage": "pt-BR", "articleSection": "Guia de recurso"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://blurts.app/pt-BR/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://blurts.app/pt-BR/blog/"}, {"@type": "ListItem", "position": 3, "name": "Veja as palavras em tempo real enquanto grava no Blurts", "item": "https://blurts.app/pt-BR/blog/live-transcription.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "A transcrição ao vivo é o texto usado para criar tarefas?", "acceptedAnswer": {"@type": "Answer", "text": "Não. O texto ao vivo oferece retorno visual. O Blurts transcreve o áudio gravado separadamente para a extração final."}}, {"@type": "Question", "name": "Posso gravar sem as palavras aparecerem ao vivo?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. A implementação permite continuar gravando áudio quando o reconhecimento ao vivo não está disponível. Confira o estado da gravação e depois o resultado final."}}, {"@type": "Question", "name": "Por que não há prévia ao vivo no simulador?", "acceptedAnswer": {"@type": "Answer", "text": "O app atual desativa esse componente no simulador do iOS porque o mecanismo nativo de fala não é adequado para esse ambiente. Uma captura real do simulador deve mostrar o estado alternativo, não um texto ao vivo inventado."}}]}</script>
+<!-- i18n-head:start --><link rel="alternate" hreflang="en" href="https://blurts.app/blog/live-transcription.html"><link rel="alternate" hreflang="es" href="https://blurts.app/es/blog/live-transcription.html"><link rel="alternate" hreflang="de" href="https://blurts.app/de/blog/live-transcription.html"><link rel="alternate" hreflang="ko" href="https://blurts.app/ko/blog/live-transcription.html"><link rel="alternate" hreflang="ja" href="https://blurts.app/ja/blog/live-transcription.html"><link rel="alternate" hreflang="ru" href="https://blurts.app/ru/blog/live-transcription.html"><link rel="alternate" hreflang="fr" href="https://blurts.app/fr/blog/live-transcription.html"><link rel="alternate" hreflang="pt-BR" href="https://blurts.app/pt-BR/blog/live-transcription.html"><link rel="alternate" hreflang="x-default" href="https://blurts.app/blog/live-transcription.html"><meta property="og:locale" content="pt_BR"><link rel="stylesheet" href="/css/i18n.css?v=84b7d42a3a"><script>window.BLURTS_LANGUAGE="pt-BR";window.BLURTS_STRINGS={"Get Blurts for {platform}": "Baixar Blurts para {platform}", "Also on {platform}.": "Também disponível para {platform}.", "Session ID: {id}": "ID da sessão: {id}", "Authorization Failed": "Falha na autorização", "Something went wrong during authorization.": "Ocorreu um erro durante a autorização.", "Need help?": "Precisa de ajuda?", "Please close this page and try signing in to Blurts again.": "Feche esta página e tente entrar no Blurts novamente.", "Missing Authorization Code": "Código de autorização ausente", "We didn't receive an authorization code from Notion.": "Não recebemos um código de autorização do Notion.", "What to do:": "O que fazer:", "Close this page and try signing in to Blurts again. If the problem persists, please restart the Blurts app.": "Feche esta página e tente entrar no Blurts novamente. Se o problema continuar, reinicie o app Blurts.", "Authorization Successful!": "Autorização concluída!", "Opening Blurts app...": "Abrindo o app Blurts...", "App didn't open?": "O app não abriu?", "If the Blurts app didn't open automatically, please open it manually. You can close this page now.": "Se o app Blurts não abriu automaticamente, abra-o manualmente. Você já pode fechar esta página.", "Network error. Please try again or email us directly at support@blurts.app": "Erro de rede. Tente novamente ou envie um e-mail diretamente para support@blurts.app", "Language": "Idioma", "Choose your language": "Escolha seu idioma", "App screenshots are shown in their original language.": "As capturas de tela do app são exibidas no idioma original."};
+function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.keys(values||{}).forEach(function(k){text=text.split('{'+k+'}').join(values[k]);});return text;}
+</script><script defer src="/js/i18n.js?v=a052dee056"></script><!-- i18n-head:end --></head>
+<body class="editorial"><!-- i18n-bar:start --><div class="locale-bar"><details class="language-menu"><summary aria-label="Escolha seu idioma"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg><span>Português (Brasil)</span><svg class="language-chevron" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="m3 4.5 3 3 3-3"/></svg></summary><div class="language-options" aria-label="Idioma"><a href="/blog/live-transcription.html" lang="en" hreflang="en">English</a><a href="/es/blog/live-transcription.html" lang="es" hreflang="es">Español</a><a href="/de/blog/live-transcription.html" lang="de" hreflang="de">Deutsch</a><a href="/ko/blog/live-transcription.html" lang="ko" hreflang="ko">한국어</a><a href="/ja/blog/live-transcription.html" lang="ja" hreflang="ja">日本語</a><a href="/ru/blog/live-transcription.html" lang="ru" hreflang="ru">Русский</a><a href="/fr/blog/live-transcription.html" lang="fr" hreflang="fr">Français</a><a href="/pt-BR/blog/live-transcription.html" lang="pt-BR" hreflang="pt-BR" aria-current="true">Português (Brasil)</a></div></details></div><!-- i18n-bar:end -->
+<a class="site-skip" href="#main">Pular para o conteúdo</a>
+<header class="site-header">
+<nav class="site-nav" aria-label="Principal">
+<a class="site-brand" href="/pt-BR/" aria-label="Página inicial do Blurts">
+<svg viewbox="0 0 48 48" aria-hidden="true">
+<g fill="var(--orange)">
+<rect x="4.5" y="14.5" width="5" height="19" rx="2.5"></rect>
+<rect x="11.5" y="8.5" width="5" height="31" rx="2.5"></rect>
+<rect x="18.5" y="16.5" width="5" height="15" rx="2.5"></rect>
+</g>
+<g fill="currentColor">
+<rect x="28" y="13.5" width="16" height="5" rx="1.1"></rect>
+<rect x="28" y="21.5" width="14" height="5" rx="1.1"></rect>
+<rect x="28" y="29.5" width="12" height="5" rx="1.1"></rect>
+</g>
+</svg>blurts</a>
+<div class="site-links">
+<a href="/pt-BR/features/">Recursos</a>
+<a href="/pt-BR/compare/">Comparar</a>
+<a href="/pt-BR/blog/">Blog</a>
+<details class="site-menu">
+<summary>Explorar<svg class="menu-caret" width="12" height="12" viewbox="0 0 12 12" aria-hidden="true" focusable="false">
+<path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</summary>
+<div class="menu-links"><a href="/pt-BR/use-cases/">Casos de uso</a> <a href="/pt-BR/features/#integrations">Integrações</a> <a href="/pt-BR/blog/#alternatives">Alternativas de apps</a> <a href="/pt-BR/blog/#brain">Cérebro e comportamento</a> <a href="/pt-BR/blog/#guides">Guias práticos</a> <a href="/pt-BR/#how">Como funciona</a> <a href="/pt-BR/#lang">Idiomas</a> <a href="/pt-BR/#price">Preços</a> <a href="/pt-BR/#qs">Perguntas</a></div>
+</details>
+</div>
+<a class="site-cta" href="/pt-BR/#start" onclick="gtag(&#x27;event&#x27;,&#x27;click&#x27;,{event_category:&#x27;Nav&#x27;,event_label:&#x27;Get Blurts&#x27;});">Baixar Blurts</a>
+</nav>
+</header>
+<main id="main" class="content-wrap">
+<div class="breadcrumbs"><a href="/pt-BR/">Início</a> / <a href="/pt-BR/blog/">Blog</a> / Guia de recurso</div>
+<article>
+<header class="article-head">
+<span class="eyebrow">Guia de recurso</span>
+<h1>Veja as palavras em tempo real enquanto grava no Blurts</h1>
+<p class="intro">Entenda a prévia de transcrição em tempo real do Blurts, os requisitos do dispositivo, o comportamento alternativo e por que as tarefas finais podem diferir das palavras exibidas durante a gravação.</p>
+<div class="article-meta"><span>Por equipe Blurts</span> <time datetime="2026-11-09">9 de novembro de 2026</time> <span>3 min de leitura</span></div>
+</header>
+<div class="article-layout">
+<div class="article-body">
+<section aria-labelledby="see-feedback-while-you-speak">
+<h2 id="see-feedback-while-you-speak">Veja o retorno enquanto fala</h2>
+<p>A transcrição ao vivo oferece retorno visual durante a gravação. Quando o aparelho oferece suporte, as palavras aparecem enquanto você fala e ajudam a confirmar que o app está recebendo sua voz. Isso pode ser útil ao registrar vários pensamentos e querer um sinal rápido de que a gravação continua ativa.</p>
+<p>As palavras ao vivo são uma prévia, não a extração final das tarefas. O Blurts processa o áudio salvo separadamente depois que você para. As tarefas resultantes podem ser mais curtas, divididas em ações separadas ou escritas de outra forma. Revise a lista de tarefas como o resultado que será usado, em vez de tratar a tela ao vivo como o registro salvo.</p>
+</section>
+<section aria-labelledby="use-it-as-part-of-an-ordinary-capture">
+<h2 id="use-it-as-part-of-an-ordinary-capture">Use durante uma gravação normal</h2>
+<p>Inicie uma gravação no Blurts e conceda as permissões solicitadas pelo aparelho. Quando o reconhecimento de fala no dispositivo está disponível, a prévia funciona junto da gravação de áudio. Fale naturalmente e pare quando tiver registrado as ações. Não é preciso copiar o texto ao vivo nem enviá-lo por outro campo.</p>
+<p>Se as palavras ao vivo não estiverem disponíveis, o fluxo pode continuar com um indicador de gravação. A disponibilidade depende das permissões e do suporte a reconhecimento de fala do aparelho. A implementação atual desativa essa prévia intencionalmente no simulador do iOS, então a ausência de texto ali não prova que a gravação esteja com defeito.</p>
+<ul>
+<li>Observe o estado da gravação e o cronômetro, além das palavras.</li>
+<li>Aguarde o processamento final depois de parar.</li>
+<li>Edite a tarefa resultante se a ação ou algum nome precisar de correção.</li>
+</ul>
+</section>
+<section aria-labelledby="a-useful-example">
+<h2 id="a-useful-example">Um exemplo útil</h2>
+<p>Imagine que você esteja listando três pequenos acompanhamentos e faça uma pausa breve para lembrar do último. A tela ao vivo ajuda a ver as palavras reconhecidas até então enquanto a gravação continua. Você pode concluir o pensamento sem abrir um app de notas nem tentar memorizar a frase exata que já disse.</p>
+<p>Depois do processamento, compare as tarefas com os compromissos que pretendia registrar. Uma prévia com a frase completa pode se tornar vários títulos de tarefas. Isso é esperado quando a frase contém várias ações. Da mesma forma, ver palavras aparecerem não significa que todos os detalhes foram interpretados corretamente; confira datas, condições e quem precisa fazer o quê no resultado final.</p>
+</section>
+<section aria-labelledby="when-the-preview-is-blank-or-stops-updating">
+<h2 id="when-the-preview-is-blank-or-stops-updating">Quando a prévia fica vazia ou para de atualizar</h2>
+<p>Primeiro, veja se o áudio continua sendo gravado. O app permite que a gravação continue se o reconhecimento ao vivo estiver indisponível ou apresentar erros repetidos. Você pode parar normalmente e conferir o resultado final. Não reinicie repetidamente só porque a prévia está vazia; isso pode dividir uma gravação útil em várias partes incompletas.</p>
+<p>Em um aparelho físico, confira as permissões e o suporte à fala disponíveis para o app. A extração final de tarefas ainda exige internet, embora a prévia solicite reconhecimento no dispositivo. A existência de texto local não torna todo o fluxo offline nem significa que o processamento final já salvou uma tarefa.</p>
+</section>
+<section class="faq" aria-labelledby="questions">
+<h2 id="questions">Perguntas frequentes</h2>
+<h3>A transcrição ao vivo é o texto usado para criar tarefas?</h3>
+<p>Não. O texto ao vivo oferece retorno visual. O Blurts transcreve o áudio gravado separadamente para a extração final.</p>
+<h3>Posso gravar sem as palavras aparecerem ao vivo?</h3>
+<p>Sim. A implementação permite continuar gravando áudio quando o reconhecimento ao vivo não está disponível. Confira o estado da gravação e depois o resultado final.</p>
+<h3>Por que não há prévia ao vivo no simulador?</h3>
+<p>O app atual desativa esse componente no simulador do iOS porque o mecanismo nativo de fala não é adequado para esse ambiente. Uma captura real do simulador deve mostrar o estado alternativo, não um texto ao vivo inventado.</p>
+</section>
+<div class="article-cta">
+<h2>Experimente com um pensamento real.</h2>
+<p>Comece com algo que você realmente precisa fazer. Revise o resultado e decida se esse fluxo combina com seu dia.</p>
+<a href="/pt-BR/#start">Baixar Blurts</a>
+</div>
+</div>
+<aside class="article-toc" aria-label="Nesta página">
+<strong>Nesta página</strong>
+<ol>
+<li><a href="#see-feedback-while-you-speak">Veja o retorno enquanto fala</a></li>
+<li><a href="#use-it-as-part-of-an-ordinary-capture">Use durante uma gravação normal</a></li>
+<li><a href="#a-useful-example">Um exemplo útil</a></li>
+<li><a href="#when-the-preview-is-blank-or-stops-updating">Quando a prévia fica vazia ou para de atualizar</a></li>
+<li><a href="#questions">Perguntas frequentes</a></li>
+</ol>
+</aside>
+</div>
+</article>
+<section class="related">
+<h2>Continue explorando</h2>
+<div class="card-grid">
+<article class="editorial-card">
+<span class="card-kicker">Guia de recurso</span>
+<h3><a href="/pt-BR/blog/voice-to-tasks.html">Transforme pensamentos falados em tarefas com o Blurts</a></h3>
+<p>Capture várias intenções em uma gravação curta e depois revise tarefas claras, com detalhes úteis, no Blurts. Conheça o processo e seus limites.</p>
+<a class="read-link" href="/pt-BR/blog/voice-to-tasks.html" aria-label="Leia Transforme pensamentos falados em tarefas com o Blurts">Ler o guia →</a>
+</article>
+<article class="editorial-card">
+<span class="card-kicker">Guia de recurso</span>
+<h3><a href="/pt-BR/blog/lens-task-filters.html">Use o Lens para focar sua lista de tarefas do Blurts</a></h3>
+<p>Filtre tarefas do Blurts por área, alterne entre ordem de prioridade e horário e visualize itens em espera sem mover as tarefas.</p>
+<a class="read-link" href="/pt-BR/blog/lens-task-filters.html" aria-label="Leia Use o Lens para focar sua lista de tarefas do Blurts">Ler o guia →</a>
+</article>
+</div>
+</section>
+</main>
+<footer class="discovery-footer" aria-label="Explore o Blurts">
+<div class="footer-columns">
+<div class="footer-column">
+<h2>Comparar</h2>
+<ul>
+<li>
+<a href="/pt-BR/blog/blurts-vs-todoist.html">vs Todoist</a>
+</li>
+<li>
+<a href="/pt-BR/blog/blurts-vs-ticktick.html">vs TickTick</a>
+</li>
+<li><a href="/pt-BR/blog/blurts-vs-apple-reminders.html">vs Lembretes da Apple</a></li>
+<li>
+<a href="/pt-BR/blog/blurts-vs-google-tasks.html">vs Google Tasks</a>
+</li>
+<li>
+<a href="/pt-BR/blog/blurts-vs-microsoft-to-do.html">vs Microsoft To Do</a>
+</li>
+<li>
+<a href="/pt-BR/blog/blurts-vs-notion.html">vs Notion</a>
+</li>
+<li>
+<a href="/pt-BR/blog/blurts-vs-otter.html">vs Otter</a>
+</li>
+</ul>
+</div>
+<div class="footer-column">
+<h2>Recursos</h2>
+<ul>
+<li><a href="/pt-BR/features/">Todos os recursos do Blurts</a></li>
+<li><a href="/pt-BR/blog/voice-to-tasks.html">Captura por voz</a></li>
+<li><a href="/pt-BR/blog/multilingual-task-capture.html">Captura em vários idiomas</a></li>
+<li><a href="/pt-BR/blog/live-transcription.html">Prévia de transcrição em tempo real</a></li>
+<li><a href="/pt-BR/blog/natural-language-due-dates.html">Datas e horários</a></li>
+<li><a href="/pt-BR/blog/automatic-task-organization.html">Organização de tarefas</a></li>
+<li><a href="/pt-BR/blog/lens-task-filters.html">Filtros e ordenação com Lens</a></li>
+<li><a href="/pt-BR/blog/edit-complete-tasks.html">Edite e conclua tarefas</a></li>
+<li><a href="/pt-BR/blog/sign-in-with-apple.html">Entrar com a Apple</a></li>
+</ul>
+</div>
+<div class="footer-column">
+<h2>Integrações</h2>
+<ul>
+<li><a href="/pt-BR/blog/notion-integration.html">Integração com Notion</a></li>
+<li><a href="/pt-BR/blog/google-tasks-integration.html">Integração com Google Tasks</a></li>
+<li><a href="/pt-BR/blog/microsoft-planner-integration.html">Integração com Microsoft Planner</a></li>
+</ul>
+</div>
+<div class="footer-column">
+<h2>Casos de uso e guias</h2>
+<ul>
+<li><a href="/pt-BR/use-cases/">Encontre seu fluxo de trabalho</a></li>
+<li><a href="/pt-BR/blog/#alternatives">Alternativas de apps</a></li>
+<li><a href="/pt-BR/blog/#brain">Cérebro e comportamento</a></li>
+<li><a href="/pt-BR/blog/how-to-break-down-tasks-adhd-executive-dysfunction.html">Divida uma tarefa que parece grande demais</a></li>
+<li><a href="/pt-BR/blog/how-to-build-a-neurodivergent-friendly-productivity-system.html">Crie um sistema de tarefas que funcione</a></li>
+<li><a href="/pt-BR/blog/how-to-capture-tasks-before-you-forget-them.html">Capture antes de esquecer</a></li>
+<li><a href="/pt-BR/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html">Conclua a última etapa</a></li>
+<li><a href="/pt-BR/blog/how-to-stay-focused-on-tasks-neurodivergent.html">Retome o foco em uma tarefa</a></li>
+</ul>
+</div>
+</div>
+<div class="footer-base"><span>© 2026 Blurts · Fale do seu jeito. Receba tudo organizado.</span> <span> <a href="/pt-BR/privacy.html">Privacidade</a> · <a href="mailto:support@blurts.app">Suporte</a> </span></div>
+</footer>
+</body>
+</html>

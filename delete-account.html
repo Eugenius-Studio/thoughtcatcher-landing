@@ -403,8 +403,10 @@
             }
         }
     </style>
-</head>
-<body>
+<!-- i18n-head:start --><link rel="canonical" href="https://blurts.app/delete-account.html"><link rel="alternate" hreflang="en" href="https://blurts.app/delete-account.html"><link rel="alternate" hreflang="es" href="https://blurts.app/es/delete-account.html"><link rel="alternate" hreflang="de" href="https://blurts.app/de/delete-account.html"><link rel="alternate" hreflang="ko" href="https://blurts.app/ko/delete-account.html"><link rel="alternate" hreflang="ja" href="https://blurts.app/ja/delete-account.html"><link rel="alternate" hreflang="ru" href="https://blurts.app/ru/delete-account.html"><link rel="alternate" hreflang="fr" href="https://blurts.app/fr/delete-account.html"><link rel="alternate" hreflang="pt-BR" href="https://blurts.app/pt-BR/delete-account.html"><link rel="alternate" hreflang="x-default" href="https://blurts.app/delete-account.html"><meta property="og:locale" content="en_US"><link rel="stylesheet" href="/css/i18n.css?v=84b7d42a3a"><script>window.BLURTS_LANGUAGE="en";window.BLURTS_STRINGS={"Get Blurts for {platform}": "Get Blurts for {platform}", "Also on {platform}.": "Also on {platform}.", "Session ID: {id}": "Session ID: {id}", "Authorization Failed": "Authorization Failed", "Something went wrong during authorization.": "Something went wrong during authorization.", "Need help?": "Need help?", "Please close this page and try signing in to Blurts again.": "Please close this page and try signing in to Blurts again.", "Missing Authorization Code": "Missing Authorization Code", "We didn't receive an authorization code from Notion.": "We didn't receive an authorization code from Notion.", "What to do:": "What to do:", "Close this page and try signing in to Blurts again. If the problem persists, please restart the Blurts app.": "Close this page and try signing in to Blurts again. If the problem persists, please restart the Blurts app.", "Authorization Successful!": "Authorization Successful!", "Opening Blurts app...": "Opening Blurts app...", "App didn't open?": "App didn't open?", "If the Blurts app didn't open automatically, please open it manually. You can close this page now.": "If the Blurts app didn't open automatically, please open it manually. You can close this page now.", "Network error. Please try again or email us directly at support@blurts.app": "Network error. Please try again or email us directly at support@blurts.app", "Language": "Language", "Choose your language": "Choose your language", "App screenshots are shown in their original language.": "App screenshots are shown in their original language."};
+function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.keys(values||{}).forEach(function(k){text=text.split('{'+k+'}').join(values[k]);});return text;}
+</script><script defer src="/js/i18n.js?v=a052dee056"></script><!-- i18n-head:end --></head>
+<body><!-- i18n-bar:start --><div class="locale-bar"><details class="language-menu"><summary aria-label="Choose your language"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg><span>English</span><svg class="language-chevron" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="m3 4.5 3 3 3-3"/></svg></summary><div class="language-options" aria-label="Language"><a href="/delete-account.html" lang="en" hreflang="en" aria-current="true">English</a><a href="/es/delete-account.html" lang="es" hreflang="es">Español</a><a href="/de/delete-account.html" lang="de" hreflang="de">Deutsch</a><a href="/ko/delete-account.html" lang="ko" hreflang="ko">한국어</a><a href="/ja/delete-account.html" lang="ja" hreflang="ja">日本語</a><a href="/ru/delete-account.html" lang="ru" hreflang="ru">Русский</a><a href="/fr/delete-account.html" lang="fr" hreflang="fr">Français</a><a href="/pt-BR/delete-account.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></div></details></div><!-- i18n-bar:end -->
     <!-- Header -->
     <header class="header">
         <div class="header-content">
@@ -445,7 +447,7 @@
         <ul>
             <li><strong>Account Information:</strong> Your email, name, and profile settings</li>
             <li><strong>Captured Thoughts:</strong> All voice recordings (already auto-deleted after transcription) and transcribed text</li>
-            <li><strong>Integration Connections:</strong> Links to Notion, Todoist, and Google Tasks will be disconnected</li>
+            <li><strong>Integration Connections:</strong> Links to Notion, Google Tasks, and Microsoft Planner will be disconnected</li>
             <li><strong>Usage History:</strong> All activity logs and analytics data</li>
             <li><strong>Subscription:</strong> Your active subscription will be cancelled (no refunds for remaining time)</li>
         </ul>
@@ -469,8 +471,8 @@
             <div class="step">
                 <div class="step-number">1</div>
                 <div class="step-content">
-                    <h3>Export Your Data (Optional)</h3>
-                    <p>If you want to keep a copy of your captured thoughts, export them from the Blurts app before proceeding.</p>
+                    <h3>Keep a Copy of Your Data (Optional)</h3>
+                    <p>Save anything you want to keep before requesting deletion. Contact support if you need help requesting a copy of your data.</p>
                 </div>
             </div>
 
@@ -478,7 +480,7 @@
                 <div class="step-number">2</div>
                 <div class="step-content">
                     <h3>Submit Deletion Request</h3>
-                    <p>Fill out the form below or email us at <a href="mailto:support@blurts.app" style="color: var(--primary-orange);">support@blurts.app</a> with "Delete My Account" in the subject line.</p>
+                    <p>Email us at <a href="mailto:support@blurts.app" style="color: var(--primary-orange);">support@blurts.app</a> with "Delete My Account" in the subject line.</p>
                 </div>
             </div>
 
@@ -501,36 +503,13 @@
 
         <h2>Request Account Deletion</h2>
 
-        <div class="contact-form" id="deletionFormView">
-            <form id="deletionForm">
-                <div class="form-group">
-                    <label for="email">Account Email *</label>
-                    <input type="email" id="email" name="email" required placeholder="your@email.com">
-                </div>
-
-                <div class="form-group">
-                    <label for="reason">Reason for Leaving (Optional)</label>
-                    <textarea id="reason" name="reason" placeholder="Help us improve by telling us why you're leaving..."></textarea>
-                </div>
-
-                <div class="checkbox-group">
-                    <input type="checkbox" id="confirm" name="confirm" required>
-                    <label for="confirm">I understand that this action is permanent and cannot be undone. All my data will be permanently deleted, and I will not receive a refund for any unused subscription time.</label>
-                </div>
-
-                <div class="button-group">
-                    <a href="/" class="btn btn-secondary">Cancel</a>
-                    <button type="submit" class="btn btn-danger">Delete My Account</button>
-                </div>
-            </form>
-        </div>
-
-        <div class="success-message" id="successView">
-            <div class="icon">✉️</div>
-            <h2 style="font-size: 28px; margin-bottom: 16px;">Deletion Request Received</h2>
-            <p>We've sent a confirmation email to <strong id="confirmedEmail"></strong>. Please click the link in the email to verify your deletion request.</p>
-            <p style="margin-top: 24px; color: var(--medium-gray);">Your account will be permanently deleted within 48 hours after confirmation.</p>
-            <a href="/" class="btn btn-primary" style="margin-top: 24px;">Return to Home</a>
+        <div class="contact-form">
+            <p>Email your deletion request from the address associated with your Blurts account. Opening your email app does not send the request or delete your account.</p>
+            <div class="button-group">
+                <a href="/" class="btn btn-secondary">Cancel</a>
+                <a href="mailto:support@blurts.app?subject=Delete%20My%20Account" class="btn btn-danger">Email a Deletion Request</a>
+            </div>
+            <p>If your email app does not open, write to <a href="mailto:support@blurts.app">support@blurts.app</a> with “Delete My Account” in the subject.</p>
         </div>
 
         <p style="text-align: center; margin-top: 40px; color: var(--medium-gray); font-size: 14px;">
@@ -547,57 +526,5 @@
         </p>
     </footer>
 
-    <script>
-        const deletionForm = document.getElementById('deletionForm');
-        const deletionFormView = document.getElementById('deletionFormView');
-        const successView = document.getElementById('successView');
-
-        deletionForm.addEventListener('submit', (e) => {
-            e.preventDefault();
-
-            // Get form data
-            const formData = new FormData(deletionForm);
-            const data = {
-                email: formData.get('email'),
-                reason: formData.get('reason') || 'Not provided',
-                confirmed: formData.get('confirm') === 'on',
-                timestamp: new Date().toISOString(),
-                type: 'account_deletion_request'
-            };
-
-            // Log to console for debugging
-            console.log('Account deletion request:', data);
-
-            // TODO: Replace with your backend endpoint or Google Apps Script URL
-            const DELETION_ENDPOINT = 'https://script.google.com/macros/s/YOUR_SCRIPT_ID/exec';
-
-            fetch(DELETION_ENDPOINT, {
-                method: 'POST',
-                mode: 'no-cors',
-                headers: {
-                    'Content-Type': 'application/json'
-                },
-                body: JSON.stringify(data)
-            })
-            .then(() => {
-                console.log('✓ Deletion request sent');
-                document.getElementById('confirmedEmail').textContent = data.email;
-                deletionFormView.style.display = 'none';
-                successView.classList.add('active');
-
-                // Track in Google Analytics
-                if (typeof gtag !== 'undefined') {
-                    gtag('event', 'account_deletion_request', {
-                        'event_category': 'Account',
-                        'event_label': 'Deletion Request Submitted'
-                    });
-                }
-            })
-            .catch(error => {
-                console.error('⚠ Network error:', error);
-                alert('Network error. Please try again or email us directly at support@blurts.app');
-            });
-        });
-    </script>
 </body>
 </html>

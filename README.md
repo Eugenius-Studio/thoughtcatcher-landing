@@ -1,81 +1,44 @@
-# ThoughtCatcher Landing Page
+# Blurts website
 
-Landing page for ThoughtCatcher - Voice-first thought capture for Notion.
+Marketing website and editorial library for [Blurts](https://blurts.app), built with static HTML, CSS, JavaScript, and Python standard-library content tools. GitHub Pages serves committed files from the root of `main`.
 
-**Live Site**: https://eugenius-studio.github.io/thoughtcatcher-landing/
+## Local preview
 
-## Overview
-
-This repository contains the marketing landing page for ThoughtCatcher. The landing page is built with vanilla HTML/CSS/JavaScript and deployed via GitHub Pages.
-
-## Features
-
-- Voice-first messaging for ADHD-friendly thought capture
-- Founder Deal section (lifetime access offer)
-- Early Access signup forms
-- Team/B2B waitlist
-- Responsive design
-
-## Setup
-
-### Local Development
-
-Simply open `index.html` in your browser. No build process needed.
-
-### Email Collection Setup
-
-The landing page uses Google Apps Script to save form submissions to Google Sheets. Follow the guide in `GOOGLE_FORMS_SETUP.md` to set up the backend.
-
-**Quick Steps**:
-1. Create a Google Sheet with two tabs: "Early Access" and "Team Waitlist"
-2. Set up Google Apps Script (copy from setup guide)
-3. Update the two `GOOGLE_SCRIPT_URL` variables in `index.html`
-
-### Deploy to GitHub Pages
-
-1. Go to **Settings → Pages**
-2. Source: **Deploy from a branch**
-3. Branch: **main** → **/ (root)**
-4. Click **Save**
-5. Site will be live at: `https://YOUR_USERNAME.github.io/thoughtcatcher-landing/`
-
-## Repository Structure
-
-```
-.
-├── index.html                  # Main landing page
-├── GOOGLE_FORMS_SETUP.md      # Email collection setup guide
-└── README.md                  # This file
+```sh
+python3 -m http.server 8934 --bind 127.0.0.1
 ```
 
-## Updating
+Open `http://127.0.0.1:8934/`. Use the language menu to read the equivalent page in English, Spanish, German, Korean, Japanese, Russian, French, or Brazilian Portuguese.
 
-To update the landing page:
+## Content and localization
 
-```bash
-# Edit index.html
-git add index.html
-git commit -m "Update landing page"
-git push
+- `content/seo/`: English comparison, feature, alternatives, and brain/behavior article sources.
+- `content/i18n/`: source catalog, seven translation catalogs, page manifest, and pending release review.
+- `scripts/build-content.py`: English article/index builder and shared navigation updates.
+- `scripts/localize.py`: translation extraction and static locale-page generation.
+- `scripts/check-content.py` and `scripts/check-localization.py`: content, link, metadata, and localization validation.
+- `assets/screenshots/`: genuine product screenshots; provenance in `docs/screenshot-provenance.json`.
+- `docs/`: editing workflow, product evidence, research sources, and verification limits.
+
+Follow [the localization workflow](docs/localization.md) when editing content. Changed English units must be translated before rebuilding the complete website.
+
+```sh
+python3 scripts/build-content.py
+python3 scripts/localize.py extract
+# Complete any new/changed translation units before the next step.
+python3 scripts/localize.py build
+python3 scripts/check-content.py
+PYTHONDONTWRITEBYTECODE=1 python3 scripts/check-localization.py
 ```
 
-GitHub Pages will automatically rebuild (takes 1-2 minutes).
+## Before publishing
 
-## Current Status
+Review changes through a pull request. Merging to `main` publishes the committed pages. The privacy and account-deletion guarantees currently await owner confirmation; see `content/i18n/release-review.json`. Keep this rollout in draft until the claims are resolved and the release check passes:
 
-✅ Design complete
-✅ Static founder counter (98 remaining)
-✅ Forms ready for Google Sheets integration
-⏳ Need to connect Google Apps Script URL (see GOOGLE_FORMS_SETUP.md)
+```sh
+PYTHONDONTWRITEBYTECODE=1 python3 scripts/check-localization.py --release
+```
 
-## Tech Stack
+See [content expansion evidence](docs/seo-content-expansion.md), [alternatives research](docs/alternatives-research.md), and [brain article research](docs/brain-research.md) for claim boundaries and source details.
 
-- **Frontend**: Vanilla HTML5, CSS3, JavaScript (ES6)
-- **Hosting**: GitHub Pages
-- **Email Collection**: Google Apps Script → Google Sheets
-- **Font**: Inter (Google Fonts)
-- **Colors**: Burnt Orange (#EA580C) to Golden Amber (#F59E0B)
-
-## License
-
-Proprietary - All rights reserved
+Proprietary — all rights reserved.

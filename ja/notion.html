@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Blurts for Notion - 音声メモを整理されたNotionのタスクに</title>
+  <meta name="description" content="脳はタスク管理アプリではありません。BlurtsとNotion Command Centerで、まとまらない音声メモを整理されたNotionのタスクにしましょう。">
+
+  <meta property="og:title" content="Blurts for Notion">
+  <meta property="og:description" content="忙しくて記録できないときに浮かぶタスクのために。まとまらない思いつきをBlurtsに話し、整理されたタスクとしてNotionに送れます。">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="/assets/blurts-notion-og.png">
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=&#x27;http://www.w3.org/2000/svg&#x27; viewBox=&#x27;0 0 100 100&#x27;%3E%3Crect x=&#x27;8&#x27; y=&#x27;30&#x27; width=&#x27;5&#x27; height=&#x27;40&#x27; rx=&#x27;2.5&#x27; fill=&#x27;%23FF6B35&#x27;/%3E%3Crect x=&#x27;16&#x27; y=&#x27;12&#x27; width=&#x27;5&#x27; height=&#x27;75&#x27; rx=&#x27;2.5&#x27; fill=&#x27;%23FF6B35&#x27;/%3E%3Crect x=&#x27;24&#x27; y=&#x27;22&#x27; width=&#x27;5&#x27; height=&#x27;55&#x27; rx=&#x27;2.5&#x27; fill=&#x27;%23FF6B35&#x27;/%3E%3Crect x=&#x27;32&#x27; y=&#x27;5&#x27; width=&#x27;5&#x27; height=&#x27;90&#x27; rx=&#x27;2.5&#x27; fill=&#x27;%23FF6B35&#x27;/%3E%3Crect x=&#x27;40&#x27; y=&#x27;32&#x27; width=&#x27;5&#x27; height=&#x27;35&#x27; rx=&#x27;2.5&#x27; fill=&#x27;%23FF6B35&#x27;/%3E%3Crect x=&#x27;55&#x27; y=&#x27;28&#x27; width=&#x27;37&#x27; height=&#x27;5&#x27; rx=&#x27;2.5&#x27; fill=&#x27;%232D3748&#x27;/%3E%3Crect x=&#x27;55&#x27; y=&#x27;47&#x27; width=&#x27;30&#x27; height=&#x27;5&#x27; rx=&#x27;2.5&#x27; fill=&#x27;%232D3748&#x27;/%3E%3Crect x=&#x27;55&#x27; y=&#x27;66&#x27; width=&#x27;35&#x27; height=&#x27;5&#x27; rx=&#x27;2.5&#x27; fill=&#x27;%232D3748&#x27;/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-9QP1NHP4F2"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-9QP1NHP4F2');</script>
+
+  <style>
+    :root {
+      --bg: #fffaf4;
+      --surface: #ffffff;
+      --surface-soft: #fff3e6;
+      --text: #241812;
+      --muted: #6f5d52;
+      --muted-2: #8d786b;
+      --line: #ead8c8;
+      --brand: #ff7a3d;
+      --brand-dark: #e65f24;
+      --brand-soft: #ffe3d3;
+      --green: #147a52;
+      --green-soft: #e8f7ef;
+      --purple: #6f4fc8;
+      --purple-soft: #f0ebff;
+      --yellow: #ffbf47;
+      --shadow: 0 18px 60px rgba(71, 41, 20, 0.12);
+      --radius-xl: 28px;
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --max: 1200px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top left, rgba(255, 122, 61, 0.18), transparent 34rem), radial-gradient(circle at top right, rgba(111, 79, 200, 0.12), transparent 30rem), var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+
+    .container { width: min(var(--max), calc(100% - 48px)); margin: 0 auto; }
+
+    .nav {
+      position: sticky; top: 0; z-index: 10;
+      backdrop-filter: blur(14px);
+      background: rgba(255, 250, 244, 0.82);
+      border-bottom: 1px solid rgba(234, 216, 200, 0.8);
+    }
+
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; padding: 20px 24px; gap: 16px; max-width: 1200px; margin: 0 auto; }
+
+    .logo { display: flex; align-items: center; gap: 8px; font-weight: 800; letter-spacing: -0.02em; font-size: 20px; color: var(--text); }
+    .logo svg { width: 32px; height: 32px; }
+
+    .nav-links { display: flex; align-items: center; gap: 20px; font-size: 14px; color: var(--muted); font-weight: 500; }
+    .nav-links a:hover { color: var(--text); }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      min-height: 46px; padding: 12px 18px; border-radius: 999px; font-weight: 750;
+      border: 1px solid transparent; cursor: pointer; font-size: 16px;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+      white-space: nowrap;
+    }
+    .btn:hover { transform: translateY(-1px); }
+
+    .btn-primary { background: var(--brand); color: white; box-shadow: 0 14px 30px rgba(255, 122, 61, 0.28); }
+    .btn-primary:hover { background: var(--brand-dark); }
+
+    .btn-secondary { background: var(--surface); color: var(--text); border-color: var(--line); box-shadow: 0 8px 24px rgba(71, 41, 20, 0.07); }
+    .btn-small { min-height: 38px; padding: 9px 14px; font-size: 14px; }
+
+    .hero { padding: 72px 0 56px; }
+    .hero-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 42px; align-items: center; }
+
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px; padding: 8px 12px;
+      border-radius: 999px; background: var(--brand-soft); color: #9b4218;
+      font-weight: 750; font-size: 14px; margin-bottom: 18px;
+    }
+
+    .hero h1 { font-size: clamp(44px, 6.5vw, 78px); line-height: 0.94; letter-spacing: -0.075em; margin: 0 0 20px; }
+    .hero p { font-size: 20px; color: var(--muted); margin: 0 0 28px; max-width: 700px; }
+
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 16px; }
+    .tiny-note { color: var(--muted-2); font-size: 14px; }
+
+    .hero-card {
+      background: rgba(255, 255, 255, 0.78); border: 1px solid rgba(234, 216, 200, 0.92);
+      border-radius: var(--radius-xl); box-shadow: var(--shadow); padding: 18px; transform: rotate(1deg);
+    }
+
+    .phone-frame {
+      background: #1f1713; border-radius: 32px; padding: 12px;
+      max-width: 380px; margin: 0 auto; box-shadow: 0 24px 60px rgba(36, 24, 18, 0.18);
+    }
+
+    .phone-screen { background: #fffaf4; border-radius: 24px; overflow: hidden; min-height: 560px; padding: 18px; }
+
+    .recording-card { background: white; border: 1px solid var(--line); border-radius: 22px; padding: 18px; margin-bottom: 14px; }
+    .recording-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+
+    .pill {
+      display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px;
+      border-radius: 999px; font-size: 12px; font-weight: 700; background: var(--green-soft); color: var(--green);
+    }
+
+    .wave {
+      height: 46px; border-radius: 14px;
+      background: linear-gradient(90deg, rgba(255, 122, 61, 0.25), rgba(255, 122, 61, 0.08)),
+        repeating-linear-gradient(90deg, transparent 0 9px, rgba(255, 122, 61, 0.65) 9px 13px, transparent 13px 20px);
+      margin: 14px 0;
+    }
+
+    .task-list { display: grid; gap: 10px; margin-top: 14px; }
+    .task-item { background: white; border: 1px solid var(--line); border-radius: 16px; padding: 12px; }
+    .task-title { font-weight: 760; margin-bottom: 6px; }
+    .task-meta { display: flex; gap: 6px; flex-wrap: wrap; }
+    .tag { font-size: 12px; font-weight: 700; color: var(--muted); background: #f8eee5; padding: 4px 8px; border-radius: 999px; }
+
+    section { padding: 64px 0; }
+
+    .section-header { text-align: center; max-width: 760px; margin: 0 auto 36px; }
+    .section-header h2 { font-size: clamp(32px, 4vw, 48px); line-height: 1.02; letter-spacing: -0.055em; margin: 0 0 14px; }
+    .section-header p { font-size: 18px; color: var(--muted); margin: 0; }
+
+    .pain-band {
+      background: #241812; color: white; border-radius: var(--radius-xl);
+      padding: 46px 34px; box-shadow: var(--shadow);
+    }
+    .pain-band h2 { font-size: clamp(32px, 4.5vw, 54px); line-height: 1; letter-spacing: -0.06em; margin: 0 0 16px; }
+    .pain-band p { color: rgba(255, 255, 255, 0.76); font-size: 19px; margin: 0; max-width: 820px; }
+
+    .demo-box { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-xl); box-shadow: var(--shadow); overflow: hidden; }
+    .demo-grid { display: grid; grid-template-columns: 0.95fr 1.05fr; }
+    .demo-left, .demo-right { padding: 28px; }
+    .demo-left { background: var(--surface-soft); border-right: 1px solid var(--line); }
+
+    .label { font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted-2); font-weight: 800; margin-bottom: 12px; }
+    .quote { font-size: 20px; line-height: 1.45; font-weight: 650; letter-spacing: -0.025em; }
+
+    .notion-table { display: grid; gap: 10px; }
+    .notion-row { display: grid; grid-template-columns: 1.4fr 0.85fr 0.65fr 0.75fr; gap: 10px; align-items: center; padding: 12px; border: 1px solid var(--line); border-radius: 14px; background: #fff; font-size: 14px; }
+    .notion-row.header { background: #fbf3ec; color: var(--muted); font-weight: 800; font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; }
+
+    .cards-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-xl); padding: 26px; box-shadow: 0 14px 40px rgba(71, 41, 20, 0.08); }
+    .card h3 { margin: 0 0 10px; font-size: 24px; letter-spacing: -0.04em; }
+    .card p { color: var(--muted); margin: 0 0 18px; }
+
+    .list { display: grid; gap: 10px; margin: 18px 0 22px; padding: 0; list-style: none; }
+    .list li { display: flex; gap: 10px; align-items: flex-start; color: var(--muted); }
+    .check { flex: 0 0 auto; width: 22px; height: 22px; border-radius: 50%; background: var(--green-soft); color: var(--green); display: grid; place-items: center; font-size: 13px; font-weight: 900; margin-top: 1px; }
+
+    .offer {
+      background: radial-gradient(circle at top left, rgba(255, 191, 71, 0.24), transparent 28rem), linear-gradient(135deg, #fff, #fff7ed);
+      border: 1px solid var(--line); border-radius: var(--radius-xl); box-shadow: var(--shadow);
+      padding: 34px; display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 28px; align-items: center;
+    }
+
+    .price-card { background: #241812; color: white; border-radius: 24px; padding: 26px; box-shadow: 0 24px 60px rgba(36, 24, 18, 0.22); }
+    .price-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; margin-bottom: 18px; }
+    .price { font-size: 56px; font-weight: 850; letter-spacing: -0.07em; line-height: 1; }
+    .launch-badge { background: rgba(255, 255, 255, 0.12); border: 1px solid rgba(255, 255, 255, 0.18); color: #ffe3d3; border-radius: 999px; padding: 8px 10px; font-size: 12px; font-weight: 800; white-space: nowrap; }
+    .price-card p { color: rgba(255, 255, 255, 0.74); margin: 0 0 18px; }
+    .price-card .btn { width: 100%; margin-top: 8px; }
+
+    .screenshot-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .screenshot { min-height: 260px; border-radius: 24px; border: 1px solid var(--line); background: linear-gradient(135deg, rgba(255, 122, 61, 0.12), rgba(111, 79, 200, 0.1)), #fff; padding: 18px; display: flex; align-items: center; justify-content: center; text-align: center; color: var(--muted); font-weight: 700; }
+
+    .who-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .mini-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 22px; }
+    .mini-card h3 { margin: 0 0 14px; font-size: 22px; letter-spacing: -0.035em; }
+
+    .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; counter-reset: step; }
+    .step { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 22px; }
+    .step-number { width: 36px; height: 36px; border-radius: 12px; background: var(--brand-soft); color: #9b4218; display: grid; place-items: center; font-weight: 900; margin-bottom: 14px; }
+    .step h3 { margin: 0 0 8px; font-size: 18px; letter-spacing: -0.03em; }
+    .step p { margin: 0; color: var(--muted); font-size: 15px; }
+
+    .faq { max-width: 840px; margin: 0 auto; display: grid; gap: 12px; }
+    details { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 18px 20px; }
+    summary { cursor: pointer; font-weight: 800; letter-spacing: -0.02em; }
+    details p { color: var(--muted); margin: 12px 0 0; }
+
+    .final-cta { text-align: center; background: #241812; color: white; border-radius: var(--radius-xl); padding: 46px 24px; box-shadow: var(--shadow); }
+    .final-cta h2 { margin: 0 0 14px; font-size: clamp(32px, 4vw, 50px); line-height: 1.02; letter-spacing: -0.055em; }
+    .final-cta p { color: rgba(255, 255, 255, 0.74); margin: 0 auto 24px; max-width: 640px; font-size: 18px; }
+
+    .footer { padding: 36px 0; color: var(--muted-2); font-size: 14px; }
+    .footer-inner { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; border-top: 1px solid var(--line); padding-top: 22px; }
+    .footer-links { display: flex; gap: 16px; flex-wrap: wrap; }
+
+    @media (max-width: 900px) {
+      .nav-links { display: none; }
+      .hero { padding-top: 48px; }
+      .hero-grid, .demo-grid, .offer, .cards-2, .who-grid { grid-template-columns: 1fr; }
+      .demo-left { border-right: 0; border-bottom: 1px solid var(--line); }
+      .screenshot-grid { grid-template-columns: 1fr; }
+      .steps { grid-template-columns: 1fr 1fr; }
+      .hero-card { transform: none; }
+    }
+
+    @media (max-width: 560px) {
+      .container { width: min(100% - 22px, var(--max)); }
+      .hero-actions, .btn { width: 100%; }
+      .notion-row { grid-template-columns: 1fr; }
+      .notion-row.header { display: none; }
+      .steps { grid-template-columns: 1fr; }
+      .offer, .card, .demo-left, .demo-right { padding: 20px; }
+      .phone-screen { min-height: 500px; }
+    }
+  </style>
+<!-- i18n-head:start --><link rel="canonical" href="https://blurts.app/ja/notion.html"><link rel="alternate" hreflang="en" href="https://blurts.app/notion.html"><link rel="alternate" hreflang="es" href="https://blurts.app/es/notion.html"><link rel="alternate" hreflang="de" href="https://blurts.app/de/notion.html"><link rel="alternate" hreflang="ko" href="https://blurts.app/ko/notion.html"><link rel="alternate" hreflang="ja" href="https://blurts.app/ja/notion.html"><link rel="alternate" hreflang="ru" href="https://blurts.app/ru/notion.html"><link rel="alternate" hreflang="fr" href="https://blurts.app/fr/notion.html"><link rel="alternate" hreflang="pt-BR" href="https://blurts.app/pt-BR/notion.html"><link rel="alternate" hreflang="x-default" href="https://blurts.app/notion.html"><meta property="og:locale" content="ja_JP"><link rel="stylesheet" href="/css/i18n.css?v=84b7d42a3a"><script>window.BLURTS_LANGUAGE="ja";window.BLURTS_STRINGS={"Get Blurts for {platform}": "{platform}用Blurtsを入手", "Also on {platform}.": "{platform}でも使えます。", "Session ID: {id}": "セッションID：{id}", "Authorization Failed": "認証に失敗しました", "Something went wrong during authorization.": "認証中に問題が発生しました。", "Need help?": "お困りですか？", "Please close this page and try signing in to Blurts again.": "このページを閉じて、Blurtsへのサインインをもう一度お試しください。", "Missing Authorization Code": "認証コードがありません", "We didn't receive an authorization code from Notion.": "Notionから認証コードを受け取れませんでした。", "What to do:": "対処方法：", "Close this page and try signing in to Blurts again. If the problem persists, please restart the Blurts app.": "このページを閉じて、Blurtsへのサインインをもう一度お試しください。問題が続く場合は、Blurtsアプリを再起動してください。", "Authorization Successful!": "認証が完了しました！", "Opening Blurts app...": "Blurtsアプリを開いています...", "App didn't open?": "アプリが開きませんか？", "If the Blurts app didn't open automatically, please open it manually. You can close this page now.": "Blurtsアプリが自動で開かない場合は、手動で開いてください。このページは閉じて構いません。", "Network error. Please try again or email us directly at support@blurts.app": "ネットワークエラーです。もう一度お試しいただくか、support@blurts.appに直接メールしてください。", "Language": "言語", "Choose your language": "言語を選択", "App screenshots are shown in their original language.": "アプリのスクリーンショットは元の言語で表示しています。"};
+function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.keys(values||{}).forEach(function(k){text=text.split('{'+k+'}').join(values[k]);});return text;}
+</script><script defer src="/js/i18n.js?v=a052dee056"></script><!-- i18n-head:end --></head>
+
+<body><!-- i18n-bar:start --><div class="locale-bar"><details class="language-menu"><summary aria-label="言語を選択"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg><span>日本語</span><svg class="language-chevron" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="m3 4.5 3 3 3-3"/></svg></summary><div class="language-options" aria-label="言語"><a href="/notion.html" lang="en" hreflang="en">English</a><a href="/es/notion.html" lang="es" hreflang="es">Español</a><a href="/de/notion.html" lang="de" hreflang="de">Deutsch</a><a href="/ko/notion.html" lang="ko" hreflang="ko">한국어</a><a href="/ja/notion.html" lang="ja" hreflang="ja" aria-current="true">日本語</a><a href="/ru/notion.html" lang="ru" hreflang="ru">Русский</a><a href="/fr/notion.html" lang="fr" hreflang="fr">Français</a><a href="/pt-BR/notion.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></div></details></div><!-- i18n-bar:end -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="logo" href="/ja/">
+        <svg viewbox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="30" width="5" height="40" rx="2.5" fill="#ff6847"></rect><rect x="16" y="12" width="5" height="75" rx="2.5" fill="#ff6847"></rect><rect x="24" y="22" width="5" height="55" rx="2.5" fill="#ff6847"></rect><rect x="32" y="5" width="5" height="90" rx="2.5" fill="#ff6847"></rect><rect x="40" y="32" width="5" height="35" rx="2.5" fill="#ff6847"></rect><rect x="55" y="28" width="37" height="5" rx="2.5" fill="#0f172a"></rect><rect x="55" y="47" width="30" height="5" rx="2.5" fill="#0f172a"></rect><rect x="55" y="66" width="35" height="5" rx="2.5" fill="#0f172a"></rect></svg>
+        <span>Blurts</span>
+      </a>
+
+      <nav class="nav-links" aria-label="メインナビゲーション">
+        <a href="#pain" onclick="gtag(&#x27;event&#x27;,&#x27;click&#x27;,{event_category:&#x27;Nav&#x27;,event_label:&#x27;Pain&#x27;});">困りごと</a>
+        <a href="#demo" onclick="gtag(&#x27;event&#x27;,&#x27;click&#x27;,{event_category:&#x27;Nav&#x27;,event_label:&#x27;Demo&#x27;});">デモ</a>
+        <a href="#command-center" onclick="gtag(&#x27;event&#x27;,&#x27;click&#x27;,{event_category:&#x27;Nav&#x27;,event_label:&#x27;Command Center&#x27;});">Command Center</a>
+        <a href="#how-it-works" onclick="gtag(&#x27;event&#x27;,&#x27;click&#x27;,{event_category:&#x27;Nav&#x27;,event_label:&#x27;How it works&#x27;});">使い方</a>
+        <a href="#faq" onclick="gtag(&#x27;event&#x27;,&#x27;click&#x27;,{event_category:&#x27;Nav&#x27;,event_label:&#x27;FAQ&#x27;});">よくある質問</a>
+        <a class="btn btn-primary btn-small" href="https://www.notion.com/templates/voice-to-task-command-center" target="_blank" rel="noopener noreferrer" onclick="gtag(&#x27;event&#x27;,&#x27;click&#x27;,{event_category:&#x27;CTA&#x27;,event_label:&#x27;Nav - Get the bundle&#x27;});">バンドルを入手</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow"><svg viewbox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" width="18" height="18"><rect x="8" y="30" width="5" height="40" rx="2.5" fill="#ff6847"></rect><rect x="16" y="12" width="5" height="75" rx="2.5" fill="#ff6847"></rect><rect x="24" y="22" width="5" height="55" rx="2.5" fill="#ff6847"></rect><rect x="32" y="5" width="5" height="90" rx="2.5" fill="#ff6847"></rect><rect x="40" y="32" width="5" height="35" rx="2.5" fill="#ff6847"></rect><rect x="55" y="28" width="37" height="5" rx="2.5" fill="#2D3748"></rect><rect x="55" y="47" width="30" height="5" rx="2.5" fill="#2D3748"></rect><rect x="55" y="66" width="35" height="5" rx="2.5" fill="#2D3748"></rect></svg> Blurts for Notion <img src="/assets/notion-logo.webp" alt="Notion" width="18" height="18" style="vertical-align: -2px;"></div>
+
+          <h1>脳はタスク管理アプリではありません。</h1>
+
+          <p>赤ちゃんを抱いているとき、外を歩くとき、夕食を作るとき、車に座っているとき、眠ろうとするとき。いちばん困るタイミングで、あれこれ思い出します。Blurtsはまとまらない思いつきを声に出し、実行できる整理されたタスクとしてNotionへ送るのを助けます。</p>
+
+          <div class="hero-actions"><a class="btn btn-primary" href="https://www.notion.com/templates/voice-to-task-command-center" target="_blank" rel="noopener noreferrer" onclick="gtag(&#x27;event&#x27;,&#x27;click&#x27;,{event_category:&#x27;CTA&#x27;,event_label:&#x27;Hero - Get Command Center&#x27;});">Notion Command Centerを入手</a> <a class="btn btn-secondary" href="https://apps.apple.com/us/app/blurts-voice-to-any-task-app/id6759391044" target="_blank" rel="noopener noreferrer" onclick="gtag(&#x27;event&#x27;,&#x27;click&#x27;,{event_category:&#x27;CTA&#x27;,event_label:&#x27;Hero - Download iOS&#x27;});">iOS用をダウンロード</a> <a class="btn btn-secondary" href="https://play.google.com/store/apps/details?id=com.blurts.app" target="_blank" rel="noopener noreferrer" onclick="gtag(&#x27;event&#x27;,&#x27;click&#x27;,{event_category:&#x27;CTA&#x27;,event_label:&#x27;Hero - Download Android&#x27;});">Android用をダウンロード</a></div>
+
+          <div class="tiny-note">発売記念バンドルにはNotion Command Center＋Blurts Proの3か月分が含まれます。</div>
+        </div>
+
+        <div class="hero-card" aria-label="Blurtsアプリのプレビュー">
+          <div class="phone-frame">
+            <div class="phone-screen">
+              <div class="recording-card">
+                <div class="recording-top"><strong>思いつくまま声にする</strong> <span class="pill">録音中</span></div>
+                <div class="wave" aria-hidden="true"></div>
+                <p style="color: var(--muted); margin: 0;">「ああ、明日小児科に電話して、なくなる前にウェットティッシュを買って、あのAmazonの荷物を期限前に返品して、いつも忘れるから保育園の書類の状況も確認しなきゃ。」</p>
+              </div>
+
+              <div class="task-list">
+                <div class="task-item">
+                  <div class="task-title">小児科に電話する</div>
+                  <div class="task-meta"><span class="tag">健康 / 赤ちゃん</span><span class="tag">明日</span><span class="tag">高</span></div>
+                </div>
+                <div class="task-item">
+                  <div class="task-title">ウェットティッシュを買う</div>
+                  <div class="task-meta"><span class="tag">買い物</span><span class="tag">中</span></div>
+                </div>
+                <div class="task-item">
+                  <div class="task-title">Amazonの荷物を返品する</div>
+                  <div class="task-meta"><span class="tag">用事</span><span class="tag">期限</span></div>
+                </div>
+                <div class="task-item">
+                  <div class="task-title">保育園の書類の状況を確認する</div>
+                  <div class="task-meta"><span class="tag">待ち</span><span class="tag">今週</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pain">
+      <div class="container">
+        <div class="pain-band">
+          <h2>怠けているから忘れるのではありません。</h2>
+          <p>仕事、家族、用事、予定、メッセージ、書類、買い物、フォローアップ、日々の雑務へと頭が絶えず切り替わるから忘れるのです。Blurtsは、忙しくて記録できないときに浮かぶタスクのためのものです。</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="cards-2">
+          <div class="card">
+            <h3>手がふさがっているときに、用件は浮かびます。</h3>
+            <p>買い物袋を持ちながら予約を思い出し、おむつを替えながら保育園の書類を思い出し、エレベーターへ歩きながらAmazonの返品を思い出します。Notionを開けるころには、その考えは消えています。</p>
+          </div>
+          <div class="card">
+            <h3>そして、ストレスになって戻ってきます。</h3>
+            <p>忘れた用件は消えません。「何をするはずだった？」「返信した？」「今日までだった？」と、頭の片隅で鳴り続けます。Blurtsは、思いつきが頭の中の雑音になる前に置く場所を作ります。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="demo">
+      <div class="container">
+        <div class="section-header">
+          <h2>まとまらないまま話して、整理はBlurtsに任せましょう。</h2>
+          <p>日常を止め、Notionを開き、正しいデータベースを選び、完璧なタイトルを考え、日付を決めて分類する必要はありません。頭にあることを、そのまま話してください。</p>
+        </div>
+
+        <div class="demo-box">
+          <div class="demo-grid">
+            <div class="demo-left">
+              <div class="label"><svg viewbox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" width="16" height="16" style="vertical-align: -2px;"><rect x="8" y="30" width="5" height="40" rx="2.5" fill="#ff6847"></rect><rect x="16" y="12" width="5" height="75" rx="2.5" fill="#ff6847"></rect><rect x="24" y="22" width="5" height="55" rx="2.5" fill="#ff6847"></rect><rect x="32" y="5" width="5" height="90" rx="2.5" fill="#ff6847"></rect><rect x="40" y="32" width="5" height="35" rx="2.5" fill="#ff6847"></rect><rect x="55" y="28" width="37" height="5" rx="2.5" fill="#2D3748"></rect><rect x="55" y="47" width="30" height="5" rx="2.5" fill="#2D3748"></rect><rect x="55" y="66" width="35" height="5" rx="2.5" fill="#2D3748"></rect></svg> Blurtsに話します</div>
+              <div class="quote">「ああ、明日小児科に電話して、なくなる前にウェットティッシュを買って、あのAmazonの荷物を期限前に返品して、いつも忘れるから保育園の書類の状況も確認しなきゃ。」</div>
+            </div>
+            <div class="demo-right">
+              <div class="label"><img src="/assets/notion-logo.webp" alt="Notion" width="16" height="16" style="vertical-align: -2px; display: inline;"> Notionに届きます</div>
+              <div class="notion-table">
+                <div class="notion-row header"><div>Task</div><div>領域</div><div>期限</div><div>優先度</div></div>
+                <div class="notion-row"><strong>小児科に電話する</strong><span>健康 / 赤ちゃん</span><span>明日</span><span>高</span></div>
+                <div class="notion-row"><strong>ウェットティッシュを買う</strong><span>買い物</span><span>-</span><span>中</span></div>
+                <div class="notion-row"><strong>Amazonの荷物を返品する</strong><span>用事</span><span>期限</span><span>中</span></div>
+                <div class="notion-row"><strong>保育園の書類の状況を確認する</strong><span>待ち</span><span>今週</span><span>高</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-header">
+          <h2>BlurtsとNotionを使う、2つの方法。</h2>
+          <p>自分のNotionの環境を使うか、まとまらない音声記録のために作られた仕組みから始めましょう。</p>
+        </div>
+
+        <div class="cards-2">
+          <div class="card">
+            <div class="eyebrow">方法A</div>
+            <h3>既存のNotionデータベースを使う</h3>
+            <p>タスクデータベースはすでにありますか。Blurtsに接続してデータベースを選び、音声で作ったタスクを自分の環境へ送りましょう。</p>
+            <ul class="list">
+              <li><span class="check">&#10003;</span><span>Notionワークスペースに接続</span></li>
+              <li><span class="check">&#10003;</span><span>既存のタスクデータベースを選択</span></li>
+              <li><span class="check">&#10003;</span><span>音声メモを録音し、整理されたタスクを作成</span></li>
+            </ul>
+            <a class="btn btn-secondary" href="https://apps.apple.com/us/app/blurts-voice-to-any-task-app/id6759391044" target="_blank" rel="noopener noreferrer" onclick="gtag(&#x27;event&#x27;,&#x27;click&#x27;,{event_category:&#x27;CTA&#x27;,event_label:&#x27;Option A - Download iOS&#x27;});">iOS用をダウンロード</a>
+            <a class="btn btn-secondary" href="https://play.google.com/store/apps/details?id=com.blurts.app" target="_blank" rel="noopener noreferrer" onclick="gtag(&#x27;event&#x27;,&#x27;click&#x27;,{event_category:&#x27;CTA&#x27;,event_label:&#x27;Option A - Download Android&#x27;});">Android用をダウンロード</a>
+          </div>
+
+          <div class="card">
+            <div class="eyebrow">方法B</div>
+            <h3>Notion Command Centerから始める</h3>
+            <p>まだ信頼できるタスク管理の仕組みがありませんか。一日を中断させ、集中を奪い、書く前に消えてしまう小さな用件のためのNotionワークスペースから始めましょう。</p>
+            <ul class="list">
+              <li><span class="check">&#10003;</span><span>構築済みのタスクデータベースとビュー</span></li>
+              <li><span class="check">&#10003;</span><span>設定ガイドと音声コマンドの例</span></li>
+              <li><span class="check">&#10003;</span><span>Blurts Proの3か月分を含む</span></li>
+            </ul>
+            <a class="btn btn-primary" href="https://www.notion.com/templates/voice-to-task-command-center" target="_blank" rel="noopener noreferrer" onclick="gtag(&#x27;event&#x27;,&#x27;click&#x27;,{event_category:&#x27;CTA&#x27;,event_label:&#x27;Option B - Get Launch Bundle&#x27;});">発売記念バンドルを入手</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="command-center">
+      <div class="container">
+        <div class="offer">
+          <div>
+            <div class="eyebrow">発売記念バンドル</div>
+            <h2 style="font-size: clamp(32px, 4vw, 52px); line-height: 1.02; letter-spacing: -0.055em; margin: 0 0 14px;">Blurts Notion Command Center</h2>
+            <p style="font-size: 18px; color: var(--muted); margin: 0 0 22px;">頭の中でいつももう一つ用件を抱える人のための、音声を中心にしたNotionのタスク管理です。まとまらない思いつきをBlurtsに話すと、実生活に合わせて整理済みのワークスペースに届きます。</p>
+            <ul class="list">
+              <li><span class="check">&#10003;</span><span>Master Tasksデータベース</span></li>
+              <li><span class="check">&#10003;</span><span>Inbox、Today、This Week、Errands、Waiting Onのビュー</span></li>
+              <li><span class="check">&#10003;</span><span>Weekly Resetページ</span></li>
+              <li><span class="check">&#10003;</span><span>Blurts設定ガイド</span></li>
+              <li><span class="check">&#10003;</span><span>音声コマンド早見表</span></li>
+              <li><span class="check">&#10003;</span><span>Blurts Proを3か月利用可能</span></li>
+            </ul>
+          </div>
+
+          <div class="price-card">
+            <div style="font-weight: 800; color: #ffe3d3; margin-bottom: 18px;">無料Notionテンプレート</div>
+            <p>Notionテンプレート、設定ガイド、音声の例、Blurts Proの3か月分を含み、音声からNotionへの流れを十分に試せます。</p>
+            <a class="btn btn-primary" href="https://www.notion.com/templates/voice-to-task-command-center" target="_blank" rel="noopener noreferrer" onclick="gtag(&#x27;event&#x27;,&#x27;click&#x27;,{event_category:&#x27;CTA&#x27;,event_label:&#x27;Offer - Get Command Center&#x27;});">Command Centerを入手</a>
+            <p style="font-size: 13px; margin-top: 14px;">3か月後は無料版を使い続けるか、Blurtsの有料プランにアップグレードできます。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screenshots section - uncomment when images are ready
+    <section aria-label="Screenshots">
+      <div class="container">
+        <div class="section-header">
+          <h2>Built for real-life brain dumps.</h2>
+          <p>Capture the tasks that show up while you're walking, cooking, commuting, parenting, working, or trying to sleep.</p>
+        </div>
+        <div class="screenshot-grid">
+          <div class="screenshot">Replace with screenshot:<br />Blurts recording screen</div>
+          <div class="screenshot">Replace with screenshot:<br />Extracted task preview</div>
+          <div class="screenshot">Replace with screenshot:<br />Notion Command Center</div>
+        </div>
+      </div>
+    </section>
+    -->
+
+    <section>
+      <div class="container">
+        <div class="section-header">
+          <h2>頭の中で、いつももう一つの用件を抱えている人へ。</h2>
+          <p>Blurts for Notionは、一日を中断させ、集中を奪い、ようやく書く時間ができたとたんに消えてしまう小さな用件のためのものです。</p>
+        </div>
+        <div class="who-grid">
+          <div class="mini-card">
+            <h3>こんな方に向いています...</h3>
+            <ul class="list">
+              <li><span class="check">&#10003;</span><span>立ち止まって入力できないときに用件を思い出す</span></li>
+              <li><span class="check">&#10003;</span><span>Notionを使っているけれど、開くまでが面倒に感じる</span></li>
+              <li><span class="check">&#10003;</span><span>用事、フォローアップ、予定、事務作業で頭がいっぱい</span></li>
+              <li><span class="check">&#10003;</span><span>用件が不安になる前に、頭の外に出したい</span></li>
+            </ul>
+          </div>
+          <div class="mini-card">
+            <h3>こんな方には向いていません...</h3>
+            <ul class="list">
+              <li><span class="check">&times;</span><span>Notionを使っていない</span></li>
+              <li><span class="check">&times;</span><span>本格的な総合プロジェクト管理ツールがほしい</span></li>
+              <li><span class="check">&times;</span><span>すべてのタスクを手入力したい</span></li>
+              <li><span class="check">&times;</span><span>複雑なオールインワンのセカンドブレインがほしい</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how-it-works">
+      <div class="container">
+        <div class="section-header">
+          <h2>使い方。</h2>
+          <p>一度設定すれば、頭がいっぱいになるたびに声でタスクを記録できます。</p>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <div class="step-number">1</div>
+            <h3>テンプレートを複製</h3>
+            <p>自分のワークスペースでBlurts Notion Command Centerから始めましょう。</p>
+          </div>
+          <div class="step">
+            <div class="step-number">2</div>
+            <h3>Blurtsをインストール</h3>
+            <p>iOSまたはAndroidでBlurtsをダウンロードし、Notionワークスペースに接続してください。</p>
+          </div>
+          <div class="step">
+            <div class="step-number">3</div>
+            <h3>思いつきを話し始める</h3>
+            <p>まとまらない思いつきを録音し、整理されたNotionのタスクになる様子を見てください。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <div class="container">
+        <div class="section-header">
+          <h2>Command Centerを入手</h2>
+          <p>Blurts＋Notionの流れ全体を試す、いちばん簡単な方法です。</p>
+        </div>
+        <div class="card" style="max-width: 720px; margin: 0 auto; text-align: center;">
+          <div class="eyebrow">Blurts Notion Command Center</div>
+          <div style="font-size: 64px; font-weight: 850; letter-spacing: -0.08em; line-height: 1;">無料</div>
+          <p style="font-size: 18px; max-width: 560px; margin: 14px auto 24px;">Notion Command Centerテンプレート、設定ガイド、音声コマンドの例、日常の使い方、Blurts Proの3か月分が含まれます。</p>
+          <a class="btn btn-primary" id="pricingCTA" href="https://www.notion.com/templates/voice-to-task-command-center" target="_blank" rel="noopener noreferrer" onclick="gtag(&#x27;event&#x27;,&#x27;click&#x27;,{event_category:&#x27;CTA&#x27;,event_label:&#x27;Pricing - Get Launch Bundle&#x27;});">発売記念バンドルを入手</a>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="container">
+        <div class="section-header">
+          <h2>よくある質問</h2>
+          <p>始める前に知っておきたいこと。</p>
+        </div>
+        <div class="faq">
+          <details><summary>Notionは必要ですか？</summary><p>はい。この版は、Notionデータベースにつながる音声タスク記録を求めるNotionユーザーのために作られています。</p></details>
+          <details><summary>Blurts Proは必要ですか？</summary><p>発売記念バンドルにはBlurts Proの3か月分が含まれ、音声からNotionへの流れを十分に試せます。</p></details>
+          <details><summary>自分のNotionデータベースを使えますか？</summary><p>はい。既存のタスクデータベースでBlurtsを使うか、付属のCommand Centerテンプレートから始められます。</p></details>
+          <details><summary>分類をカスタマイズできますか？</summary><p>はい。Notion内で領域、優先度、状態、ビューの名前を変えられます。テンプレートは変更できない設定ではなく、始めるための仕組みです。</p></details>
+          <details><summary>iOSとAndroidで使えますか？</summary><p>はい。Blurtsは<a href="https://apps.apple.com/us/app/blurts-voice-to-any-task-app/id6759391044" target="_blank" rel="noopener noreferrer" style="color: var(--brand); font-weight: 600;">iOS</a>と<a href="https://play.google.com/store/apps/details?id=com.blurts.app" target="_blank" rel="noopener noreferrer" style="color: var(--brand); font-weight: 600;">Android</a>の両方で使えます。</p></details>
+          <details><summary>Blurts Proの3か月が終わるとどうなりますか？</summary><p>Blurtsの無料版を使い続けるか、有料プランにアップグレードできます。</p></details>
+          <details><summary>生活全体を管理するプランナーですか？</summary><p>いいえ。音声でのタスク記録、用事、フォローアップ、週ごとのタスク整理に、あえて用途を絞っています。巨大なセカンドブレインのテンプレートではありません。</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="final-cta">
+          <h2>小さなタスクまで、全部頭で抱えなくて大丈夫です。</h2>
+          <p>一度話して、整理されたNotionのタスクにするのはBlurtsに任せましょう。「何か忘れている」という感覚を抱え続けずに、日常へ戻れます。</p>
+          <a class="btn btn-primary" href="https://www.notion.com/templates/voice-to-task-command-center" target="_blank" rel="noopener noreferrer" onclick="gtag(&#x27;event&#x27;,&#x27;click&#x27;,{event_category:&#x27;CTA&#x27;,event_label:&#x27;Final CTA - Get Launch Bundle&#x27;});">発売記念バンドルを入手</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>&copy; 2026 Blurts. すべての権利を留保します。</div>
+      <div class="footer-links"><a href="/ja/">ホーム</a> <a href="https://apps.apple.com/us/app/blurts-voice-to-any-task-app/id6759391044" target="_blank" rel="noopener noreferrer">iOS</a> <a href="https://play.google.com/store/apps/details?id=com.blurts.app" target="_blank" rel="noopener noreferrer">Android</a> <a href="/ja/privacy.html">プライバシー</a> <a href="mailto:support@blurts.app">サポート</a></div>
+    </div>
+  </footer>
+</body>
+</html>

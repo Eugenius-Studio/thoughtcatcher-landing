@@ -1,0 +1,584 @@
+[
+  {
+    "slug": "alternatives-to-apple-notes",
+    "title": "Alternatives to Apple Notes for a lasting note library",
+    "description": "Compare OneNote, Bear, Joplin, and Evernote for everyday notes, attachments, organization, and a careful move from Apple Notes.",
+    "category": "Alternatives",
+    "status": "current",
+    "preview": false,
+    "cta": false,
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "verifiedAt": "2026-12-05",
+    "sections": [
+      {
+        "heading": "Start with the notes you actually keep",
+        "paragraphs": [
+          "An Apple Notes replacement should hold the material you return to: instructions, meeting notes, receipts, sketches, and useful scraps. A task manager with a notes field does not replace that library. The closest choice depends on whether you value freeform pages, writing, portable files, or a searchable collection of documents.",
+          "Written by the Blurts team, this guide uses editorial criteria based on the note-taking job and official documentation reviewed on December 5, 2026. These are workflow comparisons, not measured similarity scores. The four candidates below each preserve a substantial part of the job, with different compromises."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Microsoft OneNote: for notebooks with room to spread out",
+        "paragraphs": [
+          "[OneNote](https://support.microsoft.com/en-us/onenote/onenote-help-and-learning/introducing-onenote) organizes material into notebooks, sections, and pages. Its freeform canvas lets you place text and other content around a page instead of keeping everything in one vertical document. It is a sensible shortlist choice when an Apple Notes folder has become a substantial home, study, or work reference library.",
+          "Imagine a room renovation: measurements on one side, decisions on another, and a separate page for each supplier. That spatial freedom can help, but it also introduces layout choices. Try retrieving a detail on your smallest screen before committing to elaborate pages."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Bear: for a writing-centered personal collection",
+        "paragraphs": [
+          "[Bear](https://bear.app/) combines Markdown writing, tags, and support for images and tables. It suits people whose most valuable notes are drafts, observations, and explanations. Its [documented export formats](https://bear.app/faq/export-your-notes/) also make it worth evaluating when reusable text matters more than recreating every Apple Notes feature.",
+          "Bear now has a browser version, but read its [web requirements](https://bear.app/faq/bear-web-requirements-and-limitations/): access depends on an eligible Pro subscription and existing iCloud sync from an Apple device. Bear Web cannot access notes when Advanced Data Protection is enabled. Treat those requirements as selection constraints, especially if browser access is your reason for switching."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Joplin: for explicit file and sync choices",
+        "paragraphs": [
+          "[Joplin](https://joplinapp.org/) offers rich-text and Markdown editing, multimedia attachments, a web clipper, and apps across major desktop and mobile platforms. It supports several sync destinations. That makes it relevant when you want to choose how your note collection is organized and synchronized rather than simply follow your phone ecosystem.",
+          "The trade-off is making those choices yourself. Start with one notebook and one sync destination. Joplin documents [imports and exports](https://joplinapp.org/help/apps/import_export/), including its own JEX backup format; that does not establish a lossless route from Apple Notes. Check the exact format you can export and the importer you intend to use."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Evernote: for captured reference material",
+        "paragraphs": [
+          "[Evernote](https://evernote.com/features) brings together notes, web clipping, document scanning, and search within images and documents. It deserves a look if your library is mostly things you collect: research pages, paperwork, product information, and notes explaining why you saved them.",
+          "The useful question is whether it helps you retrieve an answer. Save a small set of realistic material, then look for a sentence you only half remember. Review the current plan limits for your expected collection and devices. A strong capture system is less useful if the plan you intend to keep cannot accommodate your ordinary volume."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Choose by your hardest recurring job",
+        "paragraphs": [
+          "Use your most demanding ordinary note as the deciding example. A kitchen repair note might contain a photograph, a supplier link, a measurement, and a shared decision. A writing notebook might contain nothing but text. Those are different requirements even if both live in Apple Notes today.",
+          "If your current shared notes already work well for everyone involved, include staying with Apple Notes in the decision. Moving makes sense when it solves a persistent limitation, not merely because another app has a longer feature list."
+        ],
+        "bullets": [
+          "Choose OneNote to evaluate spacious pages and a notebook hierarchy.",
+          "Choose Bear to evaluate writing, tags, and reusable text exports.",
+          "Choose Joplin to evaluate platform coverage and explicit sync or file choices.",
+          "Choose Evernote to evaluate capture and retrieval of reference material."
+        ]
+      },
+      {
+        "heading": "Move ten representative notes before moving everything",
+        "paragraphs": [
+          "Keep the original library intact while you try the destination. Choose ten notes covering plain text, a checklist, a table, an attachment, a long note, and anything you share. Use the export and import paths documented for your actual app versions. Copying text can be a useful fallback for a small collection, but it is not a metadata-preserving migration.",
+          "Open every sample on the devices you use. Check attachment readability, checklist state, internal links, dates, and organization. Recreate a shared note with a willing collaborator and confirm access from their account. After a week, ask whether finding and updating information became easier. Migrate the remaining material only once you know which details need manual repair."
+        ],
+        "bullets": []
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Which alternative is closest to Apple Notes overall?",
+        "a": "There is no single equivalent for every library. Start with OneNote for mixed pages, Bear for writing, Joplin for file and sync choices, or Evernote for collected reference material."
+      },
+      {
+        "q": "Will an export preserve shared access and note links?",
+        "a": "Do not assume so. Test content and permissions separately, retain the originals, and check the destination’s current import documentation."
+      }
+    ],
+    "sources": [
+      {
+        "label": "OneNote introduction",
+        "url": "https://support.microsoft.com/en-us/onenote/onenote-help-and-learning/introducing-onenote"
+      },
+      {
+        "label": "Bear features",
+        "url": "https://bear.app/"
+      },
+      {
+        "label": "Bear export formats",
+        "url": "https://bear.app/faq/export-your-notes/"
+      },
+      {
+        "label": "Bear Web requirements and limitations",
+        "url": "https://bear.app/faq/bear-web-requirements-and-limitations/"
+      },
+      {
+        "label": "Joplin overview",
+        "url": "https://joplinapp.org/"
+      },
+      {
+        "label": "Joplin import and export documentation",
+        "url": "https://joplinapp.org/help/apps/import_export/"
+      },
+      {
+        "label": "Evernote features",
+        "url": "https://evernote.com/features"
+      }
+    ]
+  },
+  {
+    "slug": "alternatives-to-google-keep",
+    "title": "Alternatives to Google Keep for quick notes and everyday lists",
+    "description": "Compare Zoho Notebook, Apple Notes, and Evernote as Google Keep replacements for quick text, photos, audio, and everyday checklists.",
+    "category": "Alternatives",
+    "status": "current",
+    "preview": false,
+    "cta": false,
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "verifiedAt": "2026-12-05",
+    "sections": [
+      {
+        "heading": "Keep the quick-capture habit",
+        "paragraphs": [
+          "A useful Google Keep alternative should let you save a small thought before it disappears and find it without maintaining a complicated system. Short checklists, a parking detail, a photograph of a label, and a few lines for someone else are different from managing a project. This shortlist stays with notes apps.",
+          "Written by the Blurts team using official documentation reviewed on December 5, 2026, this shortlist compares three notes apps that retain a mixed-media capture workflow. Our editorial criteria are capture format, retrieval, sharing, and device access. Each can hold more than typed text, while organization and everyday access differ."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Zoho Notebook: for different kinds of small notes",
+        "paragraphs": [
+          "[Zoho Notebook](https://www.zoho.com/notebook/) uses distinct cards for text, checklists, audio, photographs, sketches, and files. It also supports notebooks, tags, and collaboration. This makes it a relevant first candidate if Keep is your pocket collection of varied material rather than only a list of typed reminders.",
+          "Try the same everyday sequence you use now: record a measurement, photograph the matching item, and keep a short buying checklist. Decide whether the card types help you recognize information or make capture feel more involved. Review the current plan and sharing controls for your expected use; similar-looking cards do not guarantee identical behavior."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Apple Notes: for a collection centered on Apple devices",
+        "paragraphs": [
+          "[Apple Notes](https://support.apple.com/en-us/118442) supports checklists, pinning, sketches, scanned documents, and attachments. It is a close candidate when you use Keep for small notes but increasingly need richer documents. Apple notes that feature availability differs when notes are stored with other email providers rather than iCloud or locally. Apple also documents [recording audio inside a note](https://support.apple.com/en-euro/guide/iphone/iphbe11247b5/ios), which matters if you use Keep for short spoken memos.",
+          "Its [iCloud collaboration](https://support.apple.com/guide/iphone/share-and-collaborate-iphe4d04f674/26/ios/26) can support a shared note or folder. Before moving a household list, make sure the other person can open and edit it in their normal setup. The deciding factor is the whole group’s access, not just how convenient the app feels on your own phone."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Evernote: for quick notes with pictures and audio",
+        "paragraphs": [
+          "[Evernote](https://help.evernote.com/hc/en-us/articles/208314478-Take-notes) supports text, images, attachments, checklists, and audio in notes. Its [audio documentation](https://help.evernote.com/hc/en-us/articles/46398549125011-Audio-recording-in-Evernote) distinguishes short voice notes from meeting recording, so the basic job can remain a quick personal memo rather than a full meeting workflow.",
+          "For example, save a photograph of a replacement part, add its measurements, and include a short checklist of questions for the shop. Later, append the answer instead of creating a separate task system. Evernote offers more surrounding features than this routine needs; judge the capture path and current plan limits before moving. The close match is preserving the small mixed-media note, not taking on every planning feature."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Use the kind of note as your decision guide",
+        "paragraphs": [
+          "Begin with Zoho Notebook if distinct cards help you recognize text, photographs, and recordings. Try Apple Notes if your devices and collaborators fit its setup. Consider Evernote when you want small mixed-media notes that can stay together as you add information. All three deserve a trial with your actual capture formats, not only a typed shopping list.",
+          "Also separate personal organization from shared content. Google documents that Keep [labels, colors, and pins](https://support.google.com/keep/answer/6191044?co=GENIE.Platform%3DDesktop&hl=en) are personal even when the note is shared. A collaborator may not use your visual system today; a replacement should be judged on the shared information both of you can actually see."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Run a five-day pocket-note trial",
+        "paragraphs": [
+          "Use one candidate for new, low-stakes notes for five days. Keep your existing collection accessible. Capture the kinds of details you genuinely encounter rather than filling a demo notebook with perfect examples. At the end of each day, remove disposable scraps and keep what you expect to need again.",
+          "At the end of the trial, search for an item by a word you remember, reopen a note on another device, and edit one shared list from both accounts. If those actions work for you, investigate the documented export and import route. There is no need to migrate years of expired shopping lists just to adopt a new capture habit."
+        ],
+        "bullets": [
+          "Save a short text note and retrieve it without remembering its title.",
+          "Include an image or recording if that is part of your real routine.",
+          "Check whether a checklist item needs an actual timed alert; a checkbox alone does not provide one.",
+          "Inspect transferred text, attachments, and shared access before deleting any originals."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is a task manager a close Google Keep replacement?",
+        "a": "Only for the action-list portion of your use. It will not automatically replace photo notes, reference scraps, or freeform writing, so decide which job you are moving."
+      },
+      {
+        "q": "Which option should I try first for mixed-media scraps?",
+        "a": "Zoho Notebook is a useful first candidate if you like recognizable note cards. Compare it with Apple Notes or Evernote using the same photograph, short recording, and checklist, then choose the capture path you prefer."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Zoho Notebook features",
+        "url": "https://www.zoho.com/notebook/"
+      },
+      {
+        "label": "Apple Notes capabilities",
+        "url": "https://support.apple.com/en-us/118442"
+      },
+      {
+        "label": "Sharing and collaboration in Apple Notes",
+        "url": "https://support.apple.com/guide/iphone/share-and-collaborate-iphe4d04f674/26/ios/26"
+      },
+      {
+        "label": "Google Keep labels, colors, and pins",
+        "url": "https://support.google.com/keep/answer/6191044?co=GENIE.Platform%3DDesktop&hl=en"
+      },
+      {
+        "label": "Evernote supported note contents",
+        "url": "https://help.evernote.com/hc/en-us/articles/208314478-Take-notes"
+      },
+      {
+        "label": "Evernote audio recording and voice notes",
+        "url": "https://help.evernote.com/hc/en-us/articles/46398549125011-Audio-recording-in-Evernote"
+      },
+      {
+        "label": "Recording audio in Apple Notes",
+        "url": "https://support.apple.com/en-euro/guide/iphone/iphbe11247b5/ios"
+      }
+    ]
+  },
+  {
+    "slug": "alternatives-to-todoist",
+    "title": "Alternatives to Todoist for personal and shared task lists",
+    "description": "Compare TickTick, Microsoft To Do, Things 3, and Apple Reminders by daily planning, recurring work, collaboration, and device needs.",
+    "category": "Alternatives",
+    "status": "current",
+    "preview": false,
+    "cta": false,
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "verifiedAt": "2026-12-05",
+    "sections": [
+      {
+        "heading": "Decide which part of Todoist you are replacing",
+        "paragraphs": [
+          "Todoist can be a personal inbox, a set of project lists, or a shared place to assign work. Those uses need different replacements. Before switching, name the recurring frustration: too much setup, a missing planning view, collaboration friction, or a device requirement. Then preserve the habits that already work.",
+          "This guide is written by the Blurts team using official documentation reviewed on December 5, 2026. Our editorial selection favors task managers that support ongoing capture, organization, and completion. The comparisons describe workflow overlap and meaningful differences; they do not assign unsupported similarity percentages."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "TickTick: for tasks alongside a calendar and focus tools",
+        "paragraphs": [
+          "[TickTick](https://ticktick.com/features) combines lists, tags, recurring tasks, reminders, calendar views, a habit tracker, and a Pomodoro timer. It is a close candidate when you like a structured task list but want more of your planning and focus routine in the same app.",
+          "Its broader feature set is useful only if you use it. Try planning a real week before configuring habits and statistics. [TickTick’s plan comparison](https://ticktick.com/upgrade) places multiple calendar views and task duration in Premium, so evaluate the plan you would actually keep. A free account showing task lists is not enough to judge a calendar-centered workflow."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Microsoft To Do: for a smaller daily commitment list",
+        "paragraphs": [
+          "[Microsoft To Do](https://www.microsoft.com/en-us/microsoft-365/microsoft-to-do-list-app) provides shared lists, due dates, reminders, task steps, and Outlook task integration. It is free and supports web, iOS, Android, and Windows access. It is worth trying when your real need is to keep ordinary commitments visible without building an elaborate project system.",
+          "Its [My Day](https://support.microsoft.com/en-us/todo/my-day-and-suggestions) list resets each night; unfinished items remain available rather than being deleted. That daily selection can suit someone overwhelmed by a permanently crowded Today view. If your Todoist setup depends on carefully designed filters or complex project conventions, map those needs explicitly instead of assuming every view has a counterpart."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Things 3: for an individual Apple-based planning routine",
+        "paragraphs": [
+          "[Things 3](https://culturedcode.com/things/support/articles/2803579/) separates when you intend to begin a task from its deadline, with Today, Upcoming, Anytime, and Someday views. It can suit a person who wants to choose today’s work while keeping future intentions out of the immediate list.",
+          "The [platform and sharing limits](https://culturedcode.com/things/support/articles/2803552/) are decisive: there is no Windows, Android, or web app, and no real-time shared task lists. Its Apple platform apps are separate one-time purchases. This is a personal replacement, so remove it from your shortlist if assigning tasks to other people is a requirement."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Apple Reminders: for everyday commitments in an Apple setup",
+        "paragraphs": [
+          "[Apple Reminders](https://support.apple.com/en-us/102484) supports subtasks, attachments, time or location alerts, and sharing with assignment. It is a reasonable candidate when your Todoist projects mostly represent errands, household responsibilities, and a few personal work lists.",
+          "Test it with the people and devices that will use it. Full functionality depends on the supported iCloud setup, and a familiar app on your own phone does not settle a collaborator’s access needs. Keep the trial focused on whether the next action appears where you expect, especially when an errand needs a location alert rather than an arbitrary due date."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Match the replacement to one actual project",
+        "paragraphs": [
+          "Consider preparing a community workshop. You need to reserve a room, draft an outline, ask a colleague to check it, and bring supplies. The room booking has a genuine deadline; writing the outline is work you want to start earlier; bringing supplies needs a useful reminder. A replacement must preserve those different meanings.",
+          "Choose TickTick if calendar planning and focus tools are central. Try Microsoft To Do for straightforward daily lists. Consider Things for solo planning on Apple devices, or Reminders for everyday commitments and compatible shared lists. If your team already works smoothly in Todoist, one personal inconvenience may not justify moving everyone."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Test recurrence, responsibility, and retrieval before migration",
+        "paragraphs": [
+          "Copy one active project and a few personal tasks into your candidate. Keep the original as the reference during the trial, and agree with collaborators which copy is authoritative so nobody completes work in two places. Avoid importing the full archive before checking the details that control behavior.",
+          "Use the app through an ordinary busy day, then review it when plans change. Rescheduling should not silently change what the work means. Check current plan entitlements and documented migration options only after the workflow earns its place."
+        ],
+        "bullets": [
+          "Create one weekly task and complete it late; inspect the next occurrence.",
+          "Compare intended work dates, hard deadlines, and notification times separately.",
+          "Assign a sample task and confirm what the other person sees and can change.",
+          "Check subtask structure, notes, links, and attachments after any transfer.",
+          "Choose which completed records you truly need before moving historical data."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Which Todoist alternative is closest for a mixed workflow?",
+        "a": "TickTick is a useful first trial when you need structured tasks, recurring work, planning views, and shared lists. Verify your essential features and plan limits before deciding."
+      },
+      {
+        "q": "Can Things replace a shared Todoist project?",
+        "a": "It cannot replace real-time shared task lists. Things is a candidate for personal planning; choose another option when shared ownership is essential."
+      }
+    ],
+    "sources": [
+      {
+        "label": "TickTick features",
+        "url": "https://ticktick.com/features"
+      },
+      {
+        "label": "TickTick plan entitlements",
+        "url": "https://ticktick.com/upgrade"
+      },
+      {
+        "label": "Microsoft To Do overview",
+        "url": "https://www.microsoft.com/en-us/microsoft-365/microsoft-to-do-list-app"
+      },
+      {
+        "label": "Microsoft To Do My Day behavior",
+        "url": "https://support.microsoft.com/en-us/todo/my-day-and-suggestions"
+      },
+      {
+        "label": "Things scheduling",
+        "url": "https://culturedcode.com/things/support/articles/2803579/"
+      },
+      {
+        "label": "Things platforms, purchases, and sharing limits",
+        "url": "https://culturedcode.com/things/support/articles/2803552/"
+      },
+      {
+        "label": "Apple Reminders capabilities",
+        "url": "https://support.apple.com/en-us/102484"
+      }
+    ]
+  },
+  {
+    "slug": "alternatives-to-microsoft-to-do",
+    "title": "Alternatives to Microsoft To Do for daily lists and follow-ups",
+    "description": "Compare Todoist, TickTick, Google Tasks, and Apple Reminders, with special attention to My Day and the Outlook email workflow.",
+    "category": "Alternatives",
+    "status": "current",
+    "preview": false,
+    "cta": false,
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "verifiedAt": "2026-12-05",
+    "sections": [
+      {
+        "heading": "Separate your task list from the email connection",
+        "paragraphs": [
+          "Microsoft To Do often fills two jobs: choosing today’s commitments and keeping email follow-ups connected to Outlook. Replacing the first is relatively straightforward. Replacing the second requires checking the exact account and email behavior. A task with a copied subject line is not automatically linked to the original message.",
+          "Written by the Blurts team, this guide applies editorial criteria to four close task-management alternatives using official documentation reviewed on December 5, 2026. Each can serve everyday commitments, but none should be assumed to reproduce every Microsoft connection. Choose according to the work you need to carry forward."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Todoist: for clearer organization across multiple projects",
+        "paragraphs": [
+          "[Todoist](https://www.todoist.com/features) offers projects, sections, subtasks, priorities, labels, filters, and shared assignments. It is a strong candidate if your Microsoft To Do lists have grown into several ongoing projects and you need more ways to find related work.",
+          "For example, keep separate projects for a move and a volunteer event while identifying the calls that could be handled together. Start with a modest structure; adding labels to every item can become its own chore. Check the [current plan comparison](https://www.todoist.com/pricing) for project and filter limits, calendar layouts, and deadlines before treating an advanced view as part of your long-term setup."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "TickTick: for a shared list with more planning choices",
+        "paragraphs": [
+          "[TickTick’s collaboration tools](https://help.ticktick.com/articles/7055781688281923584) let members of a shared list assign tasks, add comments, and control notifications about list activity. It is a relevant alternative when a household or small group needs more context around who is doing what.",
+          "Check the plan’s member limits and the notification settings with everyone involved. A shared list can create more noise if every edit generates an unwanted alert. For personal scheduling, TickTick also offers [Premium calendar views and task duration](https://ticktick.com/upgrade). Decide whether those features solve a concrete gap or simply add another view to maintain."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Google Tasks: for work that now starts in Gmail",
+        "paragraphs": [
+          "[Google Tasks](https://support.google.com/tasks/answer/7675772?hl=en) supports task details, subtasks, due dates, notifications, and creation from Google products including Gmail and Calendar. It is a close candidate for simple personal follow-ups when your working day is already centered on that ecosystem.",
+          "This is a change of email workflow, not an equivalent Outlook flagged-email list. Google also documents assigned tasks through particular Chat and Docs contexts; that does not mean an ordinary personal list behaves like a shared Microsoft To Do list. If sharing is essential, check the precise account and collaboration context before choosing it."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Apple Reminders: for personal and household lists",
+        "paragraphs": [
+          "[Apple Reminders](https://support.apple.com/en-asia/guide/iphone/iphc7880ecd6/27/ios/27) combines lists, tags, Smart Lists, and list collaboration. It is worth considering when you primarily use Apple devices and your tasks are practical commitments such as returning a borrowed item, preparing for a trip, or dividing household work.",
+          "Apple’s guide notes that full functionality uses updated iCloud reminders; other accounts may offer fewer features. Try the shared list with the actual people involved. This option is especially relevant when the Microsoft account itself was never important to your routine, but it should not be selected on the assumption that Outlook relationships will follow the tasks."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Decide whether Outlook is a requirement",
+        "paragraphs": [
+          "Microsoft’s [flagged-email documentation](https://support.microsoft.com/en-us/todo/using-microsoft-to-do-with-flagged-email-from-outlook) requires the same Microsoft account and a Microsoft-hosted mailbox. It excludes flagged messages in shared mailboxes and shared folders. Check whether your current workflow is inside those supported conditions before diagnosing a missing task as a reason to migrate.",
+          "If that link is central to your work, staying with To Do may be the best fit. If email is only a source of occasional reminders, manually creating a clearly worded action may be acceptable. Evaluate that extra effort honestly: copying ten follow-ups each day is different from copying one each week."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Rebuild the daily decision, not every old list",
+        "paragraphs": [
+          "Use a one-week trial with three categories: email follow-ups, personal tasks, and a shared list. Every morning, choose a realistic set of actions. You are testing whether the replacement supports the decision My Day helped you make, even if it uses a different screen or label.",
+          "At the end of the week, inspect the unfinished work. Can you distinguish an obligation that is truly overdue from something you merely hoped to do yesterday? Can you recover the information needed to act without searching your inbox again? Those answers matter more than matching the color of the old lists."
+        ],
+        "bullets": [
+          "Create two email-related tasks and verify how you reopen the source messages.",
+          "Complete one recurring item and inspect its next date.",
+          "Have another person add, edit, and complete an item in the trial shared list.",
+          "Check notifications on your actual devices and account types.",
+          "Retain the original tasks until notes, dates, and any necessary links are accounted for."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Which option is best if I use Gmail instead of Outlook?",
+        "a": "Google Tasks is the most directly relevant candidate here for personal tasks originating in Gmail. Check the sharing requirements separately."
+      },
+      {
+        "q": "Will these alternatives preserve Outlook flagged-email behavior?",
+        "a": "Do not assume that. Verify any specific integration in current documentation and test it with your mailbox type; a manually copied task is a different workflow."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Todoist organization and collaboration",
+        "url": "https://www.todoist.com/features"
+      },
+      {
+        "label": "Todoist plans",
+        "url": "https://www.todoist.com/pricing"
+      },
+      {
+        "label": "TickTick shared-list collaboration",
+        "url": "https://help.ticktick.com/articles/7055781688281923584"
+      },
+      {
+        "label": "TickTick plans and calendar entitlements",
+        "url": "https://ticktick.com/upgrade"
+      },
+      {
+        "label": "Google Tasks and supported Google product contexts",
+        "url": "https://support.google.com/tasks/answer/7675772?hl=en"
+      },
+      {
+        "label": "Apple Reminders getting started and iCloud requirements",
+        "url": "https://support.apple.com/en-asia/guide/iphone/iphc7880ecd6/27/ios/27"
+      },
+      {
+        "label": "Microsoft To Do flagged-email requirements",
+        "url": "https://support.microsoft.com/en-us/todo/using-microsoft-to-do-with-flagged-email-from-outlook"
+      }
+    ]
+  },
+  {
+    "slug": "alternatives-to-things-3",
+    "title": "Alternatives to Things 3 for deliberate daily planning",
+    "description": "Compare OmniFocus, Todoist, TickTick, and Apple Reminders while preserving the meaning of start dates, deadlines, and future tasks.",
+    "category": "Alternatives",
+    "status": "current",
+    "preview": false,
+    "cta": false,
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "verifiedAt": "2026-12-05",
+    "sections": [
+      {
+        "heading": "Preserve the planning logic you rely on",
+        "paragraphs": [
+          "The difficult part of leaving Things 3 is often preserving how your list behaves. A task you want to begin next Tuesday is different from a deadline next Friday or an idea you may revisit someday. A replacement can contain every task title and still give you a less useful picture of today.",
+          "This guide is written by the Blurts team using official documentation reviewed on December 5, 2026. The editorial criteria are personal capture, project organization, daily selection, and meaningful date handling. The candidates serve the same core task-management job, with differences that matter more than an invented similarity score."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "OmniFocus: for more control over availability and review",
+        "paragraphs": [
+          "[OmniFocus](https://support.omnigroup.com/documentation/omnifocus/universal/4.7.1/en/outline/) distinguishes defer dates, planned dates, and due dates. Defer dates affect when work becomes available; planned dates record when you intend to do it. Its [Review perspective](https://support.omnigroup.com/documentation/omnifocus/universal/4.10.1/en/perspectives/) supports checking projects at chosen intervals. These are useful reasons to shortlist it when your system needs more explicit maintenance and scheduling rules.",
+          "That control also means more decisions. Before adding custom views, create one project and confirm you understand why each action is visible or hidden. OmniFocus offers [Apple apps and web access](https://www.omnigroup.com/omnifocus); check the purchase or subscription configuration that covers the devices and features you need."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Todoist: for a system that can become shared",
+        "paragraphs": [
+          "[Todoist](https://www.todoist.com/features) provides shared projects, assignments, and comments, alongside personal task organization. It is relevant when work that used to belong only to you now needs to be coordinated with someone else, or when your collaborators use a different mix of devices.",
+          "Its [date documentation](https://www.todoist.com/help/todoist/features/schedule-a-date-and-time-for-your-todoist-tasks-q7VobO) distinguishes a planned work date from a deadline, with deadlines requiring Pro entitlement. That distinction is useful, but do not assume its visibility rules reproduce Things. Test a future task and an overdue planned item in the views you will actually use."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "TickTick: for planning work in visible time slots",
+        "paragraphs": [
+          "[TickTick](https://ticktick.com/features) brings task lists together with calendar planning, recurring tasks, habits, and a focus timer. It is a sensible trial if your main reason for leaving Things is wanting a more visual connection between tasks and the time you intend to spend on them.",
+          "The [plan comparison](https://ticktick.com/upgrade) lists multiple calendar views and task duration under Premium. Try your actual workload on that feature set before deciding. A calendar can make an ambitious plan look tidy without making it achievable, so leave space for interruptions and check how easily unfinished work can be reconsidered."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Apple Reminders: for a less elaborate personal system",
+        "paragraphs": [
+          "[Apple Reminders](https://support.apple.com/en-asia/guide/iphone/iphc7880ecd6/27/ios/27) offers lists, tags, Smart Lists, and collaboration in a supported iCloud setup. It is a close candidate when you mainly use Things to remember everyday actions and keep a handful of lists, rather than to maintain a detailed project practice.",
+          "Use one list for a real undertaking, such as preparing a spare room for a visitor. Can you see the next action, find the relevant details, and share the chores that involve someone else? Judge that routine directly. A simpler replacement is useful only if the planning distinctions you care about remain clear enough to act on."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Choose according to the reason you are moving",
+        "paragraphs": [
+          "OmniFocus deserves attention when you want stronger control over task availability and project reviews. Todoist is relevant when collaboration and broader device access drive the move. TickTick is worth evaluating for calendar planning and focus routines. Reminders suits a decision to reduce the machinery around everyday lists.",
+          "You may also discover that Things still fits. Its [scheduling model](https://culturedcode.com/things/support/articles/2803579/) deliberately separates the day you want to start from the date you must finish. If that distinction already keeps your work manageable and you do not need a different platform or shared ownership, switching has to earn the disruption."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Audit meaning before you transfer tasks",
+        "paragraphs": [
+          "Create a small trial project: request measurements on Monday, draft a plan on Tuesday, and submit it by Friday. Keep a possible future improvement separate from committed work. Move the intended work day once and verify that the real deadline stays intact. Then complete a repeating sample and inspect what appears next.",
+          "Things documents a [plain-text sharing route](https://culturedcode.com/things/support/articles/2803566/), but sharing groups omits details such as notes and tags. That is not a complete migration format. Preserve your original collection and inspect any documented import tool against representative items before relying on it."
+        ],
+        "bullets": [
+          "Identify whether each date means availability, intended work, or a deadline.",
+          "Check project structure, task notes, tags, and checklist contents separately.",
+          "Confirm where future and someday items appear during daily review.",
+          "Test notifications on a normal working day, with your actual device settings.",
+          "Move active commitments first; retain an accessible reference for historical work."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Which replacement most closely preserves detailed personal planning?",
+        "a": "OmniFocus is a strong candidate when availability, planned work, deadlines, and project review all matter. It also asks you to learn a more configurable system."
+      },
+      {
+        "q": "Can I move everything by sharing my Things lists as text?",
+        "a": "That route omits some task details when sharing groups. Treat it as a partial copy and verify notes, tags, dates, and structure through the destination’s documented migration path."
+      }
+    ],
+    "sources": [
+      {
+        "label": "OmniFocus date meanings",
+        "url": "https://support.omnigroup.com/documentation/omnifocus/universal/4.7.1/en/outline/"
+      },
+      {
+        "label": "OmniFocus perspectives and review",
+        "url": "https://support.omnigroup.com/documentation/omnifocus/universal/4.10.1/en/perspectives/"
+      },
+      {
+        "label": "OmniFocus app and web access",
+        "url": "https://www.omnigroup.com/omnifocus"
+      },
+      {
+        "label": "Todoist collaboration",
+        "url": "https://www.todoist.com/features"
+      },
+      {
+        "label": "Todoist dates and deadlines",
+        "url": "https://www.todoist.com/help/todoist/features/schedule-a-date-and-time-for-your-todoist-tasks-q7VobO"
+      },
+      {
+        "label": "TickTick planning features",
+        "url": "https://ticktick.com/features"
+      },
+      {
+        "label": "TickTick plan entitlements",
+        "url": "https://ticktick.com/upgrade"
+      },
+      {
+        "label": "Apple Reminders lists and organization",
+        "url": "https://support.apple.com/en-asia/guide/iphone/iphc7880ecd6/27/ios/27"
+      },
+      {
+        "label": "Things scheduling model",
+        "url": "https://culturedcode.com/things/support/articles/2803579/"
+      },
+      {
+        "label": "Things text-sharing limitations",
+        "url": "https://culturedcode.com/things/support/articles/2803566/"
+      }
+    ]
+  }
+]
