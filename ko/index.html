@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>음성 할 일 목록 앱 – 말을 할 일로 바꾸세요 | Blurts</title>
+  <meta name="description" content="iPhone과 Android용 음성 할 일 목록 앱 Blurts로 두서없는 생각을 정리된 할 일로 바꾸세요. 자연스럽게 말하고 여러 할 일을 한 번에 담아보세요.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Blurts">
+  <meta property="og:title" content="음성 할 일 목록 앱 – 말을 할 일로 바꾸세요 | Blurts">
+  <meta property="og:description" content="iPhone과 Android용 음성 할 일 목록 앱 Blurts로 두서없는 생각을 정리된 할 일로 바꾸세요. 자연스럽게 말하고 여러 할 일을 한 번에 담아보세요.">
+  <meta property="og:url" content="https://blurts.app/ko/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="음성 할 일 목록 앱 – 말을 할 일로 바꾸세요 | Blurts">
+  <meta name="twitter:description" content="iPhone과 Android용 음성 할 일 목록 앱 Blurts로 두서없는 생각을 정리된 할 일로 바꾸세요. 자연스럽게 말하고 여러 할 일을 한 번에 담아보세요.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=&#x27;http://www.w3.org/2000/svg&#x27; viewBox=&#x27;0 0 48 48&#x27;%3E%3Crect x=&#x27;4.5&#x27; y=&#x27;14.5&#x27; width=&#x27;5&#x27; height=&#x27;19&#x27; rx=&#x27;2.5&#x27; fill=&#x27;%23FF6338&#x27;/%3E%3Crect x=&#x27;11.5&#x27; y=&#x27;8.5&#x27; width=&#x27;5&#x27; height=&#x27;31&#x27; rx=&#x27;2.5&#x27; fill=&#x27;%23FF6338&#x27;/%3E%3Crect x=&#x27;18.5&#x27; y=&#x27;16.5&#x27; width=&#x27;5&#x27; height=&#x27;15&#x27; rx=&#x27;2.5&#x27; fill=&#x27;%23FF6338&#x27;/%3E%3Crect x=&#x27;28&#x27; y=&#x27;13.5&#x27; width=&#x27;16&#x27; height=&#x27;5&#x27; rx=&#x27;1.1&#x27; fill=&#x27;%23202737&#x27;/%3E%3Crect x=&#x27;28&#x27; y=&#x27;21.5&#x27; width=&#x27;14&#x27; height=&#x27;5&#x27; rx=&#x27;1.1&#x27; fill=&#x27;%23202737&#x27;/%3E%3Crect x=&#x27;28&#x27; y=&#x27;29.5&#x27; width=&#x27;12&#x27; height=&#x27;5&#x27; rx=&#x27;1.1&#x27; fill=&#x27;%23202737&#x27;/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&amp;family=Instrument+Sans:ital,wght@0,400..700;1,400..700&amp;display=swap" rel="stylesheet">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-9QP1NHP4F2"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-9QP1NHP4F2');</script>
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/landing.css?v=f28939d95d">
+<link rel="stylesheet" href="/css/content.css?v=daaee5ce32"><link rel="canonical" href="https://blurts.app/ko/"><style id="discovery-home-layout">.wrap>.site-header{padding:0}.wrap>.discovery-footer{padding-left:0;padding-right:0;display:block}.wrap>.discovery-footer .footer-columns{width:100%}</style><!-- i18n-head:start --><link rel="alternate" hreflang="en" href="https://blurts.app/"><link rel="alternate" hreflang="es" href="https://blurts.app/es/"><link rel="alternate" hreflang="de" href="https://blurts.app/de/"><link rel="alternate" hreflang="ko" href="https://blurts.app/ko/"><link rel="alternate" hreflang="ja" href="https://blurts.app/ja/"><link rel="alternate" hreflang="ru" href="https://blurts.app/ru/"><link rel="alternate" hreflang="fr" href="https://blurts.app/fr/"><link rel="alternate" hreflang="pt-BR" href="https://blurts.app/pt-BR/"><link rel="alternate" hreflang="x-default" href="https://blurts.app/"><meta property="og:locale" content="ko_KR"><link rel="stylesheet" href="/css/i18n.css?v=84b7d42a3a"><script>window.BLURTS_LANGUAGE="ko";window.BLURTS_STRINGS={"Get Blurts for {platform}": "{platform}용 Blurts 다운로드", "Also on {platform}.": "{platform}에서도 이용할 수 있어요.", "Session ID: {id}": "세션 ID: {id}", "Authorization Failed": "인증 실패", "Something went wrong during authorization.": "인증 중 문제가 발생했습니다.", "Need help?": "도움이 필요하신가요?", "Please close this page and try signing in to Blurts again.": "이 페이지를 닫고 Blurts에 다시 로그인해 주세요.", "Missing Authorization Code": "인증 코드가 없습니다", "We didn't receive an authorization code from Notion.": "Notion에서 인증 코드를 받지 못했습니다.", "What to do:": "해결 방법:", "Close this page and try signing in to Blurts again. If the problem persists, please restart the Blurts app.": "이 페이지를 닫고 Blurts에 다시 로그인해 보세요. 문제가 계속되면 Blurts 앱을 다시 시작해 주세요.", "Authorization Successful!": "인증 완료!", "Opening Blurts app...": "Blurts 앱을 여는 중...", "App didn't open?": "앱이 열리지 않나요?", "If the Blurts app didn't open automatically, please open it manually. You can close this page now.": "Blurts 앱이 자동으로 열리지 않으면 직접 열어주세요. 이제 이 페이지를 닫아도 됩니다.", "Network error. Please try again or email us directly at support@blurts.app": "네트워크 오류입니다. 다시 시도하거나 support@blurts.app으로 직접 이메일을 보내주세요.", "Language": "언어", "Choose your language": "언어 선택", "App screenshots are shown in their original language.": "앱 스크린샷은 원래 언어로 표시됩니다."};
+function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.keys(values||{}).forEach(function(k){text=text.split('{'+k+'}').join(values[k]);});return text;}
+</script><script defer src="/js/i18n.js?v=a052dee056"></script><!-- i18n-head:end --></head>
+<body><!-- i18n-bar:start --><div class="locale-bar"><details class="language-menu"><summary aria-label="언어 선택"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg><span>한국어</span><svg class="language-chevron" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="m3 4.5 3 3 3-3"/></svg></summary><div class="language-options" aria-label="언어"><a href="/" lang="en" hreflang="en">English</a><a href="/es/" lang="es" hreflang="es">Español</a><a href="/de/" lang="de" hreflang="de">Deutsch</a><a href="/ko/" lang="ko" hreflang="ko" aria-current="true">한국어</a><a href="/ja/" lang="ja" hreflang="ja">日本語</a><a href="/ru/" lang="ru" hreflang="ru">Русский</a><a href="/fr/" lang="fr" hreflang="fr">Français</a><a href="/pt-BR/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></div></details></div><!-- i18n-bar:end -->
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="mk" viewbox="0 0 48 48">
+  <g fill="var(--mk-voice)"><rect x="4.5" y="14.5" width="5" height="19" rx="2.5"></rect><rect x="11.5" y="8.5" width="5" height="31" rx="2.5"></rect><rect x="18.5" y="16.5" width="5" height="15" rx="2.5"></rect></g>
+  <g fill="var(--mk-handled)"><rect x="28" y="13.5" width="16" height="5" rx="1.1"></rect><rect x="28" y="21.5" width="14" height="5" rx="1.1"></rect><rect x="28" y="29.5" width="12" height="5" rx="1.1"></rect></g>
+</symbol></svg>
+
+<div class="wrap">
+
+<!-- discovery-header:start --><header class="site-header"><nav class="site-nav" aria-label="주요 탐색"><a class="site-brand" href="/ko/" aria-label="Blurts 홈"><svg viewbox="0 0 48 48" aria-hidden="true"><g fill="var(--orange)"><rect x="4.5" y="14.5" width="5" height="19" rx="2.5"></rect><rect x="11.5" y="8.5" width="5" height="31" rx="2.5"></rect><rect x="18.5" y="16.5" width="5" height="15" rx="2.5"></rect></g><g fill="currentColor"><rect x="28" y="13.5" width="16" height="5" rx="1.1"></rect><rect x="28" y="21.5" width="14" height="5" rx="1.1"></rect><rect x="28" y="29.5" width="12" height="5" rx="1.1"></rect></g></svg>blurts</a><div class="site-links"><a href="/ko/features/">기능</a><a href="/ko/compare/">비교</a><a href="/ko/blog/">블로그</a><details class="site-menu"><summary>둘러보기<svg class="menu-caret" width="12" height="12" viewbox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></summary><div class="menu-links"><a href="/ko/use-cases/">활용 사례</a><a href="/ko/features/#integrations">연동</a><a href="/ko/blog/#alternatives">대체 앱</a><a href="/ko/blog/#brain">뇌와 행동</a><a href="/ko/blog/#guides">실용 가이드</a><a href="/ko/#how">사용 방법</a><a href="/ko/#lang">언어</a><a href="/ko/#price">요금</a><a href="/ko/#qs">질문</a></div></details></div><a class="site-cta" href="/ko/#start" onclick="gtag(&#x27;event&#x27;,&#x27;click&#x27;,{event_category:&#x27;Nav&#x27;,event_label:&#x27;Get Blurts&#x27;});">Blurts 다운로드</a></nav></header><!-- discovery-header:end -->
+
+<div class="hero">
+  <div class="hcopy">
+    <span class="eyebrow">음성 할 일 목록 앱</span>
+    <h1><i>두서없이 말해도.</i><br>정리는 깔끔하게.</h1>
+    <p class="lede">놓치고 싶지 않은 생각을 말하세요. Blurts가 하나의 녹음을 정리된 할 일로 바꾸고, 날짜와 시간을 말하면 함께 담아줘요.</p>
+    <div class="cta">
+      <a class="btn o store" href="#start" onclick="gtag(&#x27;event&#x27;,&#x27;click&#x27;,{event_category:&#x27;CTA&#x27;,event_label:&#x27;Get Blurts - Hero&#x27;});">
+        <svg width="17" height="17" viewbox="0 0 48 48" aria-hidden="true"><line x1="14" y1="17" x2="14" y2="31"></line><line x1="24" y1="11" x2="24" y2="37"></line><line x1="34" y1="19" x2="34" y2="29"></line></svg>
+        <span class="lbl">Blurts 다운로드</span>
+      </a>
+      <span class="tiny"><span class="dot"></span>음성 메모 하나로, 깔끔한 할 일 여러 개.</span>
+    </div>
+    <p class="alt" id="alt-hero"><a href="https://apps.apple.com/us/app/blurts-voice-to-any-task-app/id6759391044">iPhone</a><span class="dot2">&middot;</span><a href="https://play.google.com/store/apps/details?id=com.blurts.app">Android</a><span class="dot2">&middot;</span>Blurts는 휴대폰에서 사용합니다.</p>
+  </div>
+  <div class="card">
+    <div class="crow"><span>녹음 예시</span><span>말한 내용</span></div>
+    <p class="quote">“내일 아홉 시에 비행기 타기 전에 Lena에게 전화해… 아, 그리고 내일 Marta에게 수정한 제안서도 보내야 해. 금요일에는 택배 찾아오고.”</p>
+    <div class="wv" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <details class="voice-demo">
+      <summary class="btn"><span class="demo-show">할 일 3개 보기</span><span class="demo-hide">할 일 3개 숨기기</span></summary>
+      <div class="result">
+        <p class="rmeta"><b>할 일 3개 캡처됨</b><span>하나의 녹음에서</span></p>
+        <ul class="result-tasks" aria-label="녹음에서 추출한 할 일 예시">
+          <li><p class="rtask">비행기 타기 전에 Lena에게 전화하기</p><p class="rsub">내일 &middot; 9:00</p></li>
+          <li><p class="rtask">Marta에게 수정한 제안서 보내기</p><p class="rsub">내일</p></li>
+          <li><p class="rtask">택배 찾아오기</p><p class="rsub">금요일</p></li>
+        </ul>
+        <p class="demo-note">Blurts에서 할 일을 확인하고 세부 내용을 수정하세요.</p>
+      </div>
+    </details>
+  </div>
+</div>
+
+<div class="strip"><b>일상을 보내는 중에 떠오르는 생각을 위해 만들었어요.</b> <span class="sep"></span><span>산책길, 출퇴근길, 엘리베이터 안, 아이를 데려다주는 길, 회의 사이에도요.</span></div>
+
+<section>
+  <div class="head">
+    <h2>기다려주지 않는 생각을 담는 음성 할 일 목록 앱</h2>
+    <p class="sub">하나의 녹음으로 여러 할 일을 담은 다음 각 할 일과 날짜를 확인하세요. Blurts에 보관하거나 연결한 할 일 관리 앱으로 보내고, 하던 일로 돌아가세요.</p>
+  </div>
+  <div class="three">
+    <div class="tile">
+      <span class="n">01 &middot; 움직이는 중에도</span>
+      <div class="art"><svg width="70" height="46" viewbox="0 0 96 60" aria-hidden="true"><g stroke="var(--orange)" stroke-width="6" stroke-linecap="round"><line x1="14" y1="22" x2="14" y2="38"></line><line x1="28" y1="12" x2="28" y2="48"></line><line x1="42" y1="18" x2="42" y2="42"></line><line x1="56" y1="6" x2="56" y2="54"></line><line x1="70" y1="24" x2="70" y2="36"></line><line x1="84" y1="20" x2="84" y2="40"></line></g></svg></div>
+      <h3>멈추지 않고 기록하세요</h3>
+      <p>출퇴근길이나 대화, 다음 회의에 묻혀 잊어버리기 전에 생각을 말하세요.</p>
+    </div>
+    <div class="tile">
+      <span class="n">02 &middot; 언어를 오가며</span>
+      <div class="art" style="font-size:1.5rem;font-weight:600;letter-spacing:-.02em">Hello&nbsp;&middot;&nbsp;Привет</div>
+      <h3>스스로 번역할 필요 없이</h3>
+      <p>생각이 떠오른 언어 그대로 말하세요. 중간에 언어가 바뀌어도 괜찮아요.</p>
+    </div>
+    <div class="tile">
+      <span class="n">03 &middot; 정리 완료</span>
+      <div class="art"><svg width="70" height="46" viewbox="0 0 96 60" aria-hidden="true"><g fill="var(--ink)"><rect x="14" y="14" width="68" height="6" rx="1.3"></rect><rect x="14" y="27" width="56" height="6" rx="1.3"></rect><rect x="14" y="40" width="44" height="6" rx="1.3"></rect></g></svg></div>
+      <h3>늘 일하던 곳으로 전달돼요</h3>
+      <p>담아둔 할 일을 <a href="/ko/blog/notion-integration.html">Notion</a>, <a href="/ko/blog/google-tasks-integration.html">Google Tasks</a> 또는 <a href="/ko/blog/microsoft-planner-integration.html">Microsoft Planner</a>로 보내세요. 평소 사용하던 곳을 선택하면 돼요.</p>
+    </div>
+  </div>
+</section>
+
+<section id="how" style="padding-top:0">
+  <div class="band">
+    <span class="eyebrow">사용 방법</span>
+    <div class="head" style="margin-top:20px">
+      <h2>머릿속 생각을 꺼내고.<br>마음은 가볍게.</h2>
+      <p class="sub">시스템을 따로 만들 필요가 없어요. 말한 생각이 바로 쓸 수 있는 할 일이 되기까지, 간단한 세 단계면 돼요.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <span class="n">01 &middot; 말하세요</span>
+        <div class="art"><svg width="44" height="44" viewbox="0 0 48 48" aria-hidden="true"><g stroke="var(--orange)" stroke-width="5" stroke-linecap="round"><line x1="12" y1="17" x2="12" y2="31"></line><line x1="24" y1="9" x2="24" y2="39"></line><line x1="36" y1="19" x2="36" y2="29"></line></g></svg></div>
+        <h3>생각이 떠오르는 그대로 말하세요</h3>
+        <p>고쳐 말해도, 문장이 끊겨도, 여러 언어를 섞어도 괜찮아요.</p>
+      </div>
+      <div class="step">
+        <span class="n">02 &middot; Blurts가 정리해요</span>
+        <div class="art"><svg width="96" height="44" viewbox="0 0 112 48" aria-hidden="true">
+          <g stroke="var(--orange)" stroke-width="5" stroke-linecap="round"><line x1="10" y1="16" x2="10" y2="32"></line><line x1="21" y1="9" x2="21" y2="39"></line><line x1="32" y1="18" x2="32" y2="30"></line></g>
+          <g stroke="var(--ink-muted)" stroke-width="2.5" stroke-linecap="round"><line x1="46" y1="24" x2="58" y2="24"></line><polyline points="54,20 58,24 54,28" fill="none"></polyline></g>
+          <rect x="70" y="21.5" width="32" height="5" rx="1.1" fill="var(--on-ink)"></rect></svg></div>
+        <h3>두서없는 말이 실행할 일로 바뀌어요</h3>
+        <p>두서없이 말한 내용에서 필요한 부분만 분리해줘요.</p>
+      </div>
+      <div class="step">
+        <span class="n">03 &middot; 한숨 돌리세요</span>
+        <div class="art"><svg width="44" height="44" viewbox="0 0 48 48" aria-hidden="true">
+          <circle cx="24" cy="24" r="18" fill="none" stroke="var(--ink-hair)" stroke-width="2"></circle>
+          <polyline points="16,24 22,30 33,18" fill="none" stroke="var(--sage)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"></polyline></svg></div>
+        <h3>필요한 날에 찾아보세요</h3>
+        <p>할 일이 깔끔하게 정리되니 하던 일로 돌아가세요.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="split">
+    <div class="mini">
+      <div class="date">화요일 &middot; 9월 9일</div>
+      <div class="day">지금 챙길 몇 가지</div>
+      <ul class="tasks">
+        <li><span class="ci"></span><span class="tx">Marta에게 수정한 제안서 보내기</span><span class="tm">10:30</span></li>
+        <li><span class="ci"></span><span class="tx">Позвонить Лене 비행기 타기 전에</span><span class="tm">14:00</span></li>
+        <li><span class="ci"></span><span class="tx">금요일 저녁 식사 예약 확인하기</span><span class="tm">17:00</span></li>
+      </ul>
+    </div>
+    <div>
+      <span class="eyebrow">정리가 되었다는 건 이런 느낌이어야 해요</span>
+      <h2 style="margin-top:18px">모든 것을 담으려 하지 않아도.<br>필요한 만큼만 기억해요.</h2>
+      <p class="sub" style="margin-top:20px">목표는 완벽한 생산성 시스템을 만드는 게 아니에요. 몇 가지 급한 일을 머릿속에서 계속 되뇌지 않아도 되게 하는 거예요.</p>
+      <p class="quiet">오늘은 세 가지만 챙기세요.<br>나머지는 기다려도 괜찮아요.</p>
+    </div>
+  </div>
+</section>
+
+<section id="lang" style="padding-top:0">
+  <div class="band">
+    <span class="eyebrow">어떤 언어로 생각하든</span>
+    <div class="head" style="margin-top:20px">
+      <h2>생각을 굳이 번역할 필요는 없어요.</h2>
+      <p class="sub">문장을 한 언어로 시작해서 다른 언어로 끝내더라도 자연스럽게 말하세요. Blurts는 생각이 떠오른 모습 그대로를 담기 위해 만들어졌어요. 머릿속을 영어 전용 틀에 맞출 필요는 없어요.</p>
+    </div>
+    <div class="langs"><span>Say it your way</span><span>Sag es einfach so</span><span>Скажите как есть</span><span>Dilo como te salga</span></div>
+    <p class="sub" style="margin-top:26px;color:var(--ink-muted);font-size:.9rem">현재 영어, 독일어, 스페인어, 러시아어를 지원해요. 필요한 분들이 늘어나면 더 많은 언어를 추가할 거예요.</p>
+  </div>
+</section>
+
+<section>
+  <div class="head">
+    <h2>할 일 관리가 또 하나의 할 일이 되어서는 안 되니까요.</h2>
+    <p class="sub">Blurts는 의도적으로 역할을 좁혔어요. 기억하고 실행해야 할 몇 가지 일을 위한 앱이지, 두 번째 두뇌를 구축하는 도구는 아니에요.</p>
+  </div>
+  <div class="cmp">
+    <div class="a">
+      <span class="kh">늘 따라붙는 관리의 수고</span>
+      <h3>일상을 멈추고.<br>생각을 정리하기.</h3>
+      <ul><li>생각이 정리되기도 전에 프로젝트부터 고르기</li><li>음성 받아쓰기 내용을 직접 다시 쓰기</li><li>태그, 폴더, 보기, 규칙을 관리하기</li><li>정리할 시간이 날 때까지 머릿속에 할 일을 붙잡아두기</li></ul>
+    </div>
+    <div class="b">
+      <span class="kh">Blurts의 방식</span>
+      <h3>생각을 말하고.<br>일상을 이어가세요.</h3>
+      <ul><li>걷는 중에도, 일과 일 사이에도 기록하세요</li><li>고쳐 말해도 괜찮으니 자연스럽게 말하세요</li><li>깔끔하게 정리된 할 일을 받아보세요</li><li>급한 일만 눈앞에 두세요</li></ul>
+    </div>
+  </div>
+</section>
+
+<section id="qs">
+  <span class="eyebrow">그런데 혹시…</span>
+  <div class="qs">
+    <div class="q">
+      <p>“또 구독 취소하는 걸 잊어버리겠죠.”</p>
+      <p>위에 안내한 요금은 연 $89.99, 또는 한 번만 결제하면 되는 $99.99예요. 요금이 청구되기 전에 알려드리며, App Store나 Play에서 한 번의 탭으로 취소할 수 있어요. 취소를 잊는 데 기대어 수익을 내지 않아요.</p>
+    </div>
+    <div class="q">
+      <p>“또 복잡한 도구를 배워야 하겠네요.”</p>
+      <p>새로 배울 게 없어요. 폴더도, 태그도, 복잡한 설정도 없어요. 말하면 정리돼요.</p>
+    </div>
+    <div class="q">
+      <p>“지금 쓰고 있는 환경에서도 작동할까요?”</p>
+      <p>할 일은 평소 쓰는 Notion, Google Tasks 또는 Microsoft Planner에 도착해요. Blurts는 가장 어려운 부분만 도와드려요. 익숙한 작업 공간을 옮길 필요는 없어요.</p>
+    </div>
+    <div class="q">
+      <p>“여러 언어를 섞어 말하면 엉망이 되겠죠.”</p>
+      <p>실제로 생각하는 방식 그대로 말하세요. 문장 중간에 언어가 바뀌어도 따라가요.</p>
+    </div>
+  </div>
+</section>
+
+<section id="price">
+  <div class="head">
+    <div><span class="eyebrow">요금 안내</span>
+      <h2 style="margin-top:18px">고민하는 동안은<br>무료예요.</h2></div>
+    <p class="sub">Blurts는 App Store와 Google Play에서 결제하므로 앱 안에서도 이 내용을 다시 확인하게 돼요. 그때 갑자기 알게 되지 않도록 여기서 미리 안내해 드려요.</p>
+  </div>
+  <div class="price">
+    <div>
+      <span class="lab">무료</span>
+      <h3>알아두면 충분한 것들</h3>
+      <ul><li>월 20회 캡처</li><li>30일간의 기록</li>
+        <li>Notion 또는 Google Tasks 중 한 곳에 연결</li>
+        <li>첫날부터 모든 지원 언어 이용</li></ul>
+    </div>
+    <div class="pro">
+      <span class="lab">Pro</span>
+      <h3>필요한 만큼 말하세요</h3>
+      <ul><li>월간 횟수 제한 없음</li><li>기간이 지나도 사라지지 않아요</li>
+        <li>Microsoft Planner를 포함한 여러 대상에 연결</li>
+        <li>담아둔 할 일을 연결한 도구로 보내세요</li></ul>
+      <div class="nums"><span>월 <b>$9.99</b></span><span>연 <b>$89.99</b></span><span>한 번만 결제, 평생 <b>$99.99</b></span></div>
+    </div>
+  </div>
+  <p class="promise"><b>요금이 청구되기 전에 반드시 알려드려요.</b> App Store나 Play에서 한 번의 탭으로 취소할 수 있어요. 취소를 잊는 데 기대어 수익을 내지 않아요.</p>
+</section>
+
+<section id="start">
+  <div class="close">
+    <h2>지금 떠오른 생각 하나로 시작해 보세요.</h2>
+    <p class="lede" style="max-width:38ch">Blurts를 열고 지금 머릿속에 떠오른 일을 말해보세요. 오늘 실제로 해낼 수 있는 할 일로 바뀌는 것을 확인하세요.</p>
+    <a class="btn o store" href="#start" onclick="gtag(&#x27;event&#x27;,&#x27;click&#x27;,{event_category:&#x27;CTA&#x27;,event_label:&#x27;Get Blurts - Close&#x27;});">
+      <svg width="17" height="17" viewbox="0 0 48 48" aria-hidden="true"><line x1="14" y1="17" x2="14" y2="31"></line><line x1="24" y1="11" x2="24" y2="37"></line><line x1="34" y1="19" x2="34" y2="29"></line></svg>
+      <span class="lbl">Blurts 다운로드</span>
+    </a>
+    <p class="alt" id="alt-close"><a href="https://apps.apple.com/us/app/blurts-voice-to-any-task-app/id6759391044">iPhone</a><span class="dot2">&middot;</span><a href="https://play.google.com/store/apps/details?id=com.blurts.app">Android</a></p>
+    <span class="tiny"><span class="dot"></span>무료로 체험 &middot; 한 번의 탭으로 취소</span>
+  </div>
+</section>
+
+<!-- discovery-footer:start --><footer class="discovery-footer" aria-label="Blurts 알아보기"><div class="footer-columns"><div class="footer-column"><h2>비교</h2><ul><li><a href="/ko/blog/blurts-vs-todoist.html">Todoist와 비교</a></li><li><a href="/ko/blog/blurts-vs-ticktick.html">TickTick과 비교</a></li><li><a href="/ko/blog/blurts-vs-apple-reminders.html">Apple Reminders와 비교</a></li><li><a href="/ko/blog/blurts-vs-google-tasks.html">Google Tasks와 비교</a></li><li><a href="/ko/blog/blurts-vs-microsoft-to-do.html">Microsoft To Do와 비교</a></li><li><a href="/ko/blog/blurts-vs-notion.html">Notion과 비교</a></li><li><a href="/ko/blog/blurts-vs-otter.html">Otter와 비교</a></li></ul></div><div class="footer-column"><h2>기능</h2><ul><li><a href="/ko/features/">Blurts 전체 기능</a></li><li><a href="/ko/blog/voice-to-tasks.html">음성 기록</a></li><li><a href="/ko/blog/multilingual-task-capture.html">다국어 기록</a></li><li><a href="/ko/blog/live-transcription.html">실시간 받아쓰기 미리보기</a></li><li><a href="/ko/blog/natural-language-due-dates.html">마감 날짜와 시간</a></li><li><a href="/ko/blog/automatic-task-organization.html">할 일 정리</a></li><li><a href="/ko/blog/lens-task-filters.html">Lens 필터 및 정렬</a></li><li><a href="/ko/blog/edit-complete-tasks.html">할 일 수정 및 완료</a></li><li><a href="/ko/blog/sign-in-with-apple.html">Apple 로그인</a></li></ul></div><div class="footer-column"><h2>연동</h2><ul><li><a href="/ko/blog/notion-integration.html">Notion 연동</a></li><li><a href="/ko/blog/google-tasks-integration.html">Google Tasks 연동</a></li><li><a href="/ko/blog/microsoft-planner-integration.html">Microsoft Planner 연동</a></li></ul></div><div class="footer-column"><h2>활용 사례 및 가이드</h2><ul><li><a href="/ko/use-cases/">나에게 맞는 흐름 찾기</a></li><li><a href="/ko/blog/#alternatives">대체 앱</a></li><li><a href="/ko/blog/#brain">뇌와 행동</a></li><li><a href="/ko/blog/how-to-break-down-tasks-adhd-executive-dysfunction.html">막막한 할 일을 잘게 나누기</a></li><li><a href="/ko/blog/how-to-build-a-neurodivergent-friendly-productivity-system.html">실제로 쓸 수 있는 할 일 시스템 만들기</a></li><li><a href="/ko/blog/how-to-capture-tasks-before-you-forget-them.html">잊기 전에 기록하기</a></li><li><a href="/ko/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html">마지막 단계 끝내기</a></li><li><a href="/ko/blog/how-to-stay-focused-on-tasks-neurodivergent.html">할 일에 다시 집중하기</a></li></ul></div></div><div class="footer-base"><span>© 2026 Blurts · 두서없이 말해도, 정리는 깔끔하게.</span><span><a href="/ko/privacy.html">개인정보 처리방침</a> · <a href="mailto:support@blurts.app">지원</a></span></div></footer><!-- discovery-footer:end -->
+
+</div>
+
+<script>
+  var IOS='https://apps.apple.com/us/app/blurts-voice-to-any-task-app/id6759391044',
+      AND='https://play.google.com/store/apps/details?id=com.blurts.app',
+      ua=navigator.userAgent||'',
+      isIOS=/iPad|iPhone|iPod/.test(ua)||(/Mac/.test(ua)&&navigator.maxTouchPoints>1),
+      isAnd=/Android/.test(ua);
+  if(isIOS||isAnd){
+    var href=isIOS?IOS:AND,name=isIOS?'iPhone':'Android',other=isIOS?'Android':'iPhone',ohref=isIOS?AND:IOS;
+    [].forEach.call(document.querySelectorAll('a.store'),function(a){
+      a.href=href;a.querySelector('.lbl').textContent=blurtsT('Get Blurts for {platform}',{platform:name});});
+    [].forEach.call(document.querySelectorAll('.alt'),function(p){
+      p.innerHTML=blurtsT('Also on {platform}.',{platform:'<a href="'+ohref+'">'+other+'</a>'});});
+  }
+</script>
+</body>
+</html>

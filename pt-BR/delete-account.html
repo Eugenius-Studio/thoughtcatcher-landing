@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Excluir conta - Blurts</title>
+    <meta name="description" content="Exclua sua conta Blurts e seus dados pessoais.">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=&#x27;http://www.w3.org/2000/svg&#x27; viewBox=&#x27;0 0 100 100&#x27;%3E%3Crect x=&#x27;8&#x27; y=&#x27;30&#x27; width=&#x27;5&#x27; height=&#x27;40&#x27; rx=&#x27;2.5&#x27; fill=&#x27;%23FF6B35&#x27;/%3E%3Crect x=&#x27;16&#x27; y=&#x27;12&#x27; width=&#x27;5&#x27; height=&#x27;75&#x27; rx=&#x27;2.5&#x27; fill=&#x27;%23FF6B35&#x27;/%3E%3Crect x=&#x27;24&#x27; y=&#x27;22&#x27; width=&#x27;5&#x27; height=&#x27;55&#x27; rx=&#x27;2.5&#x27; fill=&#x27;%23FF6B35&#x27;/%3E%3Crect x=&#x27;32&#x27; y=&#x27;5&#x27; width=&#x27;5&#x27; height=&#x27;90&#x27; rx=&#x27;2.5&#x27; fill=&#x27;%23FF6B35&#x27;/%3E%3Crect x=&#x27;40&#x27; y=&#x27;32&#x27; width=&#x27;5&#x27; height=&#x27;35&#x27; rx=&#x27;2.5&#x27; fill=&#x27;%23FF6B35&#x27;/%3E%3Crect x=&#x27;55&#x27; y=&#x27;28&#x27; width=&#x27;37&#x27; height=&#x27;5&#x27; rx=&#x27;2.5&#x27; fill=&#x27;%232D3748&#x27;/%3E%3Crect x=&#x27;55&#x27; y=&#x27;47&#x27; width=&#x27;30&#x27; height=&#x27;5&#x27; rx=&#x27;2.5&#x27; fill=&#x27;%232D3748&#x27;/%3E%3Crect x=&#x27;55&#x27; y=&#x27;66&#x27; width=&#x27;35&#x27; height=&#x27;5&#x27; rx=&#x27;2.5&#x27; fill=&#x27;%232D3748&#x27;/%3E%3C/svg%3E">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-9QP1NHP4F2"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-9QP1NHP4F2');
+    </script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-orange: #FF6B35;
+            --dark-gray: #2D3748;
+            --medium-gray: #64748B;
+            --light-gray: #F7FAFC;
+            --danger-red: #DC2626;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            line-height: 1.6;
+            color: var(--dark-gray);
+            background: white;
+        }
+
+        /* Header */
+        .header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid #E2E8F0;
+            z-index: 1000;
+            padding: 20px 0;
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            display: block;
+        }
+
+        .logo-icon svg {
+            width: 100%;
+            height: 100%;
+        }
+
+        .logo-text {
+            font-size: 22px;
+            font-weight: 800;
+            color: var(--dark-gray);
+            letter-spacing: -0.5px;
+        }
+
+        .btn {
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 15px;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-primary {
+            background: var(--primary-orange);
+            color: white !important;
+            box-shadow: 0 4px 12px rgba(255, 107, 53, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255, 107, 53, 0.4);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: var(--dark-gray) !important;
+            border: 2px solid #E2E8F0;
+        }
+
+        .btn-secondary:hover {
+            background: var(--light-gray);
+            border-color: var(--medium-gray);
+        }
+
+        .btn-danger {
+            background: var(--danger-red);
+            color: white !important;
+            box-shadow: 0 4px 12px rgba(220, 38, 38, 0.3);
+        }
+
+        .btn-danger:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(220, 38, 38, 0.4);
+        }
+
+        /* Main Content */
+        .main {
+            margin-top: 80px;
+            padding: 60px 20px 100px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .icon {
+            font-size: 64px;
+            text-align: center;
+            margin-bottom: 24px;
+        }
+
+        h1 {
+            font-size: 42px;
+            font-weight: 800;
+            color: var(--dark-gray);
+            margin-bottom: 16px;
+            line-height: 1.2;
+            text-align: center;
+        }
+
+        .subtitle {
+            font-size: 18px;
+            color: var(--medium-gray);
+            text-align: center;
+            margin-bottom: 48px;
+        }
+
+        h2 {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--dark-gray);
+            margin-top: 40px;
+            margin-bottom: 16px;
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 1.8;
+            color: var(--dark-gray);
+            margin-bottom: 16px;
+        }
+
+        ul {
+            margin-left: 24px;
+            margin-bottom: 16px;
+        }
+
+        li {
+            font-size: 16px;
+            line-height: 1.8;
+            color: var(--dark-gray);
+            margin-bottom: 8px;
+        }
+
+        .warning-box {
+            background: #FEF2F2;
+            border-left: 4px solid var(--danger-red);
+            padding: 20px 24px;
+            border-radius: 8px;
+            margin: 32px 0;
+        }
+
+        .warning-box strong {
+            color: var(--danger-red);
+        }
+
+        .warning-box p {
+            margin-bottom: 0;
+        }
+
+        .info-box {
+            background: var(--light-gray);
+            border-left: 4px solid var(--primary-orange);
+            padding: 20px 24px;
+            border-radius: 8px;
+            margin: 32px 0;
+        }
+
+        .info-box p {
+            margin-bottom: 0;
+        }
+
+        .deletion-steps {
+            background: white;
+            border: 2px solid #E2E8F0;
+            border-radius: 16px;
+            padding: 32px;
+            margin: 32px 0;
+        }
+
+        .step {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 24px;
+            align-items: flex-start;
+        }
+
+        .step:last-child {
+            margin-bottom: 0;
+        }
+
+        .step-number {
+            width: 32px;
+            height: 32px;
+            background: var(--primary-orange);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 16px;
+            flex-shrink: 0;
+        }
+
+        .step-content h3 {
+            font-size: 18px;
+            font-weight: 600;
+            color: var(--dark-gray);
+            margin-bottom: 6px;
+        }
+
+        .step-content p {
+            font-size: 15px;
+            color: var(--medium-gray);
+            line-height: 1.6;
+            margin-bottom: 0;
+        }
+
+        .contact-form {
+            background: white;
+            border: 2px solid #E2E8F0;
+            border-radius: 16px;
+            padding: 32px;
+            margin: 32px 0;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--dark-gray);
+            margin-bottom: 8px;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px 16px;
+            border: 2px solid #E2E8F0;
+            border-radius: 8px;
+            font-size: 15px;
+            font-family: 'Inter', sans-serif;
+            transition: border-color 0.2s;
+        }
+
+        .form-group textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary-orange);
+        }
+
+        .checkbox-group {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin: 24px 0;
+        }
+
+        .checkbox-group input[type="checkbox"] {
+            width: 20px;
+            height: 20px;
+            cursor: pointer;
+            accent-color: var(--danger-red);
+            margin-top: 2px;
+            flex-shrink: 0;
+        }
+
+        .checkbox-group label {
+            font-size: 14px;
+            color: var(--dark-gray);
+            cursor: pointer;
+            line-height: 1.5;
+        }
+
+        .button-group {
+            display: flex;
+            gap: 12px;
+            margin-top: 24px;
+        }
+
+        .button-group .btn {
+            flex: 1;
+        }
+
+        .success-message {
+            display: none;
+            text-align: center;
+            padding: 40px;
+            background: var(--light-gray);
+            border-radius: 16px;
+        }
+
+        .success-message.active {
+            display: block;
+        }
+
+        .success-message .icon {
+            font-size: 64px;
+            margin-bottom: 16px;
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--dark-gray);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .footer p {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 14px;
+            margin-bottom: 16px;
+        }
+
+        .footer a {
+            color: var(--primary-orange);
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 32px;
+            }
+
+            .main {
+                padding: 40px 20px 60px;
+            }
+
+            .deletion-steps,
+            .contact-form {
+                padding: 24px;
+            }
+
+            .button-group {
+                flex-direction: column;
+            }
+        }
+    </style>
+<!-- i18n-head:start --><link rel="canonical" href="https://blurts.app/pt-BR/delete-account.html"><link rel="alternate" hreflang="en" href="https://blurts.app/delete-account.html"><link rel="alternate" hreflang="es" href="https://blurts.app/es/delete-account.html"><link rel="alternate" hreflang="de" href="https://blurts.app/de/delete-account.html"><link rel="alternate" hreflang="ko" href="https://blurts.app/ko/delete-account.html"><link rel="alternate" hreflang="ja" href="https://blurts.app/ja/delete-account.html"><link rel="alternate" hreflang="ru" href="https://blurts.app/ru/delete-account.html"><link rel="alternate" hreflang="fr" href="https://blurts.app/fr/delete-account.html"><link rel="alternate" hreflang="pt-BR" href="https://blurts.app/pt-BR/delete-account.html"><link rel="alternate" hreflang="x-default" href="https://blurts.app/delete-account.html"><meta property="og:locale" content="pt_BR"><link rel="stylesheet" href="/css/i18n.css?v=84b7d42a3a"><script>window.BLURTS_LANGUAGE="pt-BR";window.BLURTS_STRINGS={"Get Blurts for {platform}": "Baixar Blurts para {platform}", "Also on {platform}.": "Também disponível para {platform}.", "Session ID: {id}": "ID da sessão: {id}", "Authorization Failed": "Falha na autorização", "Something went wrong during authorization.": "Ocorreu um erro durante a autorização.", "Need help?": "Precisa de ajuda?", "Please close this page and try signing in to Blurts again.": "Feche esta página e tente entrar no Blurts novamente.", "Missing Authorization Code": "Código de autorização ausente", "We didn't receive an authorization code from Notion.": "Não recebemos um código de autorização do Notion.", "What to do:": "O que fazer:", "Close this page and try signing in to Blurts again. If the problem persists, please restart the Blurts app.": "Feche esta página e tente entrar no Blurts novamente. Se o problema continuar, reinicie o app Blurts.", "Authorization Successful!": "Autorização concluída!", "Opening Blurts app...": "Abrindo o app Blurts...", "App didn't open?": "O app não abriu?", "If the Blurts app didn't open automatically, please open it manually. You can close this page now.": "Se o app Blurts não abriu automaticamente, abra-o manualmente. Você já pode fechar esta página.", "Network error. Please try again or email us directly at support@blurts.app": "Erro de rede. Tente novamente ou envie um e-mail diretamente para support@blurts.app", "Language": "Idioma", "Choose your language": "Escolha seu idioma", "App screenshots are shown in their original language.": "As capturas de tela do app são exibidas no idioma original."};
+function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.keys(values||{}).forEach(function(k){text=text.split('{'+k+'}').join(values[k]);});return text;}
+</script><script defer src="/js/i18n.js?v=a052dee056"></script><!-- i18n-head:end --></head>
+<body><!-- i18n-bar:start --><div class="locale-bar"><details class="language-menu"><summary aria-label="Escolha seu idioma"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg><span>Português (Brasil)</span><svg class="language-chevron" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="m3 4.5 3 3 3-3"/></svg></summary><div class="language-options" aria-label="Idioma"><a href="/delete-account.html" lang="en" hreflang="en">English</a><a href="/es/delete-account.html" lang="es" hreflang="es">Español</a><a href="/de/delete-account.html" lang="de" hreflang="de">Deutsch</a><a href="/ko/delete-account.html" lang="ko" hreflang="ko">한국어</a><a href="/ja/delete-account.html" lang="ja" hreflang="ja">日本語</a><a href="/ru/delete-account.html" lang="ru" hreflang="ru">Русский</a><a href="/fr/delete-account.html" lang="fr" hreflang="fr">Français</a><a href="/pt-BR/delete-account.html" lang="pt-BR" hreflang="pt-BR" aria-current="true">Português (Brasil)</a></div></details></div><!-- i18n-bar:end -->
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <a href="/pt-BR/" class="logo">
+                <div class="logo-icon">
+                    <svg viewbox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" preserveaspectratio="xMidYMid meet">
+                        <!-- Sound waves (left side - orange) -->
+                        <rect x="8" y="30" width="5" height="40" rx="2.5" fill="#FF6B35"></rect>
+                        <rect x="16" y="12" width="5" height="75" rx="2.5" fill="#FF6B35"></rect>
+                        <rect x="24" y="22" width="5" height="55" rx="2.5" fill="#FF6B35"></rect>
+                        <rect x="32" y="5" width="5" height="90" rx="2.5" fill="#FF6B35"></rect>
+                        <rect x="40" y="32" width="5" height="35" rx="2.5" fill="#FF6B35"></rect>
+
+                        <!-- Stack lines (right side - dark grey) -->
+                        <rect x="55" y="28" width="37" height="5" rx="2.5" fill="#2D3748"></rect>
+                        <rect x="55" y="47" width="30" height="5" rx="2.5" fill="#2D3748"></rect>
+                        <rect x="55" y="66" width="35" height="5" rx="2.5" fill="#2D3748"></rect>
+                    </svg>
+                </div>
+                <span class="logo-text">Blurts</span>
+            </a>
+            <a href="/pt-BR/" class="btn btn-secondary">Voltar ao início</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <div class="icon">🗑️</div>
+        <h1>Exclua sua conta</h1>
+        <p class="subtitle">Sentimos muito por sua saída. Veja o que você precisa saber.</p>
+
+        <div class="warning-box">
+            <p><strong>⚠️ Aviso:</strong> A exclusão da conta é permanente e não pode ser desfeita. Todos os seus dados serão excluídos permanentemente dos nossos servidores.</p>
+        </div>
+
+        <h2>O que é excluído</h2>
+        <p>Ao excluir sua conta Blurts, os seguintes dados serão removidos permanentemente:</p>
+        <ul>
+            <li><strong>Informações da conta:</strong> Seu e-mail, nome e configurações do perfil</li>
+            <li><strong>Pensamentos registrados:</strong> Todas as gravações de voz, já excluídas automaticamente após a transcrição, e o texto transcrito</li>
+            <li><strong>Conexões com integrações:</strong> Os vínculos com Notion, Google Tasks e Microsoft Planner serão desconectados</li>
+            <li><strong>Histórico de uso:</strong> Todos os registros de atividade e dados de análise</li>
+            <li><strong>Assinatura:</strong> Sua assinatura ativa será cancelada, sem reembolso pelo período restante</li>
+        </ul>
+
+        <h2>O que acontece com sua assinatura</h2>
+        <p>Se você tem uma assinatura Pro ou Founder Deal ativa:</p>
+        <ul>
+            <li>Sua assinatura será cancelada imediatamente</li>
+            <li>Você não receberá novas cobranças</li>
+            <li>Não haverá reembolso pelo período não utilizado, conforme nossos Termos de Serviço</li>
+            <li>Para membros do Founder Deal: seu acesso vitalício será encerrado</li>
+        </ul>
+
+        <div class="info-box">
+            <p><strong>💡 Alternativa:</strong> Se estiver enfrentando problemas, considere falar com nossa equipe em <a href="mailto:support@blurts.app" style="color: var(--primary-orange);">support@blurts.app</a> antes de excluir a conta. Talvez possamos ajudar!</p>
+        </div>
+
+        <h2>Como excluir sua conta</h2>
+
+        <div class="deletion-steps">
+            <div class="step">
+                <div class="step-number">1</div>
+                <div class="step-content">
+                    <h3>Guarde uma cópia dos seus dados (opcional)</h3>
+                    <p>Salve tudo o que quiser manter antes de solicitar a exclusão. Entre em contato com o suporte se precisar de ajuda para solicitar uma cópia dos seus dados.</p>
+                </div>
+            </div>
+
+            <div class="step">
+                <div class="step-number">2</div>
+                <div class="step-content">
+                    <h3>Enviar solicitação de exclusão</h3>
+                    <p>Envie um e-mail para <a href="mailto:support@blurts.app" style="color: var(--primary-orange);">support@blurts.app</a> com “Delete My Account” no assunto.</p>
+                </div>
+            </div>
+
+            <div class="step">
+                <div class="step-number">3</div>
+                <div class="step-content">
+                    <h3>Confirmação</h3>
+                    <p>Enviaremos um e-mail de confirmação. Clique no link para verificar a solicitação de exclusão.</p>
+                </div>
+            </div>
+
+            <div class="step">
+                <div class="step-number">4</div>
+                <div class="step-content">
+                    <h3>Conta excluída</h3>
+                    <p>Em até 48 horas, sua conta e todos os dados associados serão excluídos permanentemente.</p>
+                </div>
+            </div>
+        </div>
+
+        <h2>Solicitar exclusão da conta</h2>
+
+        <div class="contact-form">
+            <p>Envie a solicitação de exclusão pelo endereço associado à sua conta Blurts. Abrir o aplicativo de e-mail não envia a solicitação nem exclui sua conta.</p>
+            <div class="button-group"><a href="/pt-BR/" class="btn btn-secondary">Cancelar</a> <a href="mailto:support@blurts.app?subject=Delete%20My%20Account" class="btn btn-danger">Solicitar exclusão por e-mail</a></div>
+            <p>Se o aplicativo de e-mail não abrir, escreva para <a href="mailto:support@blurts.app">support@blurts.app</a> com “Delete My Account” no assunto.</p>
+        </div>
+
+        <p style="text-align: center; margin-top: 40px; color: var(--medium-gray); font-size: 14px;">Mudou de ideia? Teremos prazer em receber você novamente. Basta <a href="/pt-BR/" style="color: var(--primary-orange);">se cadastrar de novo</a> quando quiser.</p>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2025 Blurts. Todos os direitos reservados.</p>
+        <p><a href="/pt-BR/privacy.html">Política de Privacidade</a> • <a href="mailto:support@blurts.app">Falar com o suporte</a></p>
+    </footer>
+
+</body>
+</html>

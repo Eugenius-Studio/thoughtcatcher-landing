@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ja" data-generated="blurts-content">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>日付・種類・領域・優先度別に整理されたタスクを見る | Blurts</title>
+<meta name="description" content="わざわざ仕分けの時間を取らなくても、Blurtsが記録したタスクを分類し、用事、待ちの項目、予定、完了した仕事をまとめる仕組みを紹介します。">
+<link rel="canonical" href="https://blurts.app/ja/blog/automatic-task-organization.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Blurts">
+<meta property="og:title" content="日付・種類・領域・優先度別に整理されたタスクを見る | Blurts">
+<meta property="og:description" content="わざわざ仕分けの時間を取らなくても、Blurtsが記録したタスクを分類し、用事、待ちの項目、予定、完了した仕事をまとめる仕組みを紹介します。">
+<meta property="og:url" content="https://blurts.app/ja/blog/automatic-task-organization.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="日付・種類・領域・優先度別に整理されたタスクを見る | Blurts">
+<meta name="twitter:description" content="わざわざ仕分けの時間を取らなくても、Blurtsが記録したタスクを分類し、用事、待ちの項目、予定、完了した仕事をまとめる仕組みを紹介します。">
+<link rel="icon" type="image/svg+xml" href="/assets/blurts-mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&amp;family=Instrument+Sans:ital,wght@0,400..700;1,400..700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/tokens.css">
+<link rel="stylesheet" href="/css/content.css?v=daaee5ce32">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9QP1NHP4F2">
+</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-9QP1NHP4F2');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "日付・種類・領域・優先度別に整理されたタスクを見る", "description": "わざわざ仕分けの時間を取らなくても、Blurtsが記録したタスクを分類し、用事、待ちの項目、予定、完了した仕事をまとめる仕組みを紹介します。", "datePublished": "2026-11-09T12:00:00-05:00", "dateModified": "2026-11-09T12:00:00-05:00", "mainEntityOfPage": "https://blurts.app/ja/blog/automatic-task-organization.html", "author": {"@type": "Organization", "name": "Blurtsチーム", "url": "https://blurts.app/ja/"}, "publisher": {"@type": "Organization", "name": "Blurts", "url": "https://blurts.app/ja/"}, "inLanguage": "ja", "articleSection": "機能ガイド"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://blurts.app/ja/"}, {"@type": "ListItem", "position": 2, "name": "ブログ", "item": "https://blurts.app/ja/blog/"}, {"@type": "ListItem", "position": 3, "name": "日付・種類・領域・優先度別に整理されたタスクを見る", "item": "https://blurts.app/ja/blog/automatic-task-organization.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "タスクの領域を自分で作れますか？", "acceptedAnswer": {"@type": "Answer", "text": "確認した編集画面で使える領域はBusiness、Health、Work、Familyです。このガイドは、任意のカスタム領域を作れるとは説明していません。"}}, {"@type": "Question", "name": "Routineのタスクは自動で繰り返されますか？", "acceptedAnswer": {"@type": "Answer", "text": "確認した実装には、繰り返しタスクを生成する動作はありませんでした。Routineは分類です。"}}, {"@type": "Question", "name": "「While you’re out」が表示されるときと、されないときがあるのはなぜですか？", "acceptedAnswer": {"@type": "Answer", "text": "同じ日付のグループに用事が複数あると、まとめて表示します。用事が1つだけの場合は、通常の一覧に表示されることがあります。"}}]}</script>
+<!-- i18n-head:start --><link rel="alternate" hreflang="en" href="https://blurts.app/blog/automatic-task-organization.html"><link rel="alternate" hreflang="es" href="https://blurts.app/es/blog/automatic-task-organization.html"><link rel="alternate" hreflang="de" href="https://blurts.app/de/blog/automatic-task-organization.html"><link rel="alternate" hreflang="ko" href="https://blurts.app/ko/blog/automatic-task-organization.html"><link rel="alternate" hreflang="ja" href="https://blurts.app/ja/blog/automatic-task-organization.html"><link rel="alternate" hreflang="ru" href="https://blurts.app/ru/blog/automatic-task-organization.html"><link rel="alternate" hreflang="fr" href="https://blurts.app/fr/blog/automatic-task-organization.html"><link rel="alternate" hreflang="pt-BR" href="https://blurts.app/pt-BR/blog/automatic-task-organization.html"><link rel="alternate" hreflang="x-default" href="https://blurts.app/blog/automatic-task-organization.html"><meta property="og:locale" content="ja_JP"><link rel="stylesheet" href="/css/i18n.css?v=84b7d42a3a"><script>window.BLURTS_LANGUAGE="ja";window.BLURTS_STRINGS={"Get Blurts for {platform}": "{platform}用Blurtsを入手", "Also on {platform}.": "{platform}でも使えます。", "Session ID: {id}": "セッションID：{id}", "Authorization Failed": "認証に失敗しました", "Something went wrong during authorization.": "認証中に問題が発生しました。", "Need help?": "お困りですか？", "Please close this page and try signing in to Blurts again.": "このページを閉じて、Blurtsへのサインインをもう一度お試しください。", "Missing Authorization Code": "認証コードがありません", "We didn't receive an authorization code from Notion.": "Notionから認証コードを受け取れませんでした。", "What to do:": "対処方法：", "Close this page and try signing in to Blurts again. If the problem persists, please restart the Blurts app.": "このページを閉じて、Blurtsへのサインインをもう一度お試しください。問題が続く場合は、Blurtsアプリを再起動してください。", "Authorization Successful!": "認証が完了しました！", "Opening Blurts app...": "Blurtsアプリを開いています...", "App didn't open?": "アプリが開きませんか？", "If the Blurts app didn't open automatically, please open it manually. You can close this page now.": "Blurtsアプリが自動で開かない場合は、手動で開いてください。このページは閉じて構いません。", "Network error. Please try again or email us directly at support@blurts.app": "ネットワークエラーです。もう一度お試しいただくか、support@blurts.appに直接メールしてください。", "Language": "言語", "Choose your language": "言語を選択", "App screenshots are shown in their original language.": "アプリのスクリーンショットは元の言語で表示しています。"};
+function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.keys(values||{}).forEach(function(k){text=text.split('{'+k+'}').join(values[k]);});return text;}
+</script><script defer src="/js/i18n.js?v=a052dee056"></script><!-- i18n-head:end --></head>
+<body class="editorial"><!-- i18n-bar:start --><div class="locale-bar"><details class="language-menu"><summary aria-label="言語を選択"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg><span>日本語</span><svg class="language-chevron" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="m3 4.5 3 3 3-3"/></svg></summary><div class="language-options" aria-label="言語"><a href="/blog/automatic-task-organization.html" lang="en" hreflang="en">English</a><a href="/es/blog/automatic-task-organization.html" lang="es" hreflang="es">Español</a><a href="/de/blog/automatic-task-organization.html" lang="de" hreflang="de">Deutsch</a><a href="/ko/blog/automatic-task-organization.html" lang="ko" hreflang="ko">한국어</a><a href="/ja/blog/automatic-task-organization.html" lang="ja" hreflang="ja" aria-current="true">日本語</a><a href="/ru/blog/automatic-task-organization.html" lang="ru" hreflang="ru">Русский</a><a href="/fr/blog/automatic-task-organization.html" lang="fr" hreflang="fr">Français</a><a href="/pt-BR/blog/automatic-task-organization.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></div></details></div><!-- i18n-bar:end -->
+<a class="site-skip" href="#main">本文へスキップ</a>
+<header class="site-header">
+<nav class="site-nav" aria-label="メイン">
+<a class="site-brand" href="/ja/" aria-label="Blurtsホーム">
+<svg viewbox="0 0 48 48" aria-hidden="true">
+<g fill="var(--orange)">
+<rect x="4.5" y="14.5" width="5" height="19" rx="2.5"></rect>
+<rect x="11.5" y="8.5" width="5" height="31" rx="2.5"></rect>
+<rect x="18.5" y="16.5" width="5" height="15" rx="2.5"></rect>
+</g>
+<g fill="currentColor">
+<rect x="28" y="13.5" width="16" height="5" rx="1.1"></rect>
+<rect x="28" y="21.5" width="14" height="5" rx="1.1"></rect>
+<rect x="28" y="29.5" width="12" height="5" rx="1.1"></rect>
+</g>
+</svg>blurts</a>
+<div class="site-links">
+<a href="/ja/features/">機能</a>
+<a href="/ja/compare/">比較</a>
+<a href="/ja/blog/">ブログ</a>
+<details class="site-menu">
+<summary>見る<svg class="menu-caret" width="12" height="12" viewbox="0 0 12 12" aria-hidden="true" focusable="false">
+<path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</summary>
+<div class="menu-links"><a href="/ja/use-cases/">活用例</a> <a href="/ja/features/#integrations">連携</a> <a href="/ja/blog/#alternatives">代替アプリ</a> <a href="/ja/blog/#brain">脳と行動</a> <a href="/ja/blog/#guides">実践ガイド</a> <a href="/ja/#how">使い方</a> <a href="/ja/#lang">言語</a> <a href="/ja/#price">料金</a> <a href="/ja/#qs">質問</a></div>
+</details>
+</div>
+<a class="site-cta" href="/ja/#start" onclick="gtag(&#x27;event&#x27;,&#x27;click&#x27;,{event_category:&#x27;Nav&#x27;,event_label:&#x27;Get Blurts&#x27;});">Blurtsを入手</a>
+</nav>
+</header>
+<main id="main" class="content-wrap">
+<div class="breadcrumbs"><a href="/ja/">ホーム</a> / <a href="/ja/blog/">ブログ</a> / 機能ガイド</div>
+<article>
+<header class="article-head">
+<span class="eyebrow">機能ガイド</span>
+<h1>日付・種類・領域・優先度別に整理されたタスクを見る</h1>
+<p class="intro">わざわざ仕分けの時間を取らなくても、Blurtsが記録したタスクを分類し、用事、待ちの項目、予定、完了した仕事をまとめる仕組みを紹介します。</p>
+<div class="article-meta"><span>Blurtsチーム</span> <time datetime="2026-11-09">2026年11月9日</time> <span>読了目安3分</span></div>
+</header>
+<div class="article-layout">
+<div class="article-body">
+<section aria-labelledby="let-the-list-supply-an-initial-structure">
+<h2 id="let-the-list-supply-an-initial-structure">まずは一覧に整理をまかせる</h2>
+<p>1回の録音に、仕事、用事、予定、返事待ちなどが混ざることがあります。Blurtsは、それらがすべて同じ見た目の行にならないよう、最初の整理を行います。種類、領域、優先度を判断し、日付と合わせてタスク一覧を整理します。</p>
+<p>分類は、話した内容からの提案です。記録の確認にかかる手間を減らすには役立ちますが、あなたの生活を評価したり、何をすべきか自動で決めたりするものではありません。最初の解釈が違っていたら、Editから修正できます。</p>
+</section>
+<section aria-labelledby="understand-the-available-fields">
+<h2 id="understand-the-available-fields">使える項目を理解する</h2>
+<p>現在のタスクの種類はTask、Routine、Waiting On、Appointment、Errandです。領域はBusiness、Health、Work、Family、優先度は低・中・高です。緊急性がはっきりしない場合、抽出時の優先度は標準で中になります。これらはあらかじめ定められた項目で、自由な分類を無制限に作れるカスタムタグの仕組みではありません。</p>
+<p>記録したら一覧を開き、代表的な項目をいくつか確認しましょう。用事なら外出中にすること、予定なら日時の決まった活動、待ちの項目なら相手の対応に依存することになっているかを見ます。複数の領域にまたがるタスクは、自分が見直すときにいちばん見つけやすい分類を選んでください。</p>
+<ul>
+<li>EditからType、Area、Priorityを変更できます。</li>
+<li>期限は、本来の予定に合っている場合だけ残してください。</li>
+<li>Routineは分類であり、自動で繰り返すことを保証するものではありません。</li>
+</ul>
+</section>
+<figure class="screenshot">
+<a href="/assets/screenshots/blurts-tasks.png" aria-label="スクリーンショットを原寸で開く">
+<img src="/assets/screenshots/blurts-tasks.png" alt="Workのタスク2件とThis WeekセクションがあるBlurtsのタスク一覧。" width="1206" height="2622" loading="lazy" decoding="async">
+</a>
+<figcaption>このガイド用に追加したデモタスクを使った、実際のシミュレーターのスクリーンショットです。一覧にあるタスクによって、まとまり方は変わります。<p class="screenshot-language-note">アプリのスクリーンショットは元の言語で表示しています。</p></figcaption>
+</figure>
+<section aria-labelledby="how-the-list-changes-shape">
+<h2 id="how-the-list-changes-shape">一覧の表示が変わる仕組み</h2>
+<p>標準の並び順は、優先度、時期、記録した順序を順に考慮します。複数の用事は「While you’re out」にまとまることがあり、返事待ちなどの項目は折りたたまれたセクションに集まります。完了したタスクにも専用の折りたたみセクションがあります。時刻の決まった予定は時刻を目立たせ、ほかの項目の中でも見つけやすくできます。</p>
+<p>複数の領域に未完了タスクが十分あり、まとめると便利な場合に領域の見出しを使います。少ないタスクは、各項目の詳細に領域を表示するだけの一覧になることがあります。つまり、別の機能を有効にしなくても、タスクの数によって見える構造の量が変わります。</p>
+</section>
+<section aria-labelledby="try-it-with-a-real-mixed-capture">
+<h2 id="try-it-with-a-real-mixed-capture">実際のさまざまな用事をまとめて記録してみる</h2>
+<p>書類のフォローアップ1件、買い物の用事2件、同僚からの返事待ちのメモを録音してみるとします。タスクが表示されたら、種類と領域を確認してください。今できること、外出時に済ませること、誰かの対応を待つことを見分けられる一覧になれば役立ちます。</p>
+<p>待ちの項目が通常のタスクと解釈されたら、種類を編集してください。すべてが同じくらい重要に見える場合は、毎回の録音に緊急性を表す言葉を足すより、実際に引き受けていることに合わせて優先度を設定しましょう。分類は何をするか決める出発点であり、その判断の代わりではありません。</p>
+</section>
+<section aria-labelledby="avoid-reading-extra-automation-into-the-labels">
+<h2 id="avoid-reading-extra-automation-into-the-labels">分類名に、それ以上の自動化を期待しない</h2>
+<p>Appointmentという分類でカレンダーの予定が作られるわけではありません。Routineでも、繰り返しタスクが延々と生成されるわけではありません。Waiting Onは、名前を挙げた相手にメッセージを送りません。これらの項目はタスクの性質を表し、一覧を見やすくするためのものです。</p>
+<p>表示を絞りたい場合は、Lensで既存の領域をフィルターしたり、並び順を変えたりできます。元のタスクを移動せず、見える内容だけが変わります。項目が見当たらないときは、録音し直す前に折りたたみセクション、適用中のLens、アーカイブを確認してください。</p>
+</section>
+<section class="faq" aria-labelledby="questions">
+<h2 id="questions">よくある質問</h2>
+<h3>タスクの領域を自分で作れますか？</h3>
+<p>確認した編集画面で使える領域はBusiness、Health、Work、Familyです。このガイドは、任意のカスタム領域を作れるとは説明していません。</p>
+<h3>Routineのタスクは自動で繰り返されますか？</h3>
+<p>確認した実装には、繰り返しタスクを生成する動作はありませんでした。Routineは分類です。</p>
+<h3>「While you’re out」が表示されるときと、されないときがあるのはなぜですか？</h3>
+<p>同じ日付のグループに用事が複数あると、まとめて表示します。用事が1つだけの場合は、通常の一覧に表示されることがあります。</p>
+</section>
+<div class="article-cta">
+<h2>今ある思いつきで、試してみてください。</h2>
+<p>実際にやる必要のあることから始めてください。結果を確認し、この流れが自分の日常に合うか判断しましょう。</p>
+<a href="/ja/#start">Blurtsを入手</a>
+</div>
+</div>
+<aside class="article-toc" aria-label="このページの内容">
+<strong>このページの内容</strong>
+<ol>
+<li><a href="#let-the-list-supply-an-initial-structure">まずは一覧に整理をまかせる</a></li>
+<li><a href="#understand-the-available-fields">使える項目を理解する</a></li>
+<li><a href="#how-the-list-changes-shape">一覧の表示が変わる仕組み</a></li>
+<li><a href="#try-it-with-a-real-mixed-capture">実際のさまざまな用事をまとめて記録してみる</a></li>
+<li><a href="#avoid-reading-extra-automation-into-the-labels">分類名に、それ以上の自動化を期待しない</a></li>
+<li><a href="#questions">よくある質問</a></li>
+</ol>
+</aside>
+</div>
+</article>
+<section class="related">
+<h2>さらに見る</h2>
+<div class="card-grid">
+<article class="editorial-card">
+<span class="card-kicker">機能ガイド</span>
+<h3><a href="/ja/blog/voice-to-tasks.html">Blurtsで思いつくまま話したことをタスクにする</a></h3>
+<p>短い録音1回で複数の用件を記録し、役立つ詳細が付いた整ったタスクをBlurtsで確認できます。その流れと制約を説明します。</p>
+<a class="read-link" href="/ja/blog/voice-to-tasks.html" aria-label="「Blurtsで思いつくまま話したことをタスクにする」を読む">ガイドを読む →</a>
+</article>
+<article class="editorial-card">
+<span class="card-kicker">機能ガイド</span>
+<h3><a href="/ja/blog/lens-task-filters.html">LensでBlurtsのタスク一覧を絞り込む</a></h3>
+<p>元のタスクを移動させずに、Blurtsのタスクを領域で絞り込み、優先度順と時刻順を切り替え、待ちの項目を表示できます。</p>
+<a class="read-link" href="/ja/blog/lens-task-filters.html" aria-label="「LensでBlurtsのタスク一覧を絞り込む」を読む">ガイドを読む →</a>
+</article>
+</div>
+</section>
+</main>
+<footer class="discovery-footer" aria-label="Blurtsを詳しく見る">
+<div class="footer-columns">
+<div class="footer-column">
+<h2>比較</h2>
+<ul>
+<li><a href="/ja/blog/blurts-vs-todoist.html">Todoistとの比較</a></li>
+<li><a href="/ja/blog/blurts-vs-ticktick.html">TickTickとの比較</a></li>
+<li><a href="/ja/blog/blurts-vs-apple-reminders.html">Apple Remindersとの比較</a></li>
+<li><a href="/ja/blog/blurts-vs-google-tasks.html">Google Tasksとの比較</a></li>
+<li><a href="/ja/blog/blurts-vs-microsoft-to-do.html">Microsoft To Doとの比較</a></li>
+<li><a href="/ja/blog/blurts-vs-notion.html">Notionとの比較</a></li>
+<li><a href="/ja/blog/blurts-vs-otter.html">Otterとの比較</a></li>
+</ul>
+</div>
+<div class="footer-column">
+<h2>機能</h2>
+<ul>
+<li><a href="/ja/features/">Blurtsの全機能</a></li>
+<li><a href="/ja/blog/voice-to-tasks.html">音声で記録</a></li>
+<li><a href="/ja/blog/multilingual-task-capture.html">多言語で記録</a></li>
+<li><a href="/ja/blog/live-transcription.html">リアルタイム文字起こしプレビュー</a></li>
+<li><a href="/ja/blog/natural-language-due-dates.html">期限の日付と時刻</a></li>
+<li><a href="/ja/blog/automatic-task-organization.html">タスクの整理</a></li>
+<li><a href="/ja/blog/lens-task-filters.html">Lensの絞り込みと並べ替え</a></li>
+<li><a href="/ja/blog/edit-complete-tasks.html">タスクの編集と完了</a></li>
+<li><a href="/ja/blog/sign-in-with-apple.html">Appleでのサインイン</a></li>
+</ul>
+</div>
+<div class="footer-column">
+<h2>連携</h2>
+<ul>
+<li><a href="/ja/blog/notion-integration.html">Notion連携</a></li>
+<li><a href="/ja/blog/google-tasks-integration.html">Google Tasks連携</a></li>
+<li><a href="/ja/blog/microsoft-planner-integration.html">Microsoft Planner連携</a></li>
+</ul>
+</div>
+<div class="footer-column">
+<h2>活用例とガイド</h2>
+<ul>
+<li><a href="/ja/use-cases/">自分に合う使い方を探す</a></li>
+<li><a href="/ja/blog/#alternatives">代替アプリ</a></li>
+<li><a href="/ja/blog/#brain">脳と行動</a></li>
+<li><a href="/ja/blog/how-to-break-down-tasks-adhd-executive-dysfunction.html">手に余るタスクを小さく分ける</a></li>
+<li><a href="/ja/blog/how-to-build-a-neurodivergent-friendly-productivity-system.html">使い続けられるタスク管理の仕組みを作る</a></li>
+<li><a href="/ja/blog/how-to-capture-tasks-before-you-forget-them.html">忘れる前に記録する</a></li>
+<li><a href="/ja/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html">最後のひと手間を終える</a></li>
+<li><a href="/ja/blog/how-to-stay-focused-on-tasks-neurodivergent.html">タスクに集中し直す</a></li>
+</ul>
+</div>
+</div>
+<div class="footer-base"><span>© 2026 Blurts · まとまらないまま話しても、すっきりしたタスクに。</span> <span> <a href="/ja/privacy.html">プライバシー</a> · <a href="mailto:support@blurts.app">サポート</a> </span></div>
+</footer>
+</body>
+</html>

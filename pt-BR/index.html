@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>App de lista de tarefas por voz – Transforme fala em tarefas | Blurts</title>
+  <meta name="description" content="Transforme pensamentos soltos em tarefas organizadas com o Blurts, o app de lista de tarefas por voz para iPhone e Android. Fale naturalmente e capture várias tarefas de uma vez.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Blurts">
+  <meta property="og:title" content="App de lista de tarefas por voz – Transforme fala em tarefas | Blurts">
+  <meta property="og:description" content="Transforme pensamentos soltos em tarefas organizadas com o Blurts, o app de lista de tarefas por voz para iPhone e Android. Fale naturalmente e capture várias tarefas de uma vez.">
+  <meta property="og:url" content="https://blurts.app/pt-BR/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="App de lista de tarefas por voz – Transforme fala em tarefas | Blurts">
+  <meta name="twitter:description" content="Transforme pensamentos soltos em tarefas organizadas com o Blurts, o app de lista de tarefas por voz para iPhone e Android. Fale naturalmente e capture várias tarefas de uma vez.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=&#x27;http://www.w3.org/2000/svg&#x27; viewBox=&#x27;0 0 48 48&#x27;%3E%3Crect x=&#x27;4.5&#x27; y=&#x27;14.5&#x27; width=&#x27;5&#x27; height=&#x27;19&#x27; rx=&#x27;2.5&#x27; fill=&#x27;%23FF6338&#x27;/%3E%3Crect x=&#x27;11.5&#x27; y=&#x27;8.5&#x27; width=&#x27;5&#x27; height=&#x27;31&#x27; rx=&#x27;2.5&#x27; fill=&#x27;%23FF6338&#x27;/%3E%3Crect x=&#x27;18.5&#x27; y=&#x27;16.5&#x27; width=&#x27;5&#x27; height=&#x27;15&#x27; rx=&#x27;2.5&#x27; fill=&#x27;%23FF6338&#x27;/%3E%3Crect x=&#x27;28&#x27; y=&#x27;13.5&#x27; width=&#x27;16&#x27; height=&#x27;5&#x27; rx=&#x27;1.1&#x27; fill=&#x27;%23202737&#x27;/%3E%3Crect x=&#x27;28&#x27; y=&#x27;21.5&#x27; width=&#x27;14&#x27; height=&#x27;5&#x27; rx=&#x27;1.1&#x27; fill=&#x27;%23202737&#x27;/%3E%3Crect x=&#x27;28&#x27; y=&#x27;29.5&#x27; width=&#x27;12&#x27; height=&#x27;5&#x27; rx=&#x27;1.1&#x27; fill=&#x27;%23202737&#x27;/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&amp;family=Instrument+Sans:ital,wght@0,400..700;1,400..700&amp;display=swap" rel="stylesheet">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-9QP1NHP4F2"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-9QP1NHP4F2');</script>
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/landing.css?v=f28939d95d">
+<link rel="stylesheet" href="/css/content.css?v=daaee5ce32"><link rel="canonical" href="https://blurts.app/pt-BR/"><style id="discovery-home-layout">.wrap>.site-header{padding:0}.wrap>.discovery-footer{padding-left:0;padding-right:0;display:block}.wrap>.discovery-footer .footer-columns{width:100%}</style><!-- i18n-head:start --><link rel="alternate" hreflang="en" href="https://blurts.app/"><link rel="alternate" hreflang="es" href="https://blurts.app/es/"><link rel="alternate" hreflang="de" href="https://blurts.app/de/"><link rel="alternate" hreflang="ko" href="https://blurts.app/ko/"><link rel="alternate" hreflang="ja" href="https://blurts.app/ja/"><link rel="alternate" hreflang="ru" href="https://blurts.app/ru/"><link rel="alternate" hreflang="fr" href="https://blurts.app/fr/"><link rel="alternate" hreflang="pt-BR" href="https://blurts.app/pt-BR/"><link rel="alternate" hreflang="x-default" href="https://blurts.app/"><meta property="og:locale" content="pt_BR"><link rel="stylesheet" href="/css/i18n.css?v=84b7d42a3a"><script>window.BLURTS_LANGUAGE="pt-BR";window.BLURTS_STRINGS={"Get Blurts for {platform}": "Baixar Blurts para {platform}", "Also on {platform}.": "Também disponível para {platform}.", "Session ID: {id}": "ID da sessão: {id}", "Authorization Failed": "Falha na autorização", "Something went wrong during authorization.": "Ocorreu um erro durante a autorização.", "Need help?": "Precisa de ajuda?", "Please close this page and try signing in to Blurts again.": "Feche esta página e tente entrar no Blurts novamente.", "Missing Authorization Code": "Código de autorização ausente", "We didn't receive an authorization code from Notion.": "Não recebemos um código de autorização do Notion.", "What to do:": "O que fazer:", "Close this page and try signing in to Blurts again. If the problem persists, please restart the Blurts app.": "Feche esta página e tente entrar no Blurts novamente. Se o problema continuar, reinicie o app Blurts.", "Authorization Successful!": "Autorização concluída!", "Opening Blurts app...": "Abrindo o app Blurts...", "App didn't open?": "O app não abriu?", "If the Blurts app didn't open automatically, please open it manually. You can close this page now.": "Se o app Blurts não abriu automaticamente, abra-o manualmente. Você já pode fechar esta página.", "Network error. Please try again or email us directly at support@blurts.app": "Erro de rede. Tente novamente ou envie um e-mail diretamente para support@blurts.app", "Language": "Idioma", "Choose your language": "Escolha seu idioma", "App screenshots are shown in their original language.": "As capturas de tela do app são exibidas no idioma original."};
+function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.keys(values||{}).forEach(function(k){text=text.split('{'+k+'}').join(values[k]);});return text;}
+</script><script defer src="/js/i18n.js?v=a052dee056"></script><!-- i18n-head:end --></head>
+<body><!-- i18n-bar:start --><div class="locale-bar"><details class="language-menu"><summary aria-label="Escolha seu idioma"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg><span>Português (Brasil)</span><svg class="language-chevron" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="m3 4.5 3 3 3-3"/></svg></summary><div class="language-options" aria-label="Idioma"><a href="/" lang="en" hreflang="en">English</a><a href="/es/" lang="es" hreflang="es">Español</a><a href="/de/" lang="de" hreflang="de">Deutsch</a><a href="/ko/" lang="ko" hreflang="ko">한국어</a><a href="/ja/" lang="ja" hreflang="ja">日本語</a><a href="/ru/" lang="ru" hreflang="ru">Русский</a><a href="/fr/" lang="fr" hreflang="fr">Français</a><a href="/pt-BR/" lang="pt-BR" hreflang="pt-BR" aria-current="true">Português (Brasil)</a></div></details></div><!-- i18n-bar:end -->
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="mk" viewbox="0 0 48 48">
+  <g fill="var(--mk-voice)"><rect x="4.5" y="14.5" width="5" height="19" rx="2.5"></rect><rect x="11.5" y="8.5" width="5" height="31" rx="2.5"></rect><rect x="18.5" y="16.5" width="5" height="15" rx="2.5"></rect></g>
+  <g fill="var(--mk-handled)"><rect x="28" y="13.5" width="16" height="5" rx="1.1"></rect><rect x="28" y="21.5" width="14" height="5" rx="1.1"></rect><rect x="28" y="29.5" width="12" height="5" rx="1.1"></rect></g>
+</symbol></svg>
+
+<div class="wrap">
+
+<!-- discovery-header:start --><header class="site-header"><nav class="site-nav" aria-label="Principal"><a class="site-brand" href="/pt-BR/" aria-label="Página inicial do Blurts"><svg viewbox="0 0 48 48" aria-hidden="true"><g fill="var(--orange)"><rect x="4.5" y="14.5" width="5" height="19" rx="2.5"></rect><rect x="11.5" y="8.5" width="5" height="31" rx="2.5"></rect><rect x="18.5" y="16.5" width="5" height="15" rx="2.5"></rect></g><g fill="currentColor"><rect x="28" y="13.5" width="16" height="5" rx="1.1"></rect><rect x="28" y="21.5" width="14" height="5" rx="1.1"></rect><rect x="28" y="29.5" width="12" height="5" rx="1.1"></rect></g></svg>blurts</a><div class="site-links"><a href="/pt-BR/features/">Recursos</a><a href="/pt-BR/compare/">Comparar</a><a href="/pt-BR/blog/">Blog</a><details class="site-menu"><summary>Explorar<svg class="menu-caret" width="12" height="12" viewbox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></summary><div class="menu-links"><a href="/pt-BR/use-cases/">Casos de uso</a><a href="/pt-BR/features/#integrations">Integrações</a><a href="/pt-BR/blog/#alternatives">Alternativas de apps</a><a href="/pt-BR/blog/#brain">Cérebro e comportamento</a><a href="/pt-BR/blog/#guides">Guias práticos</a><a href="/pt-BR/#how">Como funciona</a><a href="/pt-BR/#lang">Idiomas</a><a href="/pt-BR/#price">Preços</a><a href="/pt-BR/#qs">Perguntas</a></div></details></div><a class="site-cta" href="/pt-BR/#start" onclick="gtag(&#x27;event&#x27;,&#x27;click&#x27;,{event_category:&#x27;Nav&#x27;,event_label:&#x27;Get Blurts&#x27;});">Baixar Blurts</a></nav></header><!-- discovery-header:end -->
+
+<div class="hero">
+  <div class="hcopy">
+    <span class="eyebrow">O app de lista de tarefas por voz</span>
+    <h1><i>Fale do seu jeito.</i><br>Receba tudo organizado.</h1>
+    <p class="lede">Fale os pensamentos que você não quer perder. O Blurts transforma uma gravação em tarefas organizadas, com datas e horários quando você os menciona.</p>
+    <div class="cta">
+      <a class="btn o store" href="#start" onclick="gtag(&#x27;event&#x27;,&#x27;click&#x27;,{event_category:&#x27;CTA&#x27;,event_label:&#x27;Get Blurts - Hero&#x27;});">
+        <svg width="17" height="17" viewbox="0 0 48 48" aria-hidden="true"><line x1="14" y1="17" x2="14" y2="31"></line><line x1="24" y1="11" x2="24" y2="37"></line><line x1="34" y1="19" x2="34" y2="29"></line></svg>
+        <span class="lbl">Baixar Blurts</span>
+      </a>
+      <span class="tiny"><span class="dot"></span>Uma nota de voz. Várias tarefas organizadas.</span>
+    </div>
+    <p class="alt" id="alt-hero"><a href="https://apps.apple.com/us/app/blurts-voice-to-any-task-app/id6759391044">iPhone</a><span class="dot2">&middot;</span><a href="https://play.google.com/store/apps/details?id=com.blurts.app">Android</a><span class="dot2">&middot;</span>O Blurts fica no seu celular.</p>
+  </div>
+  <div class="card">
+    <div class="crow"><span>Exemplo de gravação</span><span>Você disse</span></div>
+    <p class="quote">"Amanhã às nove, ligar para Lena antes do voo… ah, e enviar a proposta revisada para Marta amanhã. Retirar a encomenda na sexta-feira."</p>
+    <div class="wv" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <details class="voice-demo">
+      <summary class="btn"><span class="demo-show">Ver as três tarefas</span><span class="demo-hide">Ocultar as três tarefas</span></summary>
+      <div class="result">
+        <p class="rmeta"><b>3 tarefas capturadas</b><span>De uma única gravação</span></p>
+        <ul class="result-tasks" aria-label="Exemplos de tarefas extraídas da gravação">
+          <li><p class="rtask">Ligar para Lena antes do voo</p><p class="rsub">Amanhã &middot; 9:00</p></li>
+          <li><p class="rtask">Enviar a proposta revisada para Marta</p><p class="rsub">Amanhã</p></li>
+          <li><p class="rtask">Retirar a encomenda</p><p class="rsub">Sexta-feira</p></li>
+        </ul>
+        <p class="demo-note">Revise suas tarefas e ajuste os detalhes no Blurts.</p>
+      </div>
+    </details>
+  </div>
+</div>
+
+<div class="strip"><b>Feito para pensamentos que chegam enquanto a vida já está acontecendo.</b> <span class="sep"></span><span>Nas caminhadas, no trajeto, no elevador, na ida à escola, entre reuniões.</span></div>
+
+<section>
+  <div class="head">
+    <h2>Um app de lista de tarefas por voz para pensamentos que não podem esperar</h2>
+    <p class="sub">Capture várias tarefas em uma gravação e depois revise cada uma e sua data. Mantenha tudo no Blurts ou envie para um gerenciador conectado, para voltar ao que estava fazendo.</p>
+  </div>
+  <div class="three">
+    <div class="tile">
+      <span class="n">01 &middot; Em movimento</span>
+      <div class="art"><svg width="70" height="46" viewbox="0 0 96 60" aria-hidden="true"><g stroke="var(--orange)" stroke-width="6" stroke-linecap="round"><line x1="14" y1="22" x2="14" y2="38"></line><line x1="28" y1="12" x2="28" y2="48"></line><line x1="42" y1="18" x2="42" y2="42"></line><line x1="56" y1="6" x2="56" y2="54"></line><line x1="70" y1="24" x2="70" y2="36"></line><line x1="84" y1="20" x2="84" y2="40"></line></g></svg></div>
+      <h3>Capture sem parar</h3>
+      <p>Fale o pensamento antes que o trajeto, a conversa ou a próxima reunião o leve embora.</p>
+    </div>
+    <div class="tile">
+      <span class="n">02 &middot; Alternância de idiomas</span>
+      <div class="art" style="font-size:1.5rem;font-weight:600;letter-spacing:-.02em">Hello&nbsp;&middot;&nbsp;Привет</div>
+      <h3>Sem precisar se traduzir</h3>
+      <p>Use o idioma em que o pensamento veio — mesmo que ele mude no meio da frase.</p>
+    </div>
+    <div class="tile">
+      <span class="n">03 &middot; Resolvido</span>
+      <div class="art"><svg width="70" height="46" viewbox="0 0 96 60" aria-hidden="true"><g fill="var(--ink)"><rect x="14" y="14" width="68" height="6" rx="1.3"></rect><rect x="14" y="27" width="56" height="6" rx="1.3"></rect><rect x="14" y="40" width="44" height="6" rx="1.3"></rect></g></svg></div>
+      <h3>Vai para onde você já trabalha</h3>
+      <p>Envie as tarefas capturadas para o <a href="/pt-BR/blog/notion-integration.html">Notion</a>, <a href="/pt-BR/blog/google-tasks-integration.html">Google Tasks</a> ou <a href="/pt-BR/blog/microsoft-planner-integration.html">Microsoft Planner</a>. Escolha o destino que você já usa.</p>
+    </div>
+  </div>
+</section>
+
+<section id="how" style="padding-top:0">
+  <div class="band">
+    <span class="eyebrow">Como funciona</span>
+    <div class="head" style="margin-top:20px">
+      <h2>Sai da cabeça.<br>Alivia a mente.</h2>
+      <p class="sub">Não é preciso montar um sistema antes. A experiência vai do pensamento falado à tarefa utilizável em três pequenos passos.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <span class="n">01 &middot; Fale</span>
+        <div class="art"><svg width="44" height="44" viewbox="0 0 48 48" aria-hidden="true"><g stroke="var(--orange)" stroke-width="5" stroke-linecap="round"><line x1="12" y1="17" x2="12" y2="31"></line><line x1="24" y1="9" x2="24" y2="39"></line><line x1="36" y1="19" x2="36" y2="29"></line></g></svg></div>
+        <h3>Fale como vier</h3>
+        <p>Correções, frases incompletas e idiomas misturados são bem-vindos.</p>
+      </div>
+      <div class="step">
+        <span class="n">02 &middot; O Blurts organiza</span>
+        <div class="art"><svg width="96" height="44" viewbox="0 0 112 48" aria-hidden="true">
+          <g stroke="var(--orange)" stroke-width="5" stroke-linecap="round"><line x1="10" y1="16" x2="10" y2="32"></line><line x1="21" y1="9" x2="21" y2="39"></line><line x1="32" y1="18" x2="32" y2="30"></line></g>
+          <g stroke="var(--ink-muted)" stroke-width="2.5" stroke-linecap="round"><line x1="46" y1="24" x2="58" y2="24"></line><polyline points="54,20 58,24 54,28" fill="none"></polyline></g>
+          <rect x="70" y="21.5" width="32" height="5" rx="1.1" fill="var(--on-ink)"></rect></svg></div>
+        <h3>A fala solta vira uma ação</h3>
+        <p>A parte útil é separada da confusão das palavras ao redor.</p>
+      </div>
+      <div class="step">
+        <span class="n">03 &middot; Respire</span>
+        <div class="art"><svg width="44" height="44" viewbox="0 0 48 48" aria-hidden="true">
+          <circle cx="24" cy="24" r="18" fill="none" stroke="var(--ink-hair)" stroke-width="2"></circle>
+          <polyline points="16,24 22,30 33,18" fill="none" stroke="var(--sage)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"></polyline></svg></div>
+        <h3>Encontre no dia certo</h3>
+        <p>A tarefa volta organizada, e você pode retomar o que estava fazendo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="split">
+    <div class="mini">
+      <div class="date">Terça-feira &middot; 9 de setembro</div>
+      <div class="day">Suas poucas prioridades</div>
+      <ul class="tasks">
+        <li><span class="ci"></span><span class="tx">Enviar a proposta revisada para Marta</span><span class="tm">10:30</span></li>
+        <li><span class="ci"></span><span class="tx">Ligar para Lena antes do voo</span><span class="tm">14:00</span></li>
+        <li><span class="ci"></span><span class="tx">Confirmar a reserva do jantar de sexta-feira</span><span class="tm">17:00</span></li>
+      </ul>
+    </div>
+    <div>
+      <span class="eyebrow">A sensação de ter tudo organizado</span>
+      <h2 style="margin-top:18px">Não é capturar tudo.<br>É carregar só o necessário.</h2>
+      <p class="sub" style="margin-top:20px">O objetivo não é montar o sistema de produtividade perfeito. É parar de repetir mentalmente as poucas coisas urgentes.</p>
+      <p class="quiet">Três coisas precisam de você hoje.<br>O resto pode esperar.</p>
+    </div>
+  </div>
+</section>
+
+<section id="lang" style="padding-top:0">
+  <div class="band">
+    <span class="eyebrow">No idioma em que você pensa</span>
+    <div class="head" style="margin-top:20px">
+      <h2>Seu pensamento não precisa passar por uma tradução.</h2>
+      <p class="sub">Fale naturalmente quando uma frase começa em um idioma e termina em outro. O Blurts foi pensado para receber o pensamento como ele veio, sem obrigar seu cérebro a preencher um formulário só em inglês.</p>
+    </div>
+    <div class="langs"><span>Fale do seu jeito</span><span>Sag es einfach so</span><span>Скажите как есть</span><span>Dilo como te salga</span></div>
+    <p class="sub" style="margin-top:26px;color:var(--ink-muted);font-size:.9rem">Inglês, alemão, espanhol e russo hoje. Mais idiomas conforme chegam as pessoas que precisam deles.</p>
+  </div>
+</section>
+
+<section>
+  <div class="head">
+    <h2>Seu gerenciador de tarefas não deveria virar mais uma tarefa.</h2>
+    <p class="sub">O Blurts tem um foco bem definido. É para as poucas coisas de que você precisa lembrar e fazer — não para construir um segundo cérebro.</p>
+  </div>
+  <div class="cmp">
+    <div class="a">
+      <span class="kh">O trabalho de manter tudo organizado</span>
+      <h3>Pare a vida.<br>Organize o pensamento.</h3>
+      <ul><li>Escolher um projeto antes de esclarecer o pensamento</li><li>Reescrever a transcrição por conta própria</li><li>Manter etiquetas, pastas, visualizações e regras</li><li>Guardar a tarefa na cabeça até ter tempo de registrá-la</li></ul>
+    </div>
+    <div class="b">
+      <span class="kh">O jeito Blurts</span>
+      <h3>Fale o pensamento.<br>Siga a vida.</h3>
+      <ul><li>Capture enquanto caminha ou entre atividades</li><li>Fale naturalmente, inclusive com correções</li><li>Receba a ação de forma clara</li><li>Mantenha à vista só o que é urgente</li></ul>
+    </div>
+  </div>
+</section>
+
+<section id="qs">
+  <span class="eyebrow">Mas e se…</span>
+  <div class="qs">
+    <div class="q">
+      <p>"Mais uma assinatura que vou esquecer de cancelar."</p>
+      <p>$89.99 por ano ou $99.99 uma única vez, sem novas cobranças — valores apresentados acima. Você recebe um lembrete antes de qualquer cobrança e pode cancelar com um toque na App Store ou no Google Play. Não lucramos com o seu esquecimento.</p>
+    </div>
+    <div class="q">
+      <p>"Mais uma ferramenta complexa que vou ter que aprender."</p>
+      <p>Não há um sistema para aprender. Sem pastas, etiquetas ou labirintos de configurações — você fala e ele organiza.</p>
+    </div>
+    <div class="q">
+      <p>"Vai funcionar com as ferramentas que já uso?"</p>
+      <p>As tarefas chegam ao Notion, Google Tasks ou Microsoft Planner — ao que você já abre. O Blurts melhora a parte mais difícil, sem pedir que você mude de ferramenta.</p>
+    </div>
+    <div class="q">
+      <p>"Vai se perder quando eu misturar idiomas."</p>
+      <p>Fale como você realmente pensa — mude de idioma no meio da frase, e ele acompanha.</p>
+    </div>
+  </div>
+</section>
+
+<section id="price">
+  <div class="head">
+    <div><span class="eyebrow">Quanto custa</span>
+      <h2 style="margin-top:18px">Grátis enquanto<br>você decide.</h2></div>
+    <p class="sub">O pagamento do Blurts é feito na App Store ou no Google Play, então você verá esses valores de novo no app. Eles estão aqui para você não ter surpresas depois.</p>
+  </div>
+  <div class="price">
+    <div>
+      <span class="lab">Grátis</span>
+      <h3>O suficiente para decidir</h3>
+      <ul><li>20 capturas por mês</li><li>30 dias de histórico</li>
+        <li>Conecte um destino: Notion ou Google Tasks</li>
+        <li>Todos os idiomas disponíveis desde o primeiro dia</li></ul>
+    </div>
+    <div class="pro">
+      <span class="lab">Pro</span>
+      <h3>Fale o quanto precisar</h3>
+      <ul><li>Sem limite mensal</li><li>Nada é removido por tempo de uso</li>
+        <li>Conecte vários destinos, incluindo o Microsoft Planner</li>
+        <li>Envie as tarefas capturadas para suas ferramentas conectadas</li></ul>
+      <div class="nums"><span><b>$9.99</b> por mês</span><span><b>$89.99</b> por ano</span><span><b>$99.99</b> uma vez, para sempre</span></div>
+    </div>
+  </div>
+  <p class="promise"><b>Você receberá um lembrete antes de qualquer cobrança</b>, e pode cancelar com um toque na App Store ou no Google Play. Não lucramos com o seu esquecimento.</p>
+</section>
+
+<section id="start">
+  <div class="close">
+    <h2>Experimente com um pensamento de verdade.</h2>
+    <p class="lede" style="max-width:38ch">Abra o Blurts, fale o próximo pensamento que vier à cabeça e veja ele se transformar em algo que você realmente vai fazer hoje.</p>
+    <a class="btn o store" href="#start" onclick="gtag(&#x27;event&#x27;,&#x27;click&#x27;,{event_category:&#x27;CTA&#x27;,event_label:&#x27;Get Blurts - Close&#x27;});">
+      <svg width="17" height="17" viewbox="0 0 48 48" aria-hidden="true"><line x1="14" y1="17" x2="14" y2="31"></line><line x1="24" y1="11" x2="24" y2="37"></line><line x1="34" y1="19" x2="34" y2="29"></line></svg>
+      <span class="lbl">Baixar Blurts</span>
+    </a>
+    <p class="alt" id="alt-close"><a href="https://apps.apple.com/us/app/blurts-voice-to-any-task-app/id6759391044">iPhone</a><span class="dot2">&middot;</span><a href="https://play.google.com/store/apps/details?id=com.blurts.app">Android</a></p>
+    <span class="tiny"><span class="dot"></span>Experimente grátis &middot; cancele com um toque</span>
+  </div>
+</section>
+
+<!-- discovery-footer:start --><footer class="discovery-footer" aria-label="Explore o Blurts"><div class="footer-columns"><div class="footer-column"><h2>Comparar</h2><ul><li><a href="/pt-BR/blog/blurts-vs-todoist.html">vs Todoist</a></li><li><a href="/pt-BR/blog/blurts-vs-ticktick.html">vs TickTick</a></li><li><a href="/pt-BR/blog/blurts-vs-apple-reminders.html">vs Lembretes da Apple</a></li><li><a href="/pt-BR/blog/blurts-vs-google-tasks.html">vs Google Tasks</a></li><li><a href="/pt-BR/blog/blurts-vs-microsoft-to-do.html">vs Microsoft To Do</a></li><li><a href="/pt-BR/blog/blurts-vs-notion.html">vs Notion</a></li><li><a href="/pt-BR/blog/blurts-vs-otter.html">vs Otter</a></li></ul></div><div class="footer-column"><h2>Recursos</h2><ul><li><a href="/pt-BR/features/">Todos os recursos do Blurts</a></li><li><a href="/pt-BR/blog/voice-to-tasks.html">Captura por voz</a></li><li><a href="/pt-BR/blog/multilingual-task-capture.html">Captura em vários idiomas</a></li><li><a href="/pt-BR/blog/live-transcription.html">Prévia de transcrição em tempo real</a></li><li><a href="/pt-BR/blog/natural-language-due-dates.html">Datas e horários</a></li><li><a href="/pt-BR/blog/automatic-task-organization.html">Organização de tarefas</a></li><li><a href="/pt-BR/blog/lens-task-filters.html">Filtros e ordenação com Lens</a></li><li><a href="/pt-BR/blog/edit-complete-tasks.html">Edite e conclua tarefas</a></li><li><a href="/pt-BR/blog/sign-in-with-apple.html">Entrar com a Apple</a></li></ul></div><div class="footer-column"><h2>Integrações</h2><ul><li><a href="/pt-BR/blog/notion-integration.html">Integração com Notion</a></li><li><a href="/pt-BR/blog/google-tasks-integration.html">Integração com Google Tasks</a></li><li><a href="/pt-BR/blog/microsoft-planner-integration.html">Integração com Microsoft Planner</a></li></ul></div><div class="footer-column"><h2>Casos de uso e guias</h2><ul><li><a href="/pt-BR/use-cases/">Encontre seu fluxo de trabalho</a></li><li><a href="/pt-BR/blog/#alternatives">Alternativas de apps</a></li><li><a href="/pt-BR/blog/#brain">Cérebro e comportamento</a></li><li><a href="/pt-BR/blog/how-to-break-down-tasks-adhd-executive-dysfunction.html">Divida uma tarefa que parece grande demais</a></li><li><a href="/pt-BR/blog/how-to-build-a-neurodivergent-friendly-productivity-system.html">Crie um sistema de tarefas que funcione</a></li><li><a href="/pt-BR/blog/how-to-capture-tasks-before-you-forget-them.html">Capture antes de esquecer</a></li><li><a href="/pt-BR/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html">Conclua a última etapa</a></li><li><a href="/pt-BR/blog/how-to-stay-focused-on-tasks-neurodivergent.html">Retome o foco em uma tarefa</a></li></ul></div></div><div class="footer-base"><span>© 2026 Blurts · Fale do seu jeito. Receba tudo organizado.</span><span><a href="/pt-BR/privacy.html">Privacidade</a> · <a href="mailto:support@blurts.app">Suporte</a></span></div></footer><!-- discovery-footer:end -->
+
+</div>
+
+<script>
+  var IOS='https://apps.apple.com/us/app/blurts-voice-to-any-task-app/id6759391044',
+      AND='https://play.google.com/store/apps/details?id=com.blurts.app',
+      ua=navigator.userAgent||'',
+      isIOS=/iPad|iPhone|iPod/.test(ua)||(/Mac/.test(ua)&&navigator.maxTouchPoints>1),
+      isAnd=/Android/.test(ua);
+  if(isIOS||isAnd){
+    var href=isIOS?IOS:AND,name=isIOS?'iPhone':'Android',other=isIOS?'Android':'iPhone',ohref=isIOS?AND:IOS;
+    [].forEach.call(document.querySelectorAll('a.store'),function(a){
+      a.href=href;a.querySelector('.lbl').textContent=blurtsT('Get Blurts for {platform}',{platform:name});});
+    [].forEach.call(document.querySelectorAll('.alt'),function(p){
+      p.innerHTML=blurtsT('Also on {platform}.',{platform:'<a href="'+ohref+'">'+other+'</a>'});});
+  }
+</script>
+</body>
+</html>

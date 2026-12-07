@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>お支払い完了 - Blurts</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=&#x27;http://www.w3.org/2000/svg&#x27; viewBox=&#x27;0 0 100 100&#x27;%3E%3Crect x=&#x27;8&#x27; y=&#x27;30&#x27; width=&#x27;5&#x27; height=&#x27;40&#x27; rx=&#x27;2.5&#x27; fill=&#x27;%23FF6B35&#x27;/%3E%3Crect x=&#x27;16&#x27; y=&#x27;12&#x27; width=&#x27;5&#x27; height=&#x27;75&#x27; rx=&#x27;2.5&#x27; fill=&#x27;%23FF6B35&#x27;/%3E%3Crect x=&#x27;24&#x27; y=&#x27;22&#x27; width=&#x27;5&#x27; height=&#x27;55&#x27; rx=&#x27;2.5&#x27; fill=&#x27;%23FF6B35&#x27;/%3E%3Crect x=&#x27;32&#x27; y=&#x27;5&#x27; width=&#x27;5&#x27; height=&#x27;90&#x27; rx=&#x27;2.5&#x27; fill=&#x27;%23FF6B35&#x27;/%3E%3Crect x=&#x27;40&#x27; y=&#x27;32&#x27; width=&#x27;5&#x27; height=&#x27;35&#x27; rx=&#x27;2.5&#x27; fill=&#x27;%23FF6B35&#x27;/%3E%3Crect x=&#x27;55&#x27; y=&#x27;28&#x27; width=&#x27;37&#x27; height=&#x27;5&#x27; rx=&#x27;2.5&#x27; fill=&#x27;%232D3748&#x27;/%3E%3Crect x=&#x27;55&#x27; y=&#x27;47&#x27; width=&#x27;30&#x27; height=&#x27;5&#x27; rx=&#x27;2.5&#x27; fill=&#x27;%232D3748&#x27;/%3E%3Crect x=&#x27;55&#x27; y=&#x27;66&#x27; width=&#x27;35&#x27; height=&#x27;5&#x27; rx=&#x27;2.5&#x27; fill=&#x27;%232D3748&#x27;/%3E%3C/svg%3E">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-9QP1NHP4F2"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-9QP1NHP4F2');
+    </script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-orange: #FF6B35;
+            --dark-gray: #2D3748;
+            --medium-gray: #64748B;
+            --light-gray: #F7FAFC;
+            --success-green: #10B981;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            line-height: 1.6;
+            color: var(--dark-gray);
+            background: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 600px;
+            width: 100%;
+            text-align: center;
+        }
+
+        .success-icon {
+            font-size: 80px;
+            margin-bottom: 24px;
+            animation: bounce 0.6s ease-out;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+
+        h1 {
+            font-size: 42px;
+            font-weight: 800;
+            color: var(--success-green);
+            margin-bottom: 16px;
+            line-height: 1.2;
+        }
+
+        .subtitle {
+            font-size: 20px;
+            color: var(--medium-gray);
+            margin-bottom: 40px;
+        }
+
+        .info-box {
+            background: var(--light-gray);
+            border-radius: 16px;
+            padding: 32px;
+            margin-bottom: 40px;
+            text-align: left;
+        }
+
+        .info-box h2 {
+            font-size: 22px;
+            font-weight: 700;
+            color: var(--dark-gray);
+            margin-bottom: 20px;
+        }
+
+        .step {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 20px;
+            align-items: flex-start;
+        }
+
+        .step:last-child {
+            margin-bottom: 0;
+        }
+
+        .step-number {
+            width: 32px;
+            height: 32px;
+            background: var(--primary-orange);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 16px;
+            flex-shrink: 0;
+        }
+
+        .step-content {
+            flex: 1;
+        }
+
+        .step-content h3 {
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--dark-gray);
+            margin-bottom: 4px;
+        }
+
+        .step-content p {
+            font-size: 15px;
+            color: var(--medium-gray);
+            line-height: 1.5;
+        }
+
+        .session-id {
+            background: white;
+            border: 2px solid #E2E8F0;
+            border-radius: 12px;
+            padding: 16px;
+            margin-bottom: 32px;
+            font-family: 'Courier New', monospace;
+            font-size: 13px;
+            color: var(--medium-gray);
+            word-break: break-all;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 16px 32px;
+            background: var(--primary-orange);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 16px;
+            transition: all 0.3s;
+            box-shadow: 0 4px 12px rgba(255, 107, 53, 0.3);
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255, 107, 53, 0.4);
+        }
+
+        .support-text {
+            margin-top: 32px;
+            font-size: 14px;
+            color: var(--medium-gray);
+        }
+
+        .support-text a {
+            color: var(--primary-orange);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .support-text a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 32px;
+            }
+
+            .subtitle {
+                font-size: 18px;
+            }
+
+            .info-box {
+                padding: 24px;
+            }
+        }
+    </style>
+<!-- i18n-head:start --><link rel="canonical" href="https://blurts.app/ja/payment-success.html"><meta name="robots" content="noindex,follow"><link rel="alternate" hreflang="en" href="https://blurts.app/payment-success.html"><link rel="alternate" hreflang="es" href="https://blurts.app/es/payment-success.html"><link rel="alternate" hreflang="de" href="https://blurts.app/de/payment-success.html"><link rel="alternate" hreflang="ko" href="https://blurts.app/ko/payment-success.html"><link rel="alternate" hreflang="ja" href="https://blurts.app/ja/payment-success.html"><link rel="alternate" hreflang="ru" href="https://blurts.app/ru/payment-success.html"><link rel="alternate" hreflang="fr" href="https://blurts.app/fr/payment-success.html"><link rel="alternate" hreflang="pt-BR" href="https://blurts.app/pt-BR/payment-success.html"><link rel="alternate" hreflang="x-default" href="https://blurts.app/payment-success.html"><meta property="og:locale" content="ja_JP"><link rel="stylesheet" href="/css/i18n.css?v=84b7d42a3a"><script>window.BLURTS_LANGUAGE="ja";window.BLURTS_STRINGS={"Get Blurts for {platform}": "{platform}用Blurtsを入手", "Also on {platform}.": "{platform}でも使えます。", "Session ID: {id}": "セッションID：{id}", "Authorization Failed": "認証に失敗しました", "Something went wrong during authorization.": "認証中に問題が発生しました。", "Need help?": "お困りですか？", "Please close this page and try signing in to Blurts again.": "このページを閉じて、Blurtsへのサインインをもう一度お試しください。", "Missing Authorization Code": "認証コードがありません", "We didn't receive an authorization code from Notion.": "Notionから認証コードを受け取れませんでした。", "What to do:": "対処方法：", "Close this page and try signing in to Blurts again. If the problem persists, please restart the Blurts app.": "このページを閉じて、Blurtsへのサインインをもう一度お試しください。問題が続く場合は、Blurtsアプリを再起動してください。", "Authorization Successful!": "認証が完了しました！", "Opening Blurts app...": "Blurtsアプリを開いています...", "App didn't open?": "アプリが開きませんか？", "If the Blurts app didn't open automatically, please open it manually. You can close this page now.": "Blurtsアプリが自動で開かない場合は、手動で開いてください。このページは閉じて構いません。", "Network error. Please try again or email us directly at support@blurts.app": "ネットワークエラーです。もう一度お試しいただくか、support@blurts.appに直接メールしてください。", "Language": "言語", "Choose your language": "言語を選択", "App screenshots are shown in their original language.": "アプリのスクリーンショットは元の言語で表示しています。"};
+function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.keys(values||{}).forEach(function(k){text=text.split('{'+k+'}').join(values[k]);});return text;}
+</script><script defer src="/js/i18n.js?v=a052dee056"></script><!-- i18n-head:end --></head>
+<body><!-- i18n-bar:start --><div class="locale-bar"><details class="language-menu"><summary aria-label="言語を選択"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg><span>日本語</span><svg class="language-chevron" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="m3 4.5 3 3 3-3"/></svg></summary><div class="language-options" aria-label="言語"><a href="/payment-success.html" lang="en" hreflang="en">English</a><a href="/es/payment-success.html" lang="es" hreflang="es">Español</a><a href="/de/payment-success.html" lang="de" hreflang="de">Deutsch</a><a href="/ko/payment-success.html" lang="ko" hreflang="ko">한국어</a><a href="/ja/payment-success.html" lang="ja" hreflang="ja" aria-current="true">日本語</a><a href="/ru/payment-success.html" lang="ru" hreflang="ru">Русский</a><a href="/fr/payment-success.html" lang="fr" hreflang="fr">Français</a><a href="/pt-BR/payment-success.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></div></details></div><!-- i18n-bar:end -->
+    <div class="container">
+        <div class="success-icon">🎉</div>
+
+        <h1>お支払いが完了しました！</h1>
+        <p class="subtitle">Blurtsへようこそ。思いつきを逃さないための一歩が、ここから始まります。</p>
+
+        <div class="info-box">
+            <h2>次の手順</h2>
+
+            <div class="step">
+                <div class="step-number">1</div>
+                <div class="step-content">
+                    <h3>メールを確認</h3>
+                    <p>5分以内に領収書とアカウントの有効化手順が届きます。</p>
+                </div>
+            </div>
+
+            <div class="step">
+                <div class="step-number">2</div>
+                <div class="step-content">
+                    <h3>Blurtsをダウンロード</h3>
+                    <p>App Store（iOS）またはGoogle Play（Android）からアプリを入手してください。</p>
+                </div>
+            </div>
+
+            <div class="step">
+                <div class="step-number">3</div>
+                <div class="step-content">
+                    <h3>サインインして接続</h3>
+                    <p>Notionのワークスペースに接続して、すぐに思いつきの記録を始めましょう。</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="session-id" id="sessionId">セッションID：読み込み中...</div>
+
+        <a href="/ja/" class="btn">ホームページに戻る →</a>
+
+        <p class="support-text">お困りですか？<a href="mailto:support@blurts.app">support@blurts.app</a>までお問い合わせください。</p>
+    </div>
+
+    <script>
+        // Get session ID from URL params
+        const urlParams = new URLSearchParams(window.location.search);
+        const sessionId = urlParams.get('session_id');
+
+        if (sessionId) {
+            document.getElementById('sessionId').textContent = blurtsT('Session ID: {id}',{id:sessionId});
+        } else {
+            document.getElementById('sessionId').style.display = 'none';
+        }
+
+        // Track conversion in Google Analytics
+        if (typeof gtag !== 'undefined') {
+            gtag('event', 'purchase', {
+                'event_category': 'Ecommerce',
+                'event_label': 'Payment Success',
+                'value': 0 // Backend will track actual value
+            });
+        }
+    </script>
+</body>
+</html>

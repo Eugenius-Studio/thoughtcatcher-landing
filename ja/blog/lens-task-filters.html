@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ja" data-generated="blurts-content">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LensでBlurtsのタスク一覧を絞り込む | Blurts</title>
+<meta name="description" content="元のタスクを移動させずに、Blurtsのタスクを領域で絞り込み、優先度順と時刻順を切り替え、待ちの項目を表示できます。">
+<link rel="canonical" href="https://blurts.app/ja/blog/lens-task-filters.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Blurts">
+<meta property="og:title" content="LensでBlurtsのタスク一覧を絞り込む | Blurts">
+<meta property="og:description" content="元のタスクを移動させずに、Blurtsのタスクを領域で絞り込み、優先度順と時刻順を切り替え、待ちの項目を表示できます。">
+<meta property="og:url" content="https://blurts.app/ja/blog/lens-task-filters.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="LensでBlurtsのタスク一覧を絞り込む | Blurts">
+<meta name="twitter:description" content="元のタスクを移動させずに、Blurtsのタスクを領域で絞り込み、優先度順と時刻順を切り替え、待ちの項目を表示できます。">
+<link rel="icon" type="image/svg+xml" href="/assets/blurts-mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&amp;family=Instrument+Sans:ital,wght@0,400..700;1,400..700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/tokens.css">
+<link rel="stylesheet" href="/css/content.css?v=daaee5ce32">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9QP1NHP4F2">
+</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-9QP1NHP4F2');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "LensでBlurtsのタスク一覧を絞り込む", "description": "元のタスクを移動させずに、Blurtsのタスクを領域で絞り込み、優先度順と時刻順を切り替え、待ちの項目を表示できます。", "datePublished": "2026-11-09T12:00:00-05:00", "dateModified": "2026-11-09T12:00:00-05:00", "mainEntityOfPage": "https://blurts.app/ja/blog/lens-task-filters.html", "author": {"@type": "Organization", "name": "Blurtsチーム", "url": "https://blurts.app/ja/"}, "publisher": {"@type": "Organization", "name": "Blurts", "url": "https://blurts.app/ja/"}, "inLanguage": "ja", "articleSection": "機能ガイド"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://blurts.app/ja/"}, {"@type": "ListItem", "position": 2, "name": "ブログ", "item": "https://blurts.app/ja/blog/"}, {"@type": "ListItem", "position": 3, "name": "LensでBlurtsのタスク一覧を絞り込む", "item": "https://blurts.app/ja/blog/lens-task-filters.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Lensはリスト間でタスクを移動しますか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。同じタスクの見え方だけを変えます。項目の編集は別の操作です。"}}, {"@type": "Question", "name": "Lensの表示を永続的に保存できますか？", "acceptedAnswer": {"@type": "Answer", "text": "現在のLensはセッション単位で、新しい起動や日付の変更でリセットされます。保存済みフィルターの集まりではありません。"}}, {"@type": "Question", "name": "選択肢にあるはずの領域がないのはなぜですか？", "acceptedAnswer": {"@type": "Answer", "text": "選択画面には、現在のタスク件数に含まれる領域が表示されます。別の領域にあるはずなら、そのタスクのAreaを確認してください。"}}]}</script>
+<!-- i18n-head:start --><link rel="alternate" hreflang="en" href="https://blurts.app/blog/lens-task-filters.html"><link rel="alternate" hreflang="es" href="https://blurts.app/es/blog/lens-task-filters.html"><link rel="alternate" hreflang="de" href="https://blurts.app/de/blog/lens-task-filters.html"><link rel="alternate" hreflang="ko" href="https://blurts.app/ko/blog/lens-task-filters.html"><link rel="alternate" hreflang="ja" href="https://blurts.app/ja/blog/lens-task-filters.html"><link rel="alternate" hreflang="ru" href="https://blurts.app/ru/blog/lens-task-filters.html"><link rel="alternate" hreflang="fr" href="https://blurts.app/fr/blog/lens-task-filters.html"><link rel="alternate" hreflang="pt-BR" href="https://blurts.app/pt-BR/blog/lens-task-filters.html"><link rel="alternate" hreflang="x-default" href="https://blurts.app/blog/lens-task-filters.html"><meta property="og:locale" content="ja_JP"><link rel="stylesheet" href="/css/i18n.css?v=84b7d42a3a"><script>window.BLURTS_LANGUAGE="ja";window.BLURTS_STRINGS={"Get Blurts for {platform}": "{platform}用Blurtsを入手", "Also on {platform}.": "{platform}でも使えます。", "Session ID: {id}": "セッションID：{id}", "Authorization Failed": "認証に失敗しました", "Something went wrong during authorization.": "認証中に問題が発生しました。", "Need help?": "お困りですか？", "Please close this page and try signing in to Blurts again.": "このページを閉じて、Blurtsへのサインインをもう一度お試しください。", "Missing Authorization Code": "認証コードがありません", "We didn't receive an authorization code from Notion.": "Notionから認証コードを受け取れませんでした。", "What to do:": "対処方法：", "Close this page and try signing in to Blurts again. If the problem persists, please restart the Blurts app.": "このページを閉じて、Blurtsへのサインインをもう一度お試しください。問題が続く場合は、Blurtsアプリを再起動してください。", "Authorization Successful!": "認証が完了しました！", "Opening Blurts app...": "Blurtsアプリを開いています...", "App didn't open?": "アプリが開きませんか？", "If the Blurts app didn't open automatically, please open it manually. You can close this page now.": "Blurtsアプリが自動で開かない場合は、手動で開いてください。このページは閉じて構いません。", "Network error. Please try again or email us directly at support@blurts.app": "ネットワークエラーです。もう一度お試しいただくか、support@blurts.appに直接メールしてください。", "Language": "言語", "Choose your language": "言語を選択", "App screenshots are shown in their original language.": "アプリのスクリーンショットは元の言語で表示しています。"};
+function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.keys(values||{}).forEach(function(k){text=text.split('{'+k+'}').join(values[k]);});return text;}
+</script><script defer src="/js/i18n.js?v=a052dee056"></script><!-- i18n-head:end --></head>
+<body class="editorial"><!-- i18n-bar:start --><div class="locale-bar"><details class="language-menu"><summary aria-label="言語を選択"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg><span>日本語</span><svg class="language-chevron" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="m3 4.5 3 3 3-3"/></svg></summary><div class="language-options" aria-label="言語"><a href="/blog/lens-task-filters.html" lang="en" hreflang="en">English</a><a href="/es/blog/lens-task-filters.html" lang="es" hreflang="es">Español</a><a href="/de/blog/lens-task-filters.html" lang="de" hreflang="de">Deutsch</a><a href="/ko/blog/lens-task-filters.html" lang="ko" hreflang="ko">한국어</a><a href="/ja/blog/lens-task-filters.html" lang="ja" hreflang="ja" aria-current="true">日本語</a><a href="/ru/blog/lens-task-filters.html" lang="ru" hreflang="ru">Русский</a><a href="/fr/blog/lens-task-filters.html" lang="fr" hreflang="fr">Français</a><a href="/pt-BR/blog/lens-task-filters.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></div></details></div><!-- i18n-bar:end -->
+<a class="site-skip" href="#main">本文へスキップ</a>
+<header class="site-header">
+<nav class="site-nav" aria-label="メイン">
+<a class="site-brand" href="/ja/" aria-label="Blurtsホーム">
+<svg viewbox="0 0 48 48" aria-hidden="true">
+<g fill="var(--orange)">
+<rect x="4.5" y="14.5" width="5" height="19" rx="2.5"></rect>
+<rect x="11.5" y="8.5" width="5" height="31" rx="2.5"></rect>
+<rect x="18.5" y="16.5" width="5" height="15" rx="2.5"></rect>
+</g>
+<g fill="currentColor">
+<rect x="28" y="13.5" width="16" height="5" rx="1.1"></rect>
+<rect x="28" y="21.5" width="14" height="5" rx="1.1"></rect>
+<rect x="28" y="29.5" width="12" height="5" rx="1.1"></rect>
+</g>
+</svg>blurts</a>
+<div class="site-links">
+<a href="/ja/features/">機能</a>
+<a href="/ja/compare/">比較</a>
+<a href="/ja/blog/">ブログ</a>
+<details class="site-menu">
+<summary>見る<svg class="menu-caret" width="12" height="12" viewbox="0 0 12 12" aria-hidden="true" focusable="false">
+<path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</summary>
+<div class="menu-links"><a href="/ja/use-cases/">活用例</a> <a href="/ja/features/#integrations">連携</a> <a href="/ja/blog/#alternatives">代替アプリ</a> <a href="/ja/blog/#brain">脳と行動</a> <a href="/ja/blog/#guides">実践ガイド</a> <a href="/ja/#how">使い方</a> <a href="/ja/#lang">言語</a> <a href="/ja/#price">料金</a> <a href="/ja/#qs">質問</a></div>
+</details>
+</div>
+<a class="site-cta" href="/ja/#start" onclick="gtag(&#x27;event&#x27;,&#x27;click&#x27;,{event_category:&#x27;Nav&#x27;,event_label:&#x27;Get Blurts&#x27;});">Blurtsを入手</a>
+</nav>
+</header>
+<main id="main" class="content-wrap">
+<div class="breadcrumbs"><a href="/ja/">ホーム</a> / <a href="/ja/blog/">ブログ</a> / 機能ガイド</div>
+<article>
+<header class="article-head">
+<span class="eyebrow">機能ガイド</span>
+<h1>LensでBlurtsのタスク一覧を絞り込む</h1>
+<p class="intro">元のタスクを移動させずに、Blurtsのタスクを領域で絞り込み、優先度順と時刻順を切り替え、待ちの項目を表示できます。</p>
+<div class="article-meta"><span>Blurtsチーム</span> <time datetime="2026-11-09">2026年11月9日</time> <span>読了目安3分</span></div>
+</header>
+<div class="article-layout">
+<div class="article-body">
+<section aria-labelledby="look-at-the-part-of-your-list-that-matters-now">
+<h2 id="look-at-the-part-of-your-list-that-matters-now">今必要な一覧の部分を見る</h2>
+<p>Lensはタスクを移動・分類し直さずに、Blurtsの表示を変えます。1つの領域に絞り、日ごとの並び順を変え、待ちの項目をメインの表示に出せます。生活のある部分だけを、別の管理の仕組みを作らずに確認したいときに便利です。</p>
+<p>たとえばデスクを離れる前に仕事を見直し、夜の計画では家族のタスクを見ることができます。元の詳細や日付はそのままです。Lensは同じ一覧に一時的な見方を与えるので、フィルターを変えても実際の用件は変わりません。</p>
+</section>
+<section aria-labelledby="open-and-apply-the-lens">
+<h2 id="open-and-apply-the-lens">Lensを開いて適用する</h2>
+<p>一覧にタスクができたらLensを開きます。並び順を選び、必要なら利用できる領域を1つ選択します。画面にはタスクに含まれる領域が表示されます。待ちの項目もほかの仕事と並べたい場合は切り替えをオンにし、Doneで適用してください。</p>
+<p>選択画面の変更はDoneをタップするまで仮の選択です。Resetで標準表示に戻ります。適用せずに閉じた場合、背後の一覧に未確定の選択は反映されません。これにより、一覧を整理し直さずに表示を試せます。</p>
+<ul>
+<li>領域の絞り込みを解除するにはEverythingを選びます。</li>
+<li>優先度を基準に並べるにはWhat mattersを選びます。</li>
+<li>各日付グループを時刻順にするにはWhen it’s dueを選びます。</li>
+</ul>
+</section>
+<figure class="screenshot">
+<a href="/assets/screenshots/blurts-lens.png" aria-label="スクリーンショットを原寸で開く">
+<img src="/assets/screenshots/blurts-lens.png" alt="What matters、When it is due、待ちの項目の切り替え、Reset、DoneがあるLens画面。" width="1206" height="2622" loading="lazy" decoding="async">
+</a>
+<figcaption>タスクのある一覧でLensを開いた、実際のシミュレーター画面です。領域の選択肢は、タスクに含まれる領域に応じて変わります。<p class="screenshot-language-note">アプリのスクリーンショットは元の言語で表示しています。</p></figcaption>
+</figure>
+<section aria-labelledby="understand-what-each-order-means">
+<h2 id="understand-what-each-order-means">それぞれの並び順の意味を知る</h2>
+<p>What mattersは優先度の高いタスクを先にし、その後に日時と記録順を考慮します。When it’s dueは時刻のあるタスクを時系列に並べ、時刻のない仕事を続けます。どちらも期限や優先度は変更せず、項目を見る順序だけを変えます。</p>
+<p>領域フィルターは、存在する項目に応じてBusiness、Health、Work、Familyに一覧を絞ります。全文検索ではなく、独自のフィルター保存機能もありません。領域が違う場合は、分類を直すLens設定を探すのではなく、タスク自体を編集してください。</p>
+</section>
+<section aria-labelledby="a-practical-review-before-your-next-block-of-work">
+<h2 id="a-practical-review-before-your-next-block-of-work">次の作業時間の前に見直す</h2>
+<p>時刻の決まった予定、優先度の高いフォローアップ、買い物、返事待ちがあるとします。まずEverythingで全体を見ます。その後Workで絞り、今の判断に合う並び順を選びましょう。優先するものを決めるなら重要度、一日の順序を見るなら日時です。</p>
+<p>依存関係を確認したいときは、待ちの項目の表示を有効にします。待ちのタスクは依然として相手の対応に依存しています。自分の行動と並べて表示しても、その依存が解決したわけではありません。表示を見て、別のフォローアップが必要か、待ち続ければよいか判断しましょう。</p>
+</section>
+<section aria-labelledby="why-a-filter-can-disappear">
+<h2 id="why-a-filter-can-disappear">フィルターが消えることがある理由</h2>
+<p>Lensは一時的な表示です。状態は永続的な設定として保存されず、共有ビューとして同期もされません。アプリを新しく起動したときと、現地の日付が変わってアプリが確認したときにリセットされます。昨日の絞り込みで、今日の用件が気づかないうちに隠れるのを防ぎます。</p>
+<p>タスクが消えたと思ったら、EverythingかResetに戻し、日付グループと折りたたみセクションを確認してください。フィルターはタスクを削除しません。空の一覧で操作が見えない場合は、まずタスクを記録しましょう。Lensは絞ったり並べ替えたりする項目があってこそ役立ちます。</p>
+</section>
+<section class="faq" aria-labelledby="questions">
+<h2 id="questions">よくある質問</h2>
+<h3>Lensはリスト間でタスクを移動しますか？</h3>
+<p>いいえ。同じタスクの見え方だけを変えます。項目の編集は別の操作です。</p>
+<h3>Lensの表示を永続的に保存できますか？</h3>
+<p>現在のLensはセッション単位で、新しい起動や日付の変更でリセットされます。保存済みフィルターの集まりではありません。</p>
+<h3>選択肢にあるはずの領域がないのはなぜですか？</h3>
+<p>選択画面には、現在のタスク件数に含まれる領域が表示されます。別の領域にあるはずなら、そのタスクのAreaを確認してください。</p>
+</section>
+<div class="article-cta">
+<h2>今ある思いつきで、試してみてください。</h2>
+<p>実際にやる必要のあることから始めてください。結果を確認し、この流れが自分の日常に合うか判断しましょう。</p>
+<a href="/ja/#start">Blurtsを入手</a>
+</div>
+</div>
+<aside class="article-toc" aria-label="このページの内容">
+<strong>このページの内容</strong>
+<ol>
+<li><a href="#look-at-the-part-of-your-list-that-matters-now">今必要な一覧の部分を見る</a></li>
+<li><a href="#open-and-apply-the-lens">Lensを開いて適用する</a></li>
+<li><a href="#understand-what-each-order-means">それぞれの並び順の意味を知る</a></li>
+<li><a href="#a-practical-review-before-your-next-block-of-work">次の作業時間の前に見直す</a></li>
+<li><a href="#why-a-filter-can-disappear">フィルターが消えることがある理由</a></li>
+<li><a href="#questions">よくある質問</a></li>
+</ol>
+</aside>
+</div>
+</article>
+<section class="related">
+<h2>さらに見る</h2>
+<div class="card-grid">
+<article class="editorial-card">
+<span class="card-kicker">機能ガイド</span>
+<h3><a href="/ja/blog/automatic-task-organization.html">日付・種類・領域・優先度別に整理されたタスクを見る</a></h3>
+<p>わざわざ仕分けの時間を取らなくても、Blurtsが記録したタスクを分類し、用事、待ちの項目、予定、完了した仕事をまとめる仕組みを紹介します。</p>
+<a class="read-link" href="/ja/blog/automatic-task-organization.html" aria-label="「日付・種類・領域・優先度別に整理されたタスクを見る」を読む">ガイドを読む →</a>
+</article>
+<article class="editorial-card">
+<span class="card-kicker">機能ガイド</span>
+<h3><a href="/ja/blog/natural-language-due-dates.html">Blurtsで話してタスクの日付と時刻を追加する</a></h3>
+<p>明日や来週といった日付を記録し、時刻を加えられます。カレンダーの予定を作らずに、Blurtsがタスクをどのようにまとめるかを説明します。</p>
+<a class="read-link" href="/ja/blog/natural-language-due-dates.html" aria-label="「Blurtsで話してタスクの日付と時刻を追加する」を読む">ガイドを読む →</a>
+</article>
+</div>
+</section>
+</main>
+<footer class="discovery-footer" aria-label="Blurtsを詳しく見る">
+<div class="footer-columns">
+<div class="footer-column">
+<h2>比較</h2>
+<ul>
+<li><a href="/ja/blog/blurts-vs-todoist.html">Todoistとの比較</a></li>
+<li><a href="/ja/blog/blurts-vs-ticktick.html">TickTickとの比較</a></li>
+<li><a href="/ja/blog/blurts-vs-apple-reminders.html">Apple Remindersとの比較</a></li>
+<li><a href="/ja/blog/blurts-vs-google-tasks.html">Google Tasksとの比較</a></li>
+<li><a href="/ja/blog/blurts-vs-microsoft-to-do.html">Microsoft To Doとの比較</a></li>
+<li><a href="/ja/blog/blurts-vs-notion.html">Notionとの比較</a></li>
+<li><a href="/ja/blog/blurts-vs-otter.html">Otterとの比較</a></li>
+</ul>
+</div>
+<div class="footer-column">
+<h2>機能</h2>
+<ul>
+<li><a href="/ja/features/">Blurtsの全機能</a></li>
+<li><a href="/ja/blog/voice-to-tasks.html">音声で記録</a></li>
+<li><a href="/ja/blog/multilingual-task-capture.html">多言語で記録</a></li>
+<li><a href="/ja/blog/live-transcription.html">リアルタイム文字起こしプレビュー</a></li>
+<li><a href="/ja/blog/natural-language-due-dates.html">期限の日付と時刻</a></li>
+<li><a href="/ja/blog/automatic-task-organization.html">タスクの整理</a></li>
+<li><a href="/ja/blog/lens-task-filters.html">Lensの絞り込みと並べ替え</a></li>
+<li><a href="/ja/blog/edit-complete-tasks.html">タスクの編集と完了</a></li>
+<li><a href="/ja/blog/sign-in-with-apple.html">Appleでのサインイン</a></li>
+</ul>
+</div>
+<div class="footer-column">
+<h2>連携</h2>
+<ul>
+<li><a href="/ja/blog/notion-integration.html">Notion連携</a></li>
+<li><a href="/ja/blog/google-tasks-integration.html">Google Tasks連携</a></li>
+<li><a href="/ja/blog/microsoft-planner-integration.html">Microsoft Planner連携</a></li>
+</ul>
+</div>
+<div class="footer-column">
+<h2>活用例とガイド</h2>
+<ul>
+<li><a href="/ja/use-cases/">自分に合う使い方を探す</a></li>
+<li><a href="/ja/blog/#alternatives">代替アプリ</a></li>
+<li><a href="/ja/blog/#brain">脳と行動</a></li>
+<li><a href="/ja/blog/how-to-break-down-tasks-adhd-executive-dysfunction.html">手に余るタスクを小さく分ける</a></li>
+<li><a href="/ja/blog/how-to-build-a-neurodivergent-friendly-productivity-system.html">使い続けられるタスク管理の仕組みを作る</a></li>
+<li><a href="/ja/blog/how-to-capture-tasks-before-you-forget-them.html">忘れる前に記録する</a></li>
+<li><a href="/ja/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html">最後のひと手間を終える</a></li>
+<li><a href="/ja/blog/how-to-stay-focused-on-tasks-neurodivergent.html">タスクに集中し直す</a></li>
+</ul>
+</div>
+</div>
+<div class="footer-base"><span>© 2026 Blurts · まとまらないまま話しても、すっきりしたタスクに。</span> <span> <a href="/ja/privacy.html">プライバシー</a> · <a href="mailto:support@blurts.app">サポート</a> </span></div>
+</footer>
+</body>
+</html>

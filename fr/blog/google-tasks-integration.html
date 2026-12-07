@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="fr" data-generated="blurts-content">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Capturez des tâches dictées directement dans votre liste Google Tasks | Blurts</title>
+<meta name="description" content="Connectez Blurts à Google Tasks, choisissez une liste, comprenez les champs des tâches et le comportement des mises à jour, et distinguez Google Tasks des événements Calendar.">
+<link rel="canonical" href="https://blurts.app/fr/blog/google-tasks-integration.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Blurts">
+<meta property="og:title" content="Capturez des tâches dictées directement dans votre liste Google Tasks | Blurts">
+<meta property="og:description" content="Connectez Blurts à Google Tasks, choisissez une liste, comprenez les champs des tâches et le comportement des mises à jour, et distinguez Google Tasks des événements Calendar.">
+<meta property="og:url" content="https://blurts.app/fr/blog/google-tasks-integration.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Capturez des tâches dictées directement dans votre liste Google Tasks | Blurts">
+<meta name="twitter:description" content="Connectez Blurts à Google Tasks, choisissez une liste, comprenez les champs des tâches et le comportement des mises à jour, et distinguez Google Tasks des événements Calendar.">
+<link rel="icon" type="image/svg+xml" href="/assets/blurts-mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&amp;family=Instrument+Sans:ital,wght@0,400..700;1,400..700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/tokens.css">
+<link rel="stylesheet" href="/css/content.css?v=daaee5ce32">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9QP1NHP4F2">
+</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-9QP1NHP4F2');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Capturez des tâches dictées directement dans votre liste Google Tasks", "description": "Connectez Blurts à Google Tasks, choisissez une liste, comprenez les champs des tâches et le comportement des mises à jour, et distinguez Google Tasks des événements Calendar.", "datePublished": "2026-11-09T12:00:00-05:00", "dateModified": "2026-11-09T12:00:00-05:00", "mainEntityOfPage": "https://blurts.app/fr/blog/google-tasks-integration.html", "author": {"@type": "Organization", "name": "Équipe Blurts", "url": "https://blurts.app/fr/"}, "publisher": {"@type": "Organization", "name": "Blurts", "url": "https://blurts.app/fr/"}, "inLanguage": "fr", "articleSection": "Intégration"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://blurts.app/fr/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://blurts.app/fr/blog/"}, {"@type": "ListItem", "position": 3, "name": "Capturez des tâches dictées directement dans votre liste Google Tasks", "item": "https://blurts.app/fr/blog/google-tasks-integration.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "S’agit-il d’une intégration Google Calendar ?", "acceptedAnswer": {"@type": "Answer", "text": "La connexion vise Google Tasks. Google peut afficher Tasks dans Calendar, mais Blurts ne crée pas d’événements de calendrier avec cette intégration."}}, {"@type": "Question", "name": "Quels détails sont transférés ?", "acceptedAnswer": {"@type": "Answer", "text": "Le parcours examiné envoie le titre, les notes et les informations d’échéance, et gère les mises à jour, l’achèvement et la suppression des tâches liées depuis Blurts. Il ne fait pas correspondre tous les classements de Blurts à un champ natif Google."}}, {"@type": "Question", "name": "Les modifications Google reviendront-elles dans Blurts ?", "acceptedAnswer": {"@type": "Answer", "text": "Ne supposez pas une synchronisation inverse. Vérifiez séparément tout futur comportement bidirectionnel ; ce guide décrit le parcours sortant pris en charge."}}]}</script>
+<!-- i18n-head:start --><link rel="alternate" hreflang="en" href="https://blurts.app/blog/google-tasks-integration.html"><link rel="alternate" hreflang="es" href="https://blurts.app/es/blog/google-tasks-integration.html"><link rel="alternate" hreflang="de" href="https://blurts.app/de/blog/google-tasks-integration.html"><link rel="alternate" hreflang="ko" href="https://blurts.app/ko/blog/google-tasks-integration.html"><link rel="alternate" hreflang="ja" href="https://blurts.app/ja/blog/google-tasks-integration.html"><link rel="alternate" hreflang="ru" href="https://blurts.app/ru/blog/google-tasks-integration.html"><link rel="alternate" hreflang="fr" href="https://blurts.app/fr/blog/google-tasks-integration.html"><link rel="alternate" hreflang="pt-BR" href="https://blurts.app/pt-BR/blog/google-tasks-integration.html"><link rel="alternate" hreflang="x-default" href="https://blurts.app/blog/google-tasks-integration.html"><meta property="og:locale" content="fr_FR"><link rel="stylesheet" href="/css/i18n.css?v=84b7d42a3a"><script>window.BLURTS_LANGUAGE="fr";window.BLURTS_STRINGS={"Get Blurts for {platform}": "Télécharger Blurts pour {platform}", "Also on {platform}.": "Également sur {platform}.", "Session ID: {id}": "Identifiant de session : {id}", "Authorization Failed": "Échec de l’autorisation", "Something went wrong during authorization.": "Une erreur s’est produite pendant l’autorisation.", "Need help?": "Besoin d’aide ?", "Please close this page and try signing in to Blurts again.": "Fermez cette page et essayez de vous reconnecter à Blurts.", "Missing Authorization Code": "Code d’autorisation manquant", "We didn't receive an authorization code from Notion.": "Nous n’avons pas reçu de code d’autorisation de Notion.", "What to do:": "Marche à suivre :", "Close this page and try signing in to Blurts again. If the problem persists, please restart the Blurts app.": "Fermez cette page et essayez de vous reconnecter à Blurts. Si le problème persiste, redémarrez l’application Blurts.", "Authorization Successful!": "Autorisation réussie !", "Opening Blurts app...": "Ouverture de l’application Blurts...", "App didn't open?": "L’application ne s’est pas ouverte ?", "If the Blurts app didn't open automatically, please open it manually. You can close this page now.": "Si l’application Blurts ne s’est pas ouverte automatiquement, ouvrez-la manuellement. Vous pouvez maintenant fermer cette page.", "Network error. Please try again or email us directly at support@blurts.app": "Erreur réseau. Réessayez ou écrivez-nous directement à support@blurts.app", "Language": "Langue", "Choose your language": "Choisissez votre langue", "App screenshots are shown in their original language.": "Les captures d’écran de l’application sont présentées dans leur langue d’origine."};
+function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.keys(values||{}).forEach(function(k){text=text.split('{'+k+'}').join(values[k]);});return text;}
+</script><script defer src="/js/i18n.js?v=a052dee056"></script><!-- i18n-head:end --></head>
+<body class="editorial"><!-- i18n-bar:start --><div class="locale-bar"><details class="language-menu"><summary aria-label="Choisissez votre langue"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg><span>Français</span><svg class="language-chevron" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="m3 4.5 3 3 3-3"/></svg></summary><div class="language-options" aria-label="Langue"><a href="/blog/google-tasks-integration.html" lang="en" hreflang="en">English</a><a href="/es/blog/google-tasks-integration.html" lang="es" hreflang="es">Español</a><a href="/de/blog/google-tasks-integration.html" lang="de" hreflang="de">Deutsch</a><a href="/ko/blog/google-tasks-integration.html" lang="ko" hreflang="ko">한국어</a><a href="/ja/blog/google-tasks-integration.html" lang="ja" hreflang="ja">日本語</a><a href="/ru/blog/google-tasks-integration.html" lang="ru" hreflang="ru">Русский</a><a href="/fr/blog/google-tasks-integration.html" lang="fr" hreflang="fr" aria-current="true">Français</a><a href="/pt-BR/blog/google-tasks-integration.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></div></details></div><!-- i18n-bar:end -->
+<a class="site-skip" href="#main">Aller au contenu</a>
+<header class="site-header">
+<nav class="site-nav" aria-label="Principale">
+<a class="site-brand" href="/fr/" aria-label="Accueil Blurts">
+<svg viewbox="0 0 48 48" aria-hidden="true">
+<g fill="var(--orange)">
+<rect x="4.5" y="14.5" width="5" height="19" rx="2.5"></rect>
+<rect x="11.5" y="8.5" width="5" height="31" rx="2.5"></rect>
+<rect x="18.5" y="16.5" width="5" height="15" rx="2.5"></rect>
+</g>
+<g fill="currentColor">
+<rect x="28" y="13.5" width="16" height="5" rx="1.1"></rect>
+<rect x="28" y="21.5" width="14" height="5" rx="1.1"></rect>
+<rect x="28" y="29.5" width="12" height="5" rx="1.1"></rect>
+</g>
+</svg>blurts</a>
+<div class="site-links">
+<a href="/fr/features/">Fonctionnalités</a>
+<a href="/fr/compare/">Comparer</a>
+<a href="/fr/blog/">Blog</a>
+<details class="site-menu">
+<summary>Explorer<svg class="menu-caret" width="12" height="12" viewbox="0 0 12 12" aria-hidden="true" focusable="false">
+<path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</summary>
+<div class="menu-links"><a href="/fr/use-cases/">Cas d’usage</a> <a href="/fr/features/#integrations">Intégrations</a> <a href="/fr/blog/#alternatives">Alternatives aux applications</a> <a href="/fr/blog/#brain">Cerveau et comportement</a> <a href="/fr/blog/#guides">Guides pratiques</a> <a href="/fr/#how">Fonctionnement</a> <a href="/fr/#lang">Langues</a> <a href="/fr/#price">Tarifs</a> <a href="/fr/#qs">Questions</a></div>
+</details>
+</div>
+<a class="site-cta" href="/fr/#start" onclick="gtag(&#x27;event&#x27;,&#x27;click&#x27;,{event_category:&#x27;Nav&#x27;,event_label:&#x27;Get Blurts&#x27;});">Télécharger Blurts</a>
+</nav>
+</header>
+<main id="main" class="content-wrap">
+<div class="breadcrumbs"><a href="/fr/">Accueil</a> / <a href="/fr/blog/">Blog</a> / Intégration</div>
+<article>
+<header class="article-head">
+<span class="eyebrow">Intégration</span>
+<h1>Capturez des tâches dictées directement dans votre liste Google Tasks</h1>
+<p class="intro">Connectez Blurts à Google Tasks, choisissez une liste, comprenez les champs des tâches et le comportement des mises à jour, et distinguez Google Tasks des événements Calendar.</p>
+<div class="article-meta"><span>Par l’équipe Blurts</span> <time datetime="2026-11-09">9 novembre 2026</time> <span>3 min de lecture</span></div>
+</header>
+<div class="article-layout">
+<div class="article-body">
+<section aria-labelledby="keep-captured-thoughts-in-your-google-task-routine">
+<h2 id="keep-captured-thoughts-in-your-google-task-routine">Gardez vos idées capturées dans votre routine Google Tasks</h2>
+<p>Blurts peut envoyer les tâches capturées vers une liste Google Tasks sélectionnée. C’est utile si vous consultez déjà Google Tasks pendant la journée mais vous rappelez vos engagements loin de Gmail ou du bureau. Dites les actions dans Blurts, puis vérifiez les éléments obtenus dans la liste Google choisie.</p>
+<p>La destination est Google Tasks. Une tâche peut être visible dans Calendar via Google Tasks, mais c’est différent d’un événement Calendar créé par Blurts. Cette intégration ne promet ni invitations à des événements, ni participants à une réunion, ni plages de temps dans le calendrier, ni connexion directe à Google Calendar.</p>
+</section>
+<section aria-labelledby="sign-in-and-choose-the-correct-list">
+<h2 id="sign-in-and-choose-the-correct-list">Connectez-vous et choisissez la bonne liste</h2>
+<p>Connectez-vous avec Google dans Blurts et accordez l’accès nécessaire. Dans les réglages, examinez la section Google Tasks et confirmez la Task List (Liste de tâches) sélectionnée. Pour une autre destination, utilisez Change List (Changer de liste) et choisissez parmi les listes accessibles à ce compte Google. Un compte personnel et un compte professionnel restent des destinations différentes même sur un même téléphone.</p>
+<p>Si la connexion est inactive, utilisez le parcours de reconnexion disponible. Les réglages actuels peuvent exiger une connexion Google avant de connecter Google Tasks. La limite d’intégrations de l’offre gratuite peut aussi empêcher l’ajout d’une destination ; plusieurs intégrations nécessitent une offre payante admissible. Suivez les droits indiqués actuellement dans l’application au lieu de supposer que chaque connexion est incluse.</p>
+<ul>
+<li>Vérifiez le compte Google ainsi que le nom de la liste.</li>
+<li>Confirmez la liste avant d’enregistrer du travail destiné à être partagé ou consulté ailleurs.</li>
+<li>Commencez par une petite tâche de test dont vous pouvez examiner la destination.</li>
+</ul>
+</section>
+<section aria-labelledby="what-is-sent">
+<h2 id="what-is-sent">Ce qui est envoyé</h2>
+<p>L’intégration crée une tâche Google avec un titre et peut inclure des notes et une échéance. Elle prend aussi en charge les mises à jour du titre, des notes et de la date de la tâche liée initiées par Blurts, ainsi que l’achèvement et la suppression. Les champs de domaine, de type et de priorité propres à Blurts ne deviennent pas des champs natifs Google équivalents dans ce parcours.</p>
+<p>Le comportement des dates mérite sa propre vérification. Ne supposez pas qu’une heure affichée dans Blurts fonctionnera comme une alarme exacte ou un événement de calendrier dans Google. Examinez la date affichée dans la destination et les fonctions Google que vous utilisez pour les rappels. La création réussie d’une tâche ne prouve pas tous les comportements possibles des dates et heures entre produits.</p>
+</section>
+<section aria-labelledby="an-example-from-a-normal-workday">
+<h2 id="an-example-from-a-normal-workday">Un exemple tiré d’une journée de travail ordinaire</h2>
+<p>Supposons que vous vous rappeliez : « Demander le devis révisé à Jordan demain et comparer les deux fournisseurs possibles. » Enregistrez les deux actions et laissez Blurts les sauvegarder. Ouvrez la liste Google Tasks choisie et vérifiez que les deux engagements apparaissent avec la formulation souhaitée. Assurez-vous que demain ne concerne que l’élément que vous vouliez dater.</p>
+<p>Si vous corrigez ensuite un titre ou terminez une tâche liée depuis Blurts, examinez la copie Google pendant le test de connexion. Cela vous aide à connaître le parcours réel des mises à jour avant de vous y fier. Ne supposez pas qu’une modification directe dans Google mettra automatiquement Blurts à jour ; cette intégration ne promet pas de synchronisation bidirectionnelle complète.</p>
+</section>
+<section aria-labelledby="when-tasks-do-not-arrive">
+<h2 id="when-tasks-do-not-arrive">Quand les tâches n’arrivent pas</h2>
+<p>Vérifiez d’abord le compte et la liste sélectionnée, puis la connexion : une autorisation expirée ou révoquée peut empêcher l’envoi. Une tâche enregistrée dans Blurts peut rester disponible même si l’opération externe échoue. Réenregistrer immédiatement peut créer des doublons ; déterminez donc d’abord si le problème concerne la capture ou l’envoi.</p>
+<p>Changer la liste de destination ne doit pas être considéré comme une migration de toutes les tâches précédemment liées. Examinez séparément les anciens éléments liés si vous changez de liste. Déconnecter Google Tasks conserve les tâches locales de Blurts, mais ne signifie pas que les éléments déjà envoyés dans Google sont automatiquement supprimés. Gardez claire votre routine de revue quant à l’endroit où les engagements actifs sont suivis.</p>
+</section>
+<section class="faq" aria-labelledby="questions">
+<h2 id="questions">Questions fréquentes</h2>
+<h3>S’agit-il d’une intégration Google Calendar ?</h3>
+<p>La connexion vise Google Tasks. Google peut afficher Tasks dans Calendar, mais Blurts ne crée pas d’événements de calendrier avec cette intégration.</p>
+<h3>Quels détails sont transférés ?</h3>
+<p>Le parcours examiné envoie le titre, les notes et les informations d’échéance, et gère les mises à jour, l’achèvement et la suppression des tâches liées depuis Blurts. Il ne fait pas correspondre tous les classements de Blurts à un champ natif Google.</p>
+<h3>Les modifications Google reviendront-elles dans Blurts ?</h3>
+<p>Ne supposez pas une synchronisation inverse. Vérifiez séparément tout futur comportement bidirectionnel ; ce guide décrit le parcours sortant pris en charge.</p>
+</section>
+<div class="article-cta">
+<h2>Essayez avec une vraie idée.</h2>
+<p>Commencez par quelque chose que vous devez réellement faire. Vérifiez le résultat et décidez si cette façon de travailler convient à votre journée.</p>
+<a href="/fr/#start">Télécharger Blurts</a>
+</div>
+</div>
+<aside class="article-toc" aria-label="Sur cette page">
+<strong>Sur cette page</strong>
+<ol>
+<li><a href="#keep-captured-thoughts-in-your-google-task-routine">Gardez vos idées capturées dans votre routine Google Tasks</a></li>
+<li><a href="#sign-in-and-choose-the-correct-list">Connectez-vous et choisissez la bonne liste</a></li>
+<li><a href="#what-is-sent">Ce qui est envoyé</a></li>
+<li><a href="#an-example-from-a-normal-workday">Un exemple tiré d’une journée de travail ordinaire</a></li>
+<li><a href="#when-tasks-do-not-arrive">Quand les tâches n’arrivent pas</a></li>
+<li><a href="#questions">Questions fréquentes</a></li>
+</ol>
+</aside>
+</div>
+</article>
+<section class="related">
+<h2>Poursuivre la découverte</h2>
+<div class="card-grid">
+<article class="editorial-card">
+<span class="card-kicker">Comparatif</span>
+<h3><a href="/fr/blog/blurts-vs-google-tasks.html">Blurts face à Google Tasks : capturez vos idées sans perdre vos habitudes Google</a></h3>
+<p>Comparez Blurts avec Google Tasks et Gemini pour la capture de tâches, les parcours Gmail et Calendar, les exigences de compte et la revue quotidienne.</p>
+<a class="read-link" href="/fr/blog/blurts-vs-google-tasks.html" aria-label="Lire Blurts face à Google Tasks : capturez vos idées sans perdre vos habitudes Google">Lire le guide →</a>
+</article>
+<article class="editorial-card">
+<span class="card-kicker">Guide des fonctionnalités</span>
+<h3><a href="/fr/blog/natural-language-due-dates.html">Ajoutez des dates et des heures aux tâches en parlant dans Blurts</a></h3>
+<p>Capturez des dates comme demain ou la semaine prochaine, ajoutez une heure précise et comprenez comment Blurts regroupe les tâches obtenues sans créer d’événements de calendrier.</p>
+<a class="read-link" href="/fr/blog/natural-language-due-dates.html" aria-label="Lire Ajoutez des dates et des heures aux tâches en parlant dans Blurts">Lire le guide →</a>
+</article>
+</div>
+</section>
+</main>
+<footer class="discovery-footer" aria-label="Découvrez Blurts">
+<div class="footer-columns">
+<div class="footer-column">
+<h2>Comparer</h2>
+<ul>
+<li><a href="/fr/blog/blurts-vs-todoist.html">face à Todoist</a></li>
+<li><a href="/fr/blog/blurts-vs-ticktick.html">face à TickTick</a></li>
+<li><a href="/fr/blog/blurts-vs-apple-reminders.html">face à Rappels d’Apple</a></li>
+<li><a href="/fr/blog/blurts-vs-google-tasks.html">face à Google Tasks</a></li>
+<li><a href="/fr/blog/blurts-vs-microsoft-to-do.html">face à Microsoft To Do</a></li>
+<li><a href="/fr/blog/blurts-vs-notion.html">face à Notion</a></li>
+<li><a href="/fr/blog/blurts-vs-otter.html">face à Otter</a></li>
+</ul>
+</div>
+<div class="footer-column">
+<h2>Fonctionnalités</h2>
+<ul>
+<li><a href="/fr/features/">Toutes les fonctionnalités de Blurts</a></li>
+<li><a href="/fr/blog/voice-to-tasks.html">Capture vocale</a></li>
+<li><a href="/fr/blog/multilingual-task-capture.html">Capture multilingue</a></li>
+<li><a href="/fr/blog/live-transcription.html">Aperçu de transcription en direct</a></li>
+<li><a href="/fr/blog/natural-language-due-dates.html">Dates et heures d’échéance</a></li>
+<li><a href="/fr/blog/automatic-task-organization.html">Organisation des tâches</a></li>
+<li><a href="/fr/blog/lens-task-filters.html">Filtres et tri Lens</a></li>
+<li><a href="/fr/blog/edit-complete-tasks.html">Modifier et terminer des tâches</a></li>
+<li><a href="/fr/blog/sign-in-with-apple.html">Connexion avec Apple</a></li>
+</ul>
+</div>
+<div class="footer-column">
+<h2>Intégrations</h2>
+<ul>
+<li><a href="/fr/blog/notion-integration.html">Intégration Notion</a></li>
+<li><a href="/fr/blog/google-tasks-integration.html">Intégration Google Tasks</a></li>
+<li><a href="/fr/blog/microsoft-planner-integration.html">Intégration Microsoft Planner</a></li>
+</ul>
+</div>
+<div class="footer-column">
+<h2>Cas d’usage et guides</h2>
+<ul>
+<li><a href="/fr/use-cases/">Trouvez votre façon de travailler</a></li>
+<li><a href="/fr/blog/#alternatives">Alternatives aux applications</a></li>
+<li><a href="/fr/blog/#brain">Cerveau et comportement</a></li>
+<li><a href="/fr/blog/how-to-break-down-tasks-adhd-executive-dysfunction.html">Décomposez une tâche intimidante</a></li>
+<li><a href="/fr/blog/how-to-build-a-neurodivergent-friendly-productivity-system.html">Créez un système de tâches utilisable</a></li>
+<li><a href="/fr/blog/how-to-capture-tasks-before-you-forget-them.html">Capturez avant d’oublier</a></li>
+<li><a href="/fr/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html">Terminez la dernière étape</a></li>
+<li><a href="/fr/blog/how-to-stay-focused-on-tasks-neurodivergent.html">Ramenez votre attention sur une tâche</a></li>
+</ul>
+</div>
+</div>
+<div class="footer-base"><span>© 2026 Blurts · Dites-le en vrac. Retrouvez-le au clair.</span> <span> <a href="/fr/privacy.html">Confidentialité</a> · <a href="mailto:support@blurts.app">Assistance</a> </span></div>
+</footer>
+</body>
+</html>

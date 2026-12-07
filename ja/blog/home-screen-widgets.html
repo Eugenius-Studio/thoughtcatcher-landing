@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ja" data-generated="blurts-content">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ホーム画面のウィジェットでBlurtsのタスクを記録・確認する | Blurts</title>
+<meta name="description" content="Blurts Recordとタスク一覧ウィジェットで素早くアクセスし、4件の表示と、表示されない項目について理解しましょう。">
+<link rel="canonical" href="https://blurts.app/ja/blog/home-screen-widgets.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Blurts">
+<meta property="og:title" content="ホーム画面のウィジェットでBlurtsのタスクを記録・確認する | Blurts">
+<meta property="og:description" content="Blurts Recordとタスク一覧ウィジェットで素早くアクセスし、4件の表示と、表示されない項目について理解しましょう。">
+<meta property="og:url" content="https://blurts.app/ja/blog/home-screen-widgets.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="ホーム画面のウィジェットでBlurtsのタスクを記録・確認する | Blurts">
+<meta name="twitter:description" content="Blurts Recordとタスク一覧ウィジェットで素早くアクセスし、4件の表示と、表示されない項目について理解しましょう。">
+<link rel="icon" type="image/svg+xml" href="/assets/blurts-mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&amp;family=Instrument+Sans:ital,wght@0,400..700;1,400..700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/tokens.css">
+<link rel="stylesheet" href="/css/content.css?v=daaee5ce32">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9QP1NHP4F2">
+</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-9QP1NHP4F2');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "ホーム画面のウィジェットでBlurtsのタスクを記録・確認する", "description": "Blurts Recordとタスク一覧ウィジェットで素早くアクセスし、4件の表示と、表示されない項目について理解しましょう。", "datePublished": "2026-11-09T12:00:00-05:00", "dateModified": "2026-11-09T12:00:00-05:00", "mainEntityOfPage": "https://blurts.app/ja/blog/home-screen-widgets.html", "author": {"@type": "Organization", "name": "Blurtsチーム", "url": "https://blurts.app/ja/"}, "publisher": {"@type": "Organization", "name": "Blurts", "url": "https://blurts.app/ja/"}, "inLanguage": "ja", "articleSection": "機能ガイド"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://blurts.app/ja/"}, {"@type": "ListItem", "position": 2, "name": "ブログ", "item": "https://blurts.app/ja/blog/"}, {"@type": "ListItem", "position": 3, "name": "ホーム画面のウィジェットでBlurtsのタスクを記録・確認する", "item": "https://blurts.app/ja/blog/home-screen-widgets.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ウィジェットですべてのタスクを見られますか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。現在は条件に合う未完了タスクを最大4件表示し、期限切れとアーカイブ済みの項目は除外します。"}}, {"@type": "Question", "name": "ウィジェットでタスクを直接編集できますか？", "acceptedAnswer": {"@type": "Answer", "text": "確認したウィジェットはアプリを開くものです。変更にはタスク一覧と編集画面を使ってください。"}}, {"@type": "Question", "name": "ウィジェットならオフラインで記録できますか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。録音画面へ早く入れるだけです。音声をタスクにする最後の処理には、引き続き接続が必要です。"}}]}</script>
+<!-- i18n-head:start --><link rel="alternate" hreflang="en" href="https://blurts.app/blog/home-screen-widgets.html"><link rel="alternate" hreflang="es" href="https://blurts.app/es/blog/home-screen-widgets.html"><link rel="alternate" hreflang="de" href="https://blurts.app/de/blog/home-screen-widgets.html"><link rel="alternate" hreflang="ko" href="https://blurts.app/ko/blog/home-screen-widgets.html"><link rel="alternate" hreflang="ja" href="https://blurts.app/ja/blog/home-screen-widgets.html"><link rel="alternate" hreflang="ru" href="https://blurts.app/ru/blog/home-screen-widgets.html"><link rel="alternate" hreflang="fr" href="https://blurts.app/fr/blog/home-screen-widgets.html"><link rel="alternate" hreflang="pt-BR" href="https://blurts.app/pt-BR/blog/home-screen-widgets.html"><link rel="alternate" hreflang="x-default" href="https://blurts.app/blog/home-screen-widgets.html"><meta property="og:locale" content="ja_JP"><link rel="stylesheet" href="/css/i18n.css?v=84b7d42a3a"><script>window.BLURTS_LANGUAGE="ja";window.BLURTS_STRINGS={"Get Blurts for {platform}": "{platform}用Blurtsを入手", "Also on {platform}.": "{platform}でも使えます。", "Session ID: {id}": "セッションID：{id}", "Authorization Failed": "認証に失敗しました", "Something went wrong during authorization.": "認証中に問題が発生しました。", "Need help?": "お困りですか？", "Please close this page and try signing in to Blurts again.": "このページを閉じて、Blurtsへのサインインをもう一度お試しください。", "Missing Authorization Code": "認証コードがありません", "We didn't receive an authorization code from Notion.": "Notionから認証コードを受け取れませんでした。", "What to do:": "対処方法：", "Close this page and try signing in to Blurts again. If the problem persists, please restart the Blurts app.": "このページを閉じて、Blurtsへのサインインをもう一度お試しください。問題が続く場合は、Blurtsアプリを再起動してください。", "Authorization Successful!": "認証が完了しました！", "Opening Blurts app...": "Blurtsアプリを開いています...", "App didn't open?": "アプリが開きませんか？", "If the Blurts app didn't open automatically, please open it manually. You can close this page now.": "Blurtsアプリが自動で開かない場合は、手動で開いてください。このページは閉じて構いません。", "Network error. Please try again or email us directly at support@blurts.app": "ネットワークエラーです。もう一度お試しいただくか、support@blurts.appに直接メールしてください。", "Language": "言語", "Choose your language": "言語を選択", "App screenshots are shown in their original language.": "アプリのスクリーンショットは元の言語で表示しています。"};
+function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.keys(values||{}).forEach(function(k){text=text.split('{'+k+'}').join(values[k]);});return text;}
+</script><script defer src="/js/i18n.js?v=a052dee056"></script><!-- i18n-head:end --></head>
+<body class="editorial"><!-- i18n-bar:start --><div class="locale-bar"><details class="language-menu"><summary aria-label="言語を選択"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg><span>日本語</span><svg class="language-chevron" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="m3 4.5 3 3 3-3"/></svg></summary><div class="language-options" aria-label="言語"><a href="/blog/home-screen-widgets.html" lang="en" hreflang="en">English</a><a href="/es/blog/home-screen-widgets.html" lang="es" hreflang="es">Español</a><a href="/de/blog/home-screen-widgets.html" lang="de" hreflang="de">Deutsch</a><a href="/ko/blog/home-screen-widgets.html" lang="ko" hreflang="ko">한국어</a><a href="/ja/blog/home-screen-widgets.html" lang="ja" hreflang="ja" aria-current="true">日本語</a><a href="/ru/blog/home-screen-widgets.html" lang="ru" hreflang="ru">Русский</a><a href="/fr/blog/home-screen-widgets.html" lang="fr" hreflang="fr">Français</a><a href="/pt-BR/blog/home-screen-widgets.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></div></details></div><!-- i18n-bar:end -->
+<a class="site-skip" href="#main">本文へスキップ</a>
+<header class="site-header">
+<nav class="site-nav" aria-label="メイン">
+<a class="site-brand" href="/ja/" aria-label="Blurtsホーム">
+<svg viewbox="0 0 48 48" aria-hidden="true">
+<g fill="var(--orange)">
+<rect x="4.5" y="14.5" width="5" height="19" rx="2.5"></rect>
+<rect x="11.5" y="8.5" width="5" height="31" rx="2.5"></rect>
+<rect x="18.5" y="16.5" width="5" height="15" rx="2.5"></rect>
+</g>
+<g fill="currentColor">
+<rect x="28" y="13.5" width="16" height="5" rx="1.1"></rect>
+<rect x="28" y="21.5" width="14" height="5" rx="1.1"></rect>
+<rect x="28" y="29.5" width="12" height="5" rx="1.1"></rect>
+</g>
+</svg>blurts</a>
+<div class="site-links">
+<a href="/ja/features/">機能</a>
+<a href="/ja/compare/">比較</a>
+<a href="/ja/blog/">ブログ</a>
+<details class="site-menu">
+<summary>見る<svg class="menu-caret" width="12" height="12" viewbox="0 0 12 12" aria-hidden="true" focusable="false">
+<path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</summary>
+<div class="menu-links"><a href="/ja/use-cases/">活用例</a> <a href="/ja/features/#integrations">連携</a> <a href="/ja/blog/#alternatives">代替アプリ</a> <a href="/ja/blog/#brain">脳と行動</a> <a href="/ja/blog/#guides">実践ガイド</a> <a href="/ja/#how">使い方</a> <a href="/ja/#lang">言語</a> <a href="/ja/#price">料金</a> <a href="/ja/#qs">質問</a></div>
+</details>
+</div>
+<a class="site-cta" href="/ja/#start" onclick="gtag(&#x27;event&#x27;,&#x27;click&#x27;,{event_category:&#x27;Nav&#x27;,event_label:&#x27;Get Blurts&#x27;});">Blurtsを入手</a>
+</nav>
+</header>
+<main id="main" class="content-wrap">
+<div class="breadcrumbs"><a href="/ja/">ホーム</a> / <a href="/ja/blog/">ブログ</a> / 機能ガイド</div>
+<article>
+<header class="article-head">
+<span class="eyebrow">機能ガイド</span>
+<h1>ホーム画面のウィジェットでBlurtsのタスクを記録・確認する</h1>
+<p class="intro">Blurts Recordとタスク一覧ウィジェットで素早くアクセスし、4件の表示と、表示されない項目について理解しましょう。</p>
+<div class="article-meta"><span>Blurtsチーム</span> <time datetime="2026-11-09">2026年11月9日</time> <span>読了目安3分</span></div>
+</header>
+<div class="article-layout">
+<div class="article-body">
+<section aria-labelledby="put-the-entrance-to-your-list-where-you-notice-it">
+<h2 id="put-the-entrance-to-your-list-where-you-notice-it">一覧への入口を、目につく場所に置く</h2>
+<p>Blurtsには、記録を始めたりタスクをひと目で見たりするホーム画面ウィジェットがあります。思いついたときにアプリアイコンを探す手順を省き、アプリを開かない間も今後の項目をいくつか表示できます。ウィジェットは作業の流れへの入口で、別のタスク管理アプリではありません。</p>
+<p>現在のiPhoneには、小サイズのBlurts Recordと中サイズのBlurts Tasksのウィジェットがあります。Androidにも録音とタスク一覧のウィジェットがあります。配置やOSの選択画面はプラットフォームごとに異なりますが、どちらも同じモバイルアプリへ素早くアクセスするために作られています。</p>
+</section>
+<section aria-labelledby="add-a-widget-and-confirm-the-shortcut">
+<h2 id="add-a-widget-and-confirm-the-shortcut">ウィジェットを追加し、ショートカットを確認する</h2>
+<p>スマートフォンのホーム画面のウィジェット選択でBlurtsを探します。触りやすい場所に録音ウィジェットを追加するか、今後の仕事が見えるほうが便利ならタスク一覧ウィジェットを選んでください。Blurtsを少なくとも1回開き、必要なタスクがアプリにあることを確認します。</p>
+<p>録音ショートカットをタップして記録画面を開きます。マイクの権限と通常の録音要件は変わりません。タスク一覧の表示部分は一覧を開き、その録音用の操作から新しい記録を始められます。ウィジェット上ですべての項目を編集するのではなく、Blurts内で結果を確認・管理します。</p>
+<ul>
+<li>素早く記録するには録音ウィジェットを選んでください。</li>
+<li>今後の仕事を少し表示するには、タスク一覧ウィジェットを選んでください。</li>
+<li>編集、完了、全体の見直しにはアプリを使ってください。</li>
+</ul>
+</section>
+<section aria-labelledby="understand-the-four-task-snapshot">
+<h2 id="understand-the-four-task-snapshot">4件のタスク表示を理解する</h2>
+<p>ウィジェットは端末内のデータから、アーカイブされていない未完了タスクを最大4件受け取ります。期限が今日より前の項目は除外されます。日付付きのタスクが日付なしより先になり、期限と優先度を使って選びます。そのため、まだ残る用件すべてを表示するものではありません。</p>
+<p>期限を過ぎた仕事がある場合は特に重要です。メインのアプリでは「Still on your list」に表示できますが、ウィジェットでは意図的に除外します。空、または短いウィジェットを、すべての用件が完了した証拠と捉えないでください。計画を立てるときは一覧全体を開きましょう。</p>
+</section>
+<section aria-labelledby="a-useful-everyday-setup">
+<h2 id="a-useful-everyday-setup">日常で役立つ配置</h2>
+<p>メッセージとカレンダーを切り替えるときによく用事を思い出すとします。同じホーム画面に記録用ウィジェットを置きましょう。タップして行動を録音し、保存結果を確認します。別の受け皿を作らずに、記録への道を見つけやすくできます。</p>
+<p>今後の仕事を見直したいなら、気が散るアプリを開く前に見える場所にタスク一覧のウィジェットを置きましょう。表示項目を、タスクを選ぶ・確認する合図として使ってください。期待した項目がなければ、完了、アーカイブ、期限切れ、あるいは4件の表示範囲外ではないかを確認します。</p>
+</section>
+<section aria-labelledby="when-the-widget-looks-out-of-date">
+<h2 id="when-the-widget-looks-out-of-date">ウィジェットの内容が古いとき</h2>
+<p>ウィジェットの内容はある時点の情報で、再描画の時期はOSが管理します。データがないと判断する前にBlurtsを開き、端末内の一覧を更新してホーム画面へ戻ってください。ウィジェットの更新は、すべての連携サービスとのリアルタイム接続ではありません。</p>
+<p>録音をタップしても期待する画面が始まらない場合は、アプリを直接開いてマイクへのアクセスを確認してください。ウィジェットの動作だけで、録音や処理が済んだと判断しないでください。確認すべき結果はアプリ内に保存されたタスクで、録音後のオンラインでの抽出は引き続き必要です。</p>
+</section>
+<section class="faq" aria-labelledby="questions">
+<h2 id="questions">よくある質問</h2>
+<h3>ウィジェットですべてのタスクを見られますか？</h3>
+<p>いいえ。現在は条件に合う未完了タスクを最大4件表示し、期限切れとアーカイブ済みの項目は除外します。</p>
+<h3>ウィジェットでタスクを直接編集できますか？</h3>
+<p>確認したウィジェットはアプリを開くものです。変更にはタスク一覧と編集画面を使ってください。</p>
+<h3>ウィジェットならオフラインで記録できますか？</h3>
+<p>いいえ。録音画面へ早く入れるだけです。音声をタスクにする最後の処理には、引き続き接続が必要です。</p>
+</section>
+<div class="article-cta">
+<h2>今ある思いつきで、試してみてください。</h2>
+<p>実際にやる必要のあることから始めてください。結果を確認し、この流れが自分の日常に合うか判断しましょう。</p>
+<a href="/ja/#start">Blurtsを入手</a>
+</div>
+</div>
+<aside class="article-toc" aria-label="このページの内容">
+<strong>このページの内容</strong>
+<ol>
+<li><a href="#put-the-entrance-to-your-list-where-you-notice-it">一覧への入口を、目につく場所に置く</a></li>
+<li><a href="#add-a-widget-and-confirm-the-shortcut">ウィジェットを追加し、ショートカットを確認する</a></li>
+<li><a href="#understand-the-four-task-snapshot">4件のタスク表示を理解する</a></li>
+<li><a href="#a-useful-everyday-setup">日常で役立つ配置</a></li>
+<li><a href="#when-the-widget-looks-out-of-date">ウィジェットの内容が古いとき</a></li>
+<li><a href="#questions">よくある質問</a></li>
+</ol>
+</aside>
+</div>
+</article>
+<section class="related">
+<h2>さらに見る</h2>
+<div class="card-grid">
+<article class="editorial-card">
+<span class="card-kicker">機能ガイド</span>
+<h3><a href="/ja/blog/voice-to-tasks.html">Blurtsで思いつくまま話したことをタスクにする</a></h3>
+<p>短い録音1回で複数の用件を記録し、役立つ詳細が付いた整ったタスクをBlurtsで確認できます。その流れと制約を説明します。</p>
+<a class="read-link" href="/ja/blog/voice-to-tasks.html" aria-label="「Blurtsで思いつくまま話したことをタスクにする」を読む">ガイドを読む →</a>
+</article>
+<article class="editorial-card">
+<span class="card-kicker">機能ガイド</span>
+<h3><a href="/ja/blog/daily-task-reminder.html">Blurtsの毎日のタスクリマインダーを設定する</a></h3>
+<p>朝のタスク見直しを促す通知を受け取り、午前9時30分のスケジュールと、毎日のリマインダーと個々の期限アラームの違いを理解しましょう。</p>
+<a class="read-link" href="/ja/blog/daily-task-reminder.html" aria-label="「Blurtsの毎日のタスクリマインダーを設定する」を読む">ガイドを読む →</a>
+</article>
+</div>
+</section>
+</main>
+<footer class="discovery-footer" aria-label="Blurtsを詳しく見る">
+<div class="footer-columns">
+<div class="footer-column">
+<h2>比較</h2>
+<ul>
+<li><a href="/ja/blog/blurts-vs-todoist.html">Todoistとの比較</a></li>
+<li><a href="/ja/blog/blurts-vs-ticktick.html">TickTickとの比較</a></li>
+<li><a href="/ja/blog/blurts-vs-apple-reminders.html">Apple Remindersとの比較</a></li>
+<li><a href="/ja/blog/blurts-vs-google-tasks.html">Google Tasksとの比較</a></li>
+<li><a href="/ja/blog/blurts-vs-microsoft-to-do.html">Microsoft To Doとの比較</a></li>
+<li><a href="/ja/blog/blurts-vs-notion.html">Notionとの比較</a></li>
+<li><a href="/ja/blog/blurts-vs-otter.html">Otterとの比較</a></li>
+</ul>
+</div>
+<div class="footer-column">
+<h2>機能</h2>
+<ul>
+<li><a href="/ja/features/">Blurtsの全機能</a></li>
+<li><a href="/ja/blog/voice-to-tasks.html">音声で記録</a></li>
+<li><a href="/ja/blog/multilingual-task-capture.html">多言語で記録</a></li>
+<li><a href="/ja/blog/live-transcription.html">リアルタイム文字起こしプレビュー</a></li>
+<li><a href="/ja/blog/natural-language-due-dates.html">期限の日付と時刻</a></li>
+<li><a href="/ja/blog/automatic-task-organization.html">タスクの整理</a></li>
+<li><a href="/ja/blog/lens-task-filters.html">Lensの絞り込みと並べ替え</a></li>
+<li><a href="/ja/blog/edit-complete-tasks.html">タスクの編集と完了</a></li>
+<li><a href="/ja/blog/sign-in-with-apple.html">Appleでのサインイン</a></li>
+</ul>
+</div>
+<div class="footer-column">
+<h2>連携</h2>
+<ul>
+<li><a href="/ja/blog/notion-integration.html">Notion連携</a></li>
+<li><a href="/ja/blog/google-tasks-integration.html">Google Tasks連携</a></li>
+<li><a href="/ja/blog/microsoft-planner-integration.html">Microsoft Planner連携</a></li>
+</ul>
+</div>
+<div class="footer-column">
+<h2>活用例とガイド</h2>
+<ul>
+<li><a href="/ja/use-cases/">自分に合う使い方を探す</a></li>
+<li><a href="/ja/blog/#alternatives">代替アプリ</a></li>
+<li><a href="/ja/blog/#brain">脳と行動</a></li>
+<li><a href="/ja/blog/how-to-break-down-tasks-adhd-executive-dysfunction.html">手に余るタスクを小さく分ける</a></li>
+<li><a href="/ja/blog/how-to-build-a-neurodivergent-friendly-productivity-system.html">使い続けられるタスク管理の仕組みを作る</a></li>
+<li><a href="/ja/blog/how-to-capture-tasks-before-you-forget-them.html">忘れる前に記録する</a></li>
+<li><a href="/ja/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html">最後のひと手間を終える</a></li>
+<li><a href="/ja/blog/how-to-stay-focused-on-tasks-neurodivergent.html">タスクに集中し直す</a></li>
+</ul>
+</div>
+</div>
+<div class="footer-base"><span>© 2026 Blurts · まとまらないまま話しても、すっきりしたタスクに。</span> <span> <a href="/ja/privacy.html">プライバシー</a> · <a href="mailto:support@blurts.app">サポート</a> </span></div>
+</footer>
+</body>
+</html>

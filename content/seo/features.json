@@ -1089,5 +1089,108 @@
         "afterSection": 1
       }
     ]
+  },
+  {
+    "slug": "shared-grocery-list",
+    "title": "Shared grocery list: add by voice and shop together in Blurts",
+    "seoTitle": "Shared Grocery List with Voice Capture",
+    "description": "Speak your groceries, share a shopping trip, and check items off together. Learn how Blurts groups products, carries unfinished items forward, and handles new invites.",
+    "feature": "Shared grocery list",
+    "navTitle": "Shared grocery list",
+    "category": "Feature guide",
+    "status": "current",
+    "publish": true,
+    "verifiedAt": "2026-12-05",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "sections": [
+      {
+        "heading": "One shopping trip, one list you can both use",
+        "paragraphs": [
+          "You notice the milk is nearly gone while someone else is already getting ready to shop. Sending a message works until a second message adds bread, a third changes the quantity, and nobody knows what has been bought. A shared grocery list gives those details one place to live.",
+          "Blurts lets you speak products into a grocery list and invite other Blurts users to the same trip. People on that list can add items by voice and check them off. Products appear in supermarket sections, with quantities when recognized. The list is for coordinating purchases; it does not place an order, compare prices, or reserve a delivery slot."
+        ]
+      },
+      {
+        "heading": "Speak the items, then check the result",
+        "paragraphs": [
+          "Open the Groceries tab and choose the list you intend to use. If you have several personal or shared lists, use Switch list first. Tap the microphone control labeled “Say what you need to buy,” allow microphone access when requested, and speak a short list. Stop recording and wait for the items to appear. A recording can run for up to two minutes.",
+          "For example, try “two cartons of milk, six apples, a loaf of bread, and dish soap.” Check the product names and quantities before shopping. The app groups items into sections such as Produce, Bakery, Dairy & eggs, and Household & personal care. These are broad supermarket categories, not aisle numbers for your particular store. A spoken list can still be misheard; seeing a plausible product name does not prove it was the product you meant.",
+          "Groceries can also be captured through the Tasks recording flow. Grocery products from that capture can become one shopping task with a linked grocery list, while unrelated actions remain separate tasks. Use the grocery-list link in the result to inspect the products. For adding to an existing shared trip, select that list in Groceries before recording."
+        ]
+      },
+      {
+        "heading": "Invite someone to the current trip",
+        "paragraphs": [
+          "Open the share control on the active list, then choose Copy invite link. Send the link to the person you want to shop with. The recipient needs Blurts and confirms the “Shop together?” prompt with Join list. After joining, they can speak new products into the list and check items off.",
+          "Anyone who has the invite link can use it to join the active trip, so share it with the intended shoppers. The link gives collaboration access; it is not a read-only preview. An active list currently supports up to 20 shoppers. If you belong to several lists, check the selected list before adding products so a household purchase does not go into a different group’s trip."
+        ],
+        "bullets": [
+          "Confirm that both people have selected the same list.",
+          "Test with one ordinary product and check that it appears for the other shopper.",
+          "Keep the invitation within the group you want to share that trip with."
+        ]
+      },
+      {
+        "heading": "Check things off while you shop",
+        "paragraphs": [
+          "Tap an item’s checkbox when it has been bought. Checked items are struck through, and the remaining count helps you see what is left. You can uncheck an item on an active trip if it was marked by mistake. The app refreshes the active grocery view regularly; another person’s change may take a moment to appear. Pull down to refresh if you need to confirm the latest state.",
+          "An internet connection is required to save voice additions and update shared items. A stale screen is not evidence that another shopper has done nothing. If an error appears, restore the connection and refresh before repeating an action. The recording sheet can offer a retry for a failed upload; use that when available, then inspect the list before making another recording."
+        ]
+      },
+      {
+        "heading": "Understand what happens after the trip",
+        "paragraphs": [
+          "The first checked item starts a 24-hour trip window. Checking another item does not keep extending that window. After it ends, the trip is archived and the items that remain unchecked carry forward to a fresh list for the owner. If you undo every check before the trip ends, the trip timer is cancelled.",
+          "Open Shopping history to review the dated trip. Archived trips are read-only. Previous collaborators can still see that archive, but they do not automatically join the owner’s new list. The owner needs to share the new invite link, and the shoppers need to join again. An expired invitation is therefore a reason to ask for the new shopping link, rather than repeatedly reopening the old one.",
+          "A linked shopping task has a further effect: completing it can check off its linked grocery items together. If only part of the shopping is done, work through the individual grocery checkboxes instead of marking the whole shopping task complete."
+        ]
+      },
+      {
+        "heading": "Try one small trip before relying on it",
+        "paragraphs": [
+          "Start with three products and one other shopper. Confirm the products and quantities, join the same list, check one item, and refresh the other phone. This checks the parts that matter to your household without creating a large list to untangle. Before the next trip, look for the fresh-list prompt and share its new link.",
+          "Use the grocery list for purchases and keep the other actions from your day in your [task list](/blog/voice-to-tasks.html). A clear separation helps you distinguish “buy ingredients” from “ask which recipe everyone wants,” even when both thoughts arrive together."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can everyone on the list add groceries?",
+        "a": "Yes. People who join the active trip can add items by speaking and check items off. The invite grants collaboration access, not read-only access."
+      },
+      {
+        "q": "Does sharing continue automatically for the next shopping trip?",
+        "a": "No. After the trip is archived, the owner gets a fresh list and a new invite. Previous collaborators need the new link to join that trip."
+      },
+      {
+        "q": "Are items sorted by my supermarket’s actual aisles?",
+        "a": "No. Blurts groups products into broad supermarket sections. It does not know or promise your store’s aisle numbers."
+      },
+      {
+        "q": "Can I add groceries while offline?",
+        "a": "Voice processing and shared-list updates require an internet connection. Check the saved list after recovering from a connection error."
+      }
+    ],
+    "sources": [],
+    "images": [],
+    "evidenceIds": [
+      "shared-grocery-list"
+    ],
+    "internalEvidence": {
+      "sourceReview": "2026-12-05",
+      "paths": [
+        "thoughtCatcher-mobile/lib/screens/app_shell.dart",
+        "thoughtCatcher-mobile/lib/screens/grocery_list_screen.dart",
+        "thoughtCatcher-mobile/lib/widgets/grocery_voice_sheet.dart",
+        "thoughtCatcher-mobile/lib/services/grocery_api_service.dart",
+        "thoughtCatcher/lib/grocery/model.ts",
+        "thoughtCatcher/lib/grocery/store.ts",
+        "thoughtCatcher/lib/grocery/taskLink.ts",
+        "thoughtCatcher/app/api/groceries/route.ts"
+      ],
+      "screenshotStatus": "Simulator accessibility timed out twice; no grocery screenshot captured.",
+      "verificationScope": "Owner requested this feature guide; walkthrough verified in current mobile/backend source. Two-person delivery, recording, and 24-hour rollover were not exercised in a live account."
+    }
   }
 ]

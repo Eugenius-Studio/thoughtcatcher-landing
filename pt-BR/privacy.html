@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidade - Blurts</title>
+    <meta name="description" content="Política de Privacidade do Blurts - Como coletamos, usamos e protegemos seus dados.">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=&#x27;http://www.w3.org/2000/svg&#x27; viewBox=&#x27;0 0 100 100&#x27;%3E%3Crect x=&#x27;8&#x27; y=&#x27;30&#x27; width=&#x27;5&#x27; height=&#x27;40&#x27; rx=&#x27;2.5&#x27; fill=&#x27;%23FF6B35&#x27;/%3E%3Crect x=&#x27;16&#x27; y=&#x27;12&#x27; width=&#x27;5&#x27; height=&#x27;75&#x27; rx=&#x27;2.5&#x27; fill=&#x27;%23FF6B35&#x27;/%3E%3Crect x=&#x27;24&#x27; y=&#x27;22&#x27; width=&#x27;5&#x27; height=&#x27;55&#x27; rx=&#x27;2.5&#x27; fill=&#x27;%23FF6B35&#x27;/%3E%3Crect x=&#x27;32&#x27; y=&#x27;5&#x27; width=&#x27;5&#x27; height=&#x27;90&#x27; rx=&#x27;2.5&#x27; fill=&#x27;%23FF6B35&#x27;/%3E%3Crect x=&#x27;40&#x27; y=&#x27;32&#x27; width=&#x27;5&#x27; height=&#x27;35&#x27; rx=&#x27;2.5&#x27; fill=&#x27;%23FF6B35&#x27;/%3E%3Crect x=&#x27;55&#x27; y=&#x27;28&#x27; width=&#x27;37&#x27; height=&#x27;5&#x27; rx=&#x27;2.5&#x27; fill=&#x27;%232D3748&#x27;/%3E%3Crect x=&#x27;55&#x27; y=&#x27;47&#x27; width=&#x27;30&#x27; height=&#x27;5&#x27; rx=&#x27;2.5&#x27; fill=&#x27;%232D3748&#x27;/%3E%3Crect x=&#x27;55&#x27; y=&#x27;66&#x27; width=&#x27;35&#x27; height=&#x27;5&#x27; rx=&#x27;2.5&#x27; fill=&#x27;%232D3748&#x27;/%3E%3C/svg%3E">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-9QP1NHP4F2"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-9QP1NHP4F2');
+    </script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-orange: #FF6B35;
+            --dark-gray: #2D3748;
+            --medium-gray: #64748B;
+            --light-gray: #F7FAFC;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            line-height: 1.6;
+            color: var(--dark-gray);
+            background: white;
+        }
+
+        /* Header */
+        .header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid #E2E8F0;
+            z-index: 1000;
+            padding: 20px 0;
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            display: block;
+        }
+
+        .logo-icon svg {
+            width: 100%;
+            height: 100%;
+        }
+
+        .logo-text {
+            font-size: 22px;
+            font-weight: 800;
+            color: var(--dark-gray);
+            letter-spacing: -0.5px;
+        }
+
+        .btn {
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 15px;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s;
+            background: var(--primary-orange);
+            color: white !important;
+            box-shadow: 0 4px 12px rgba(255, 107, 53, 0.3);
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255, 107, 53, 0.4);
+        }
+
+        /* Main Content */
+        .main {
+            margin-top: 80px;
+            padding: 60px 20px 100px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        h1 {
+            font-size: 48px;
+            font-weight: 800;
+            color: var(--dark-gray);
+            margin-bottom: 16px;
+            line-height: 1.2;
+        }
+
+        .last-updated {
+            color: var(--medium-gray);
+            font-size: 16px;
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--dark-gray);
+            margin-top: 48px;
+            margin-bottom: 16px;
+        }
+
+        h3 {
+            font-size: 20px;
+            font-weight: 600;
+            color: var(--dark-gray);
+            margin-top: 32px;
+            margin-bottom: 12px;
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 1.8;
+            color: var(--dark-gray);
+            margin-bottom: 16px;
+        }
+
+        ul, ol {
+            margin-left: 24px;
+            margin-bottom: 16px;
+        }
+
+        li {
+            font-size: 16px;
+            line-height: 1.8;
+            color: var(--dark-gray);
+            margin-bottom: 8px;
+        }
+
+        a {
+            color: var(--primary-orange);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .highlight-box {
+            background: var(--light-gray);
+            border-left: 4px solid var(--primary-orange);
+            padding: 20px 24px;
+            border-radius: 8px;
+            margin: 24px 0;
+        }
+
+        .highlight-box p {
+            margin-bottom: 0;
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--dark-gray);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .footer p {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 14px;
+            margin-bottom: 16px;
+        }
+
+        .footer a {
+            color: var(--primary-orange);
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 36px;
+            }
+
+            h2 {
+                font-size: 24px;
+            }
+
+            .main {
+                padding: 40px 20px 60px;
+            }
+        }
+    </style>
+<!-- i18n-head:start --><link rel="canonical" href="https://blurts.app/pt-BR/privacy.html"><link rel="alternate" hreflang="en" href="https://blurts.app/privacy.html"><link rel="alternate" hreflang="es" href="https://blurts.app/es/privacy.html"><link rel="alternate" hreflang="de" href="https://blurts.app/de/privacy.html"><link rel="alternate" hreflang="ko" href="https://blurts.app/ko/privacy.html"><link rel="alternate" hreflang="ja" href="https://blurts.app/ja/privacy.html"><link rel="alternate" hreflang="ru" href="https://blurts.app/ru/privacy.html"><link rel="alternate" hreflang="fr" href="https://blurts.app/fr/privacy.html"><link rel="alternate" hreflang="pt-BR" href="https://blurts.app/pt-BR/privacy.html"><link rel="alternate" hreflang="x-default" href="https://blurts.app/privacy.html"><meta property="og:locale" content="pt_BR"><link rel="stylesheet" href="/css/i18n.css?v=84b7d42a3a"><script>window.BLURTS_LANGUAGE="pt-BR";window.BLURTS_STRINGS={"Get Blurts for {platform}": "Baixar Blurts para {platform}", "Also on {platform}.": "Também disponível para {platform}.", "Session ID: {id}": "ID da sessão: {id}", "Authorization Failed": "Falha na autorização", "Something went wrong during authorization.": "Ocorreu um erro durante a autorização.", "Need help?": "Precisa de ajuda?", "Please close this page and try signing in to Blurts again.": "Feche esta página e tente entrar no Blurts novamente.", "Missing Authorization Code": "Código de autorização ausente", "We didn't receive an authorization code from Notion.": "Não recebemos um código de autorização do Notion.", "What to do:": "O que fazer:", "Close this page and try signing in to Blurts again. If the problem persists, please restart the Blurts app.": "Feche esta página e tente entrar no Blurts novamente. Se o problema continuar, reinicie o app Blurts.", "Authorization Successful!": "Autorização concluída!", "Opening Blurts app...": "Abrindo o app Blurts...", "App didn't open?": "O app não abriu?", "If the Blurts app didn't open automatically, please open it manually. You can close this page now.": "Se o app Blurts não abriu automaticamente, abra-o manualmente. Você já pode fechar esta página.", "Network error. Please try again or email us directly at support@blurts.app": "Erro de rede. Tente novamente ou envie um e-mail diretamente para support@blurts.app", "Language": "Idioma", "Choose your language": "Escolha seu idioma", "App screenshots are shown in their original language.": "As capturas de tela do app são exibidas no idioma original."};
+function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.keys(values||{}).forEach(function(k){text=text.split('{'+k+'}').join(values[k]);});return text;}
+</script><script defer src="/js/i18n.js?v=a052dee056"></script><!-- i18n-head:end --></head>
+<body><!-- i18n-bar:start --><div class="locale-bar"><details class="language-menu"><summary aria-label="Escolha seu idioma"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg><span>Português (Brasil)</span><svg class="language-chevron" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="m3 4.5 3 3 3-3"/></svg></summary><div class="language-options" aria-label="Idioma"><a href="/privacy.html" lang="en" hreflang="en">English</a><a href="/es/privacy.html" lang="es" hreflang="es">Español</a><a href="/de/privacy.html" lang="de" hreflang="de">Deutsch</a><a href="/ko/privacy.html" lang="ko" hreflang="ko">한국어</a><a href="/ja/privacy.html" lang="ja" hreflang="ja">日本語</a><a href="/ru/privacy.html" lang="ru" hreflang="ru">Русский</a><a href="/fr/privacy.html" lang="fr" hreflang="fr">Français</a><a href="/pt-BR/privacy.html" lang="pt-BR" hreflang="pt-BR" aria-current="true">Português (Brasil)</a></div></details></div><!-- i18n-bar:end -->
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <a href="/pt-BR/" class="logo">
+                <div class="logo-icon">
+                    <svg viewbox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" preserveaspectratio="xMidYMid meet">
+                        <!-- Sound waves (left side - orange) -->
+                        <rect x="8" y="30" width="5" height="40" rx="2.5" fill="#FF6B35"></rect>
+                        <rect x="16" y="12" width="5" height="75" rx="2.5" fill="#FF6B35"></rect>
+                        <rect x="24" y="22" width="5" height="55" rx="2.5" fill="#FF6B35"></rect>
+                        <rect x="32" y="5" width="5" height="90" rx="2.5" fill="#FF6B35"></rect>
+                        <rect x="40" y="32" width="5" height="35" rx="2.5" fill="#FF6B35"></rect>
+
+                        <!-- Stack lines (right side - dark grey) -->
+                        <rect x="55" y="28" width="37" height="5" rx="2.5" fill="#2D3748"></rect>
+                        <rect x="55" y="47" width="30" height="5" rx="2.5" fill="#2D3748"></rect>
+                        <rect x="55" y="66" width="35" height="5" rx="2.5" fill="#2D3748"></rect>
+                    </svg>
+                </div>
+                <span class="logo-text">Blurts</span>
+            </a>
+            <a href="/pt-BR/" class="btn">Voltar ao início</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <h1>Política de Privacidade</h1>
+        <p class="last-updated"><strong>Última atualização:</strong> 19 de janeiro de 2025</p>
+
+        <p>No Blurts, levamos sua privacidade a sério. Esta Política de Privacidade explica como coletamos, usamos, divulgamos e protegemos suas informações quando você usa nosso aplicativo e nossos serviços de registro de pensamentos por voz.</p>
+
+        <div class="highlight-box">
+            <p><strong>Resumo rápido:</strong> Coletamos apenas o necessário para prestar nosso serviço. Suas gravações de voz são transcritas e depois excluídas. Nunca vendemos seus dados a terceiros.</p>
+        </div>
+
+        <h2>1. Informações que coletamos</h2>
+
+        <h3>1.1 Informações que você fornece</h3>
+        <ul>
+            <li><strong>Informações da conta:</strong> Nome, endereço de e-mail e informações de pagamento quando você cria uma conta ou assina um plano.</li>
+            <li><strong>Gravações de voz:</strong> Gravações de áudio que você cria no Blurts para fins de transcrição.</li>
+            <li><strong>Dados de conteúdo:</strong> O texto transcrito e quaisquer edições ou categorizações feitas por você.</li>
+            <li><strong>Dados de integração:</strong> Credenciais de conexão com serviços de terceiros, como Notion, Google Tasks ou Microsoft Planner.</li>
+        </ul>
+
+        <h3>1.2 Informações coletadas automaticamente</h3>
+        <ul>
+            <li><strong>Dados de uso:</strong> Como você interage com nosso app, incluindo recursos usados, frequência e duração das sessões.</li>
+            <li><strong>Informações do dispositivo:</strong> Tipo de dispositivo, sistema operacional, navegador, endereço IP e identificadores móveis.</li>
+            <li><strong>Análise:</strong> Usamos o Google Analytics para entender como os usuários interagem com nosso serviço.</li>
+        </ul>
+
+        <h2>2. Como usamos suas informações</h2>
+
+        <p>Usamos as informações coletadas para:</p>
+        <ul>
+            <li>Fornecer, manter e melhorar os serviços do Blurts</li>
+            <li>Processar suas gravações de voz e gerar transcrições</li>
+            <li>Sincronizar seus pensamentos registrados com as plataformas de gestão de tarefas conectadas</li>
+            <li>Processar pagamentos e administrar assinaturas</li>
+            <li>Enviar atualizações do serviço, alertas de segurança e mensagens de suporte</li>
+            <li>Responder aos seus comentários, perguntas e solicitações de atendimento</li>
+            <li>Analisar padrões de uso para melhorar nosso produto</li>
+            <li>Detectar, prevenir e resolver problemas técnicos e atividades fraudulentas</li>
+        </ul>
+
+        <h2>3. Processamento de dados de voz</h2>
+
+        <p>A privacidade dos seus dados de voz é essencial para nós:</p>
+        <ul>
+            <li><strong>Armazenamento temporário:</strong> As gravações de voz são armazenadas apenas pelo tempo necessário para processar a transcrição, normalmente menos de 60 segundos.</li>
+            <li><strong>Exclusão automática:</strong> Após a transcrição, o arquivo de áudio original é excluído automaticamente dos nossos servidores.</li>
+            <li><strong>Transcrição por terceiros:</strong> Usamos a API Whisper da OpenAI para transcrição. O áudio é enviado de forma segura e não é armazenado pela OpenAI, conforme suas políticas de processamento de dados.</li>
+            <li><strong>Transmissão criptografada:</strong> Todos os dados de voz são transmitidos com criptografia TLS.</li>
+        </ul>
+
+        <h2>4. Como compartilhamos suas informações</h2>
+
+        <p>Não vendemos suas informações pessoais. Podemos compartilhá-las apenas nas seguintes circunstâncias:</p>
+
+        <h3>4.1 Prestadores de serviços</h3>
+        <p>Compartilhamos informações com prestadores de serviços que realizam atividades em nosso nome:</p>
+        <ul>
+            <li><strong>OpenAI:</strong> Para serviços de transcrição de voz</li>
+            <li><strong>Stripe:</strong> Para processamento de pagamentos</li>
+            <li><strong>Google Cloud Platform:</strong> Para hospedagem e infraestrutura</li>
+            <li><strong>Google Analytics:</strong> Para análise de uso</li>
+        </ul>
+
+        <h3>4.2 Serviços integrados</h3>
+        <p>Quando você conecta o Blurts a serviços de terceiros, como Notion, Google Tasks e Microsoft Planner, compartilhamos apenas os dados necessários para sincronizar seus pensamentos registrados com essas plataformas. Você controla qual conteúdo é sincronizado.</p>
+
+        <h3>4.3 Exigências legais</h3>
+        <p>Podemos divulgar suas informações se isso for exigido por lei ou em resposta a solicitações válidas de autoridades públicas.</p>
+
+        <h2>5. Segurança dos dados</h2>
+
+        <p>Implementamos medidas técnicas e organizacionais de segurança adequadas para proteger suas informações pessoais:</p>
+        <ul>
+            <li>Criptografia de ponta a ponta na transmissão de dados</li>
+            <li>Armazenamento de dados criptografado</li>
+            <li>Auditorias e atualizações de segurança regulares</li>
+            <li>Controles de acesso e requisitos de autenticação</li>
+            <li>Conexões seguras por API com serviços de terceiros</li>
+        </ul>
+
+        <p>No entanto, nenhum método de transmissão pela internet é 100% seguro. Embora nos esforcemos para proteger suas informações pessoais, não podemos garantir sua segurança absoluta.</p>
+
+        <h2>6. Retenção de dados</h2>
+
+        <ul>
+            <li><strong>Gravações de voz:</strong> Excluídas imediatamente após a transcrição</li>
+            <li><strong>Conteúdo transcrito:</strong> Mantido até que você o exclua ou encerre sua conta</li>
+            <li><strong>Informações da conta:</strong> Mantidas enquanto sua conta estiver ativa</li>
+            <li><strong>Informações de pagamento:</strong> Armazenadas de forma segura pelo Stripe, não em nossos servidores</li>
+            <li><strong>Registros de uso:</strong> Mantidos por 90 dias para análise e resolução de problemas</li>
+        </ul>
+
+        <h2>7. Seus direitos e escolhas</h2>
+
+        <p>Você tem os seguintes direitos em relação às suas informações pessoais:</p>
+        <ul>
+            <li><strong>Acesso:</strong> Solicite uma cópia dos seus dados pessoais</li>
+            <li><strong>Correção:</strong> Atualize ou corrija informações imprecisas</li>
+            <li><strong>Exclusão:</strong> Solicite a exclusão da sua conta e dos dados associados</li>
+            <li><strong>Exportação:</strong> Baixe seus pensamentos registrados e seus dados</li>
+            <li><strong>Cancelamento de comunicações:</strong> Cancele o recebimento de e-mails de marketing; e-mails de serviço continuam sendo enviados</li>
+            <li><strong>Desconexão de integrações:</strong> Revogue o acesso a serviços de terceiros conectados a qualquer momento</li>
+        </ul>
+
+        <p>Para exercer esses direitos, entre em contato em <a href="mailto:privacy@blurts.app">privacy@blurts.app</a>.</p>
+
+        <h2>8. Privacidade de crianças</h2>
+
+        <p>O Blurts não é destinado a crianças menores de 13 anos. Não coletamos intencionalmente informações pessoais de crianças menores de 13 anos. Se acreditar que coletamos informações de uma criança nessa faixa etária, entre em contato imediatamente.</p>
+
+        <h2>9. Transferências internacionais de dados</h2>
+
+        <p>Suas informações podem ser transferidas e processadas em países diferentes do seu. Garantimos que existam salvaguardas adequadas para proteger seus dados de acordo com esta Política de Privacidade.</p>
+
+        <h2>10. Alterações nesta Política de Privacidade</h2>
+
+        <p>Podemos atualizar esta Política de Privacidade periodicamente. Avisaremos sobre mudanças relevantes por meio de:</p>
+        <ul>
+            <li>Publicação da nova Política de Privacidade nesta página</li>
+            <li>Atualização da data de "Última atualização"</li>
+            <li>Envio de uma notificação por e-mail em caso de mudanças significativas</li>
+        </ul>
+
+        <p>O uso continuado do Blurts após qualquer alteração indica sua aceitação da Política de Privacidade atualizada.</p>
+
+        <h2>11. Fale conosco</h2>
+
+        <p>Se tiver dúvidas ou preocupações sobre esta Política de Privacidade ou nossas práticas de dados, entre em contato:</p>
+
+        <p><strong>E-mail:</strong> <a href="mailto:privacy@blurts.app">privacy@blurts.app</a><br> <strong>Suporte:</strong> <a href="mailto:support@blurts.app">support@blurts.app</a><br> <strong>Site:</strong> <a href="">https://blurts.app</a></p>
+
+        <div class="highlight-box" style="margin-top: 48px;">
+            <p><strong>Conformidade com GDPR e CCPA:</strong> Se você reside na União Europeia ou na Califórnia, tem direitos adicionais previstos no GDPR e no CCPA. Entre em contato em <a href="mailto:privacy@blurts.app">privacy@blurts.app</a> para exercê-los.</p>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2025 Blurts. Todos os direitos reservados.</p>
+        <p><a href="/pt-BR/privacy.html">Política de Privacidade</a> • <a href="mailto:support@blurts.app">Falar com o suporte</a></p>
+    </footer>
+</body>
+</html>
