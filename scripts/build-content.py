@@ -10,6 +10,7 @@ import json
 import re
 from pathlib import Path
 import xml.etree.ElementTree as ET
+from editorial_visuals import graphic
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'content/seo'
@@ -154,7 +155,11 @@ def article(p):
     if faqs:
         structured.append({'@context':'https://schema.org','@type':'FAQPage','mainEntity':[{'@type':'Question','name':f['q'],'acceptedAnswer':{'@type':'Answer','text':f['a']}} for f in faqs]})
     wordcount = len(re.findall(r'\S+',json.dumps(sections)))
-    output = head(p.get('seoTitle',p['title']),p['description'],path,'article',''.join(map(schema,structured)))
+    visual_css = ''
+    if p.get('visuals'):
+        version = hashlib.sha256((ROOT/'css/article-visuals.css').read_bytes()).hexdigest()[:10]
+        visual_css = f'<link rel="stylesheet" href="/css/article-visuals.css?v={version}">'
+    output = head(p.get('seoTitle',p['title']),p['description'],path,'article',''.join(map(schema,structured))+visual_css)
     output += '<main id="main" class="content-wrap"><div class="breadcrumbs"><a href="/">Home</a> / <a href="/blog/">Blog</a> / '+E(p['category'])+'</div>'
     output += '<article><header class="article-head"><span class="eyebrow">'+E(p['category'])+'</span><h1>'+E(p['title'])+'</h1><p class="intro">'+E(p['description'])+'</p><div class="article-meta"><span>By the Blurts team</span><time datetime="'+published+'">'+date_label(published)+'</time><span>'+str(max(3,round(wordcount/210)))+' min read</span></div></header><div class="article-layout"><div class="article-body">'
     if p.get('notice'):
@@ -170,6 +175,9 @@ def article(p):
         for img in p.get('images',[]):
             if img.get('afterSection',1)==i:
                 output += figure(img)
+        for visual in p.get('visuals',[]):
+            if visual['afterSection']==i:
+                output += graphic(visual)
     output += '<section class="faq" aria-labelledby="questions"><h2 id="questions">Common questions</h2>'+''.join('<h3>'+E(f['q'])+'</h3><p>'+md(f['a'])+'</p>' for f in faqs)+'</section>'
     if p.get('sources'):
         source_note=p.get('sourceNote','Reviewed '+date_label(updated)+'. Product plans and availability can change.')

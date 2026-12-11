@@ -78,4 +78,4 @@ Technical checks do not establish search rankings, indexing, rich-result eligibi
 
 ## Focus article update — December 11, 2026
 
-The new Focus & attention collection adds three researched articles in all eight languages. Current totals are 47 blog articles, 464 HTML pages, 440 sitemap URLs, and 2,340 active translation units per catalog. Full technical validation passes; the existing owner-confirmation hold remains. Research, intent boundaries, and current validation details are in `focus-research.md`.
+The new Focus & attention collection adds three researched articles in all eight languages. Current totals are 47 blog articles, 464 HTML pages, 440 sitemap URLs, and 2,423 active translation units per catalog, including the labels for nine explanatory graphics. Full technical validation passes; the existing owner-confirmation hold remains. Research, intent boundaries, and current validation details are in `focus-research.md`.

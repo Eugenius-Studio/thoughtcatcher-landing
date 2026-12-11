@@ -45,3 +45,15 @@ These articles do not change the existing privacy/account confirmation hold in `
 - Browser: all 24 new article routes render with the expected language, one H1 and no horizontal overflow at 390px. Desktop article layout checked at 1280px; Japanese and German mobile layout visually inspected. No browser console errors observed.
 - Explore reaches the new three-card focus section. Switching to Spanish preserves `/blog/#focus` and the target section. Desktop library and Japanese mobile screenshots are saved in the task's review artifacts.
 - The local preview is retained at `http://127.0.0.1:8934/blog/#focus` for review. This check does not assert publication, Google indexing, rankings, native-speaker certification, or delivery of device notifications.
+
+## Explanatory graphics — December 11, 2026
+
+Added nine original diagrams, three per article, positioned alongside the advice they explain:
+
+- Focus: interruption routes and their boundaries; a choose/use/finish workflow; an example return note.
+- AI: an open prompt loop and a usable exit; a four-part prompt brief; a revise/verify/use decision guide.
+- Notifications: four alert destinations; the devices where a message may appear; a two-sided filter test with a separate reminder to check alarms.
+
+These are illustrative workflow graphics, not screenshots, data charts, or experimentally validated interventions. They introduce no new research claims or Blurts capabilities. Real HTML labels and captions are fully translated; decorative SVG icons and connectors are hidden from assistive technology. Semantic figures have visible accessible names. The diagrams use the existing theme tokens, adapt to narrow screens, have no animation or JavaScript dependency, and load their small stylesheet only on these three articles.
+
+Validation: all seven catalogs cover 2,423/2,423 active units, including 83 new graphic units each. Existing translations are preserved. All 72 figure instances have valid accessible names and decorative SVG attributes. Browser checks cover 24 article routes at 320px, 390px and 1280px (216 figure checks), with no horizontal overflow or layout errors. All nine English diagrams were visually reviewed; German and Japanese mobile layouts were inspected. No browser console errors observed. Full checks pass across 464 pages, 35,329 internal links/assets and 440 sitemap URLs; editorial checks cover 52 pages and 3,755 links/assets. Rebuilding leaves all 467 generated files unchanged. The existing privacy/account owner-confirmation warning is unchanged.

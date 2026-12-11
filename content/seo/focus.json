@@ -84,7 +84,83 @@
     "publishedAt": "2026-12-11",
     "updatedAt": "2026-12-11",
     "cta": false,
-    "publish": true
+    "publish": true,
+    "visuals": [
+      {
+        "id": "attention-routes",
+        "type": "routes",
+        "afterSection": 0,
+        "title": "Two ways attention leaves the task",
+        "caption": "Match the boundary to the source of the interruption.",
+        "items": [
+          {
+            "icon": "bell",
+            "label": "An alert arrives",
+            "response": {
+              "label": "Filter what gets through",
+              "text": "Keep a route for truly urgent messages."
+            }
+          },
+          {
+            "icon": "chat",
+            "label": "You open an AI detour",
+            "response": {
+              "label": "Define the output",
+              "text": "Give the conversation one job and a finish."
+            }
+          }
+        ],
+        "result": "Return to your chosen work"
+      },
+      {
+        "id": "focus-session",
+        "type": "steps",
+        "afterSection": 2,
+        "title": "A work session with a finish line",
+        "caption": "Keep the next period small enough to protect.",
+        "items": [
+          {
+            "icon": "target",
+            "label": "Choose",
+            "text": "Name one usable result."
+          },
+          {
+            "icon": "chat",
+            "label": "Use",
+            "text": "Give AI one bounded step."
+          },
+          {
+            "icon": "check",
+            "label": "Finish",
+            "text": "Check and apply the result."
+          }
+        ],
+        "note": "Keep urgent exceptions and your next message check explicit."
+      },
+      {
+        "id": "return-note",
+        "type": "note",
+        "afterSection": 5,
+        "kicker": "Example return note",
+        "title": "Leave yourself a way back in",
+        "caption": "A short note holds your place while you handle an interruption.",
+        "label": "Supplier comparison",
+        "items": [
+          {
+            "label": "Done",
+            "text": "Compared the prices."
+          },
+          {
+            "label": "Next",
+            "text": "Check whether supplier B includes delivery."
+          },
+          {
+            "label": "Open question",
+            "text": "What is the confirmed delivery date?"
+          }
+        ]
+      }
+    ]
   },
   {
     "slug": "use-ai-without-endless-prompts",
@@ -172,7 +248,78 @@
     "publishedAt": "2026-12-11",
     "updatedAt": "2026-12-11",
     "cta": false,
-    "publish": true
+    "publish": true,
+    "visuals": [
+      {
+        "id": "prompt-loop",
+        "type": "loop",
+        "afterSection": 0,
+        "title": "Give the conversation an exit",
+        "caption": "Another variation helps only when you know what it needs to fix.",
+        "items": [
+          "Draft",
+          "Another version",
+          "More options"
+        ],
+        "loopLabel": "Without a criterion, the loop stays open.",
+        "exit": {
+          "label": "A usable result",
+          "text": "Meets the brief → checked → moved into the real work."
+        }
+      },
+      {
+        "id": "prompt-brief",
+        "type": "brief",
+        "afterSection": 2,
+        "kicker": "Example prompt brief",
+        "title": "Four parts of a useful request",
+        "caption": "Use accurate facts you are permitted to share.",
+        "items": [
+          {
+            "icon": "note",
+            "label": "Output",
+            "text": "A short customer update."
+          },
+          {
+            "icon": "check",
+            "label": "Facts",
+            "text": "Delayed shipment. New date: Friday. No customer action needed."
+          },
+          {
+            "icon": "pause",
+            "label": "Constraints",
+            "text": "Under 120 words. No extra promises."
+          },
+          {
+            "icon": "target",
+            "label": "Acceptance criteria",
+            "text": "All three facts included. Nothing invented."
+          }
+        ]
+      },
+      {
+        "id": "prompt-decision",
+        "type": "decision",
+        "afterSection": 3,
+        "title": "Choose the next move",
+        "caption": "Decide what the answer needs before sending another prompt.",
+        "question": "Does the answer meet the brief?",
+        "items": [
+          {
+            "label": "No",
+            "text": "Name one specific defect, then revise."
+          },
+          {
+            "label": "Unsure",
+            "text": "Check the source or ask the person who can decide."
+          },
+          {
+            "label": "Yes",
+            "text": "Use the checked result and finish the task."
+          }
+        ]
+      }
+    ]
   },
   {
     "slug": "which-notifications-to-keep-on-while-working",
@@ -267,6 +414,83 @@
     "publishedAt": "2026-12-11",
     "updatedAt": "2026-12-11",
     "cta": false,
-    "publish": true
+    "publish": true,
+    "visuals": [
+      {
+        "id": "notification-sort",
+        "type": "matrix",
+        "afterSection": 1,
+        "title": "Give each alert a destination",
+        "caption": "Sort by what happens if the message waits.",
+        "items": [
+          {
+            "icon": "bell",
+            "label": "Immediate",
+            "text": "Needs action before your next check."
+          },
+          {
+            "icon": "clock",
+            "label": "Review later",
+            "text": "Useful, but can wait until the agreed time."
+          },
+          {
+            "icon": "pause",
+            "label": "Off",
+            "text": "Optional noise you do not need."
+          },
+          {
+            "icon": "question",
+            "label": "Clarify",
+            "text": "Marked urgent, but the consequence is unclear."
+          }
+        ]
+      },
+      {
+        "id": "notification-surfaces",
+        "type": "devices",
+        "afterSection": 3,
+        "title": "One message, several places to check",
+        "caption": "Silencing one device does not prove the alert is quiet everywhere.",
+        "label": "An incoming notification",
+        "items": [
+          {
+            "icon": "phone",
+            "label": "Phone",
+            "text": "People, apps and mode settings."
+          },
+          {
+            "icon": "computer",
+            "label": "Computer",
+            "text": "Browser and desktop app alerts."
+          },
+          {
+            "icon": "watch",
+            "label": "Watch",
+            "text": "Mirrored or independent alerts."
+          }
+        ],
+        "note": "Review the relevant settings on each surface you use."
+      },
+      {
+        "id": "notification-test",
+        "type": "test",
+        "afterSection": 4,
+        "title": "Test both sides of the filter",
+        "caption": "Use an ordinary test period before relying on the setup.",
+        "items": [
+          {
+            "icon": "bell",
+            "label": "A chosen urgent contact",
+            "text": "The alert reaches a device you notice."
+          },
+          {
+            "icon": "pause",
+            "label": "A nonurgent example",
+            "text": "The alert waits or stays silent as intended."
+          }
+        ],
+        "note": "Check alarms and important reminders separately, too."
+      }
+    ]
   }
 ]

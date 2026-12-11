@@ -9523,7 +9523,8 @@
     "kind": "html",
     "text": "Output",
     "pages": [
-      "/blog/blurts-vs-otter.html"
+      "/blog/blurts-vs-otter.html",
+      "/blog/use-ai-without-endless-prompts.html"
     ]
   },
   {
@@ -12880,6 +12881,16 @@
     ]
   },
   {
+    "id": "07a3fc404075",
+    "kind": "html",
+    "text": "Visual guide",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
+      "/blog/use-ai-without-endless-prompts.html",
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
     "id": "07efc3952fe1",
     "kind": "html",
     "text": "<span>By the Blurts team</span> <time datetime=\"2026-12-11\">December 11, 2026</time> <span>4 min read</span>",
@@ -12890,9 +12901,25 @@
     ]
   },
   {
+    "id": "0c4e16fc0b69",
+    "kind": "html",
+    "text": "Check and apply the result.",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
     "id": "0fc99936fcea",
     "kind": "html",
     "text": "Use AI for a bounded step, then apply the answer",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "11a6767d5674",
+    "kind": "html",
+    "text": "Done",
     "pages": [
       "/blog/how-to-stay-focused-with-ai-and-notifications.html"
     ]
@@ -12914,6 +12941,22 @@
     ]
   },
   {
+    "id": "1ff57a29d7c9",
+    "kind": "html",
+    "text": "Next",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "2259099f2a1d",
+    "kind": "html",
+    "text": "Define the output",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
     "id": "2553b1f7560a",
     "kind": "html",
     "text": "For a first attempt, fifteen minutes may be manageable. That is an example, not a scientifically optimal focus interval. Pick a duration that fits your responsibilities, including any scheduled check-in. A short period with a realistic boundary gives you a clearer experiment than promising yourself an interruption-free afternoon that your job cannot support.",
@@ -12922,9 +12965,25 @@
     ]
   },
   {
+    "id": "2acc31cc8801",
+    "kind": "html",
+    "text": "A short note holds your place while you handle an interruption.",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
     "id": "2d18a0caaa46",
     "kind": "text",
     "text": "Not necessarily. Try using it for one defined step, then return to the work and check the result. If a particular use adds more reviewing and switching than it saves, leave that use out of your next work period.",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "37cacf6b856a",
+    "kind": "html",
+    "text": "Supplier comparison",
     "pages": [
       "/blog/how-to-stay-focused-with-ai-and-notifications.html"
     ]
@@ -12972,12 +13031,28 @@
     ]
   },
   {
+    "id": "4a5533eecfc9",
+    "kind": "html",
+    "text": "Keep urgent exceptions and your next message check explicit.",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
     "id": "4bebb630e532",
     "kind": "text",
     "text": "Read How to use AI without getting stuck in endless prompts",
     "pages": [
       "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/"
+    ]
+  },
+  {
+    "id": "54cb31ecfa78",
+    "kind": "html",
+    "text": "Name one usable result.",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
     ]
   },
   {
@@ -13018,6 +13093,14 @@
     ]
   },
   {
+    "id": "5e2aa854a29b",
+    "kind": "html",
+    "text": "Give the conversation one job and a finish.",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
     "id": "61156fa20eca",
     "kind": "html",
     "text": "Capture the side task without opening a second project",
@@ -13034,6 +13117,30 @@
     ]
   },
   {
+    "id": "63c126662447",
+    "kind": "html",
+    "text": "Return to your chosen work",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "6500da24a566",
+    "kind": "html",
+    "text": "Give AI one bounded step.",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "6bc737ba83f0",
+    "kind": "html",
+    "text": "Keep the next period small enough to protect.",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
     "id": "748cd4336d01",
     "kind": "html",
     "text": "These are two different routes away from the task. A notification arrives without an invitation at that moment. An AI conversation may begin as a useful request and expand because each answer makes another question available. Turning off alerts addresses the first route. Giving the conversation a specific deliverable and a stopping point addresses the second. Neither requires treating every tool as an enemy.",
@@ -13045,6 +13152,22 @@
     "id": "7687b5d7dd6a",
     "kind": "html",
     "text": "First action: the file, paragraph, or question to start with.",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "79b70236a074",
+    "kind": "html",
+    "text": "What is the confirmed delivery date?",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "79ba85e8fb8d",
+    "kind": "html",
+    "text": "Keep a route for truly urgent messages.",
     "pages": [
       "/blog/how-to-stay-focused-with-ai-and-notifications.html"
     ]
@@ -13083,6 +13206,22 @@
     ]
   },
   {
+    "id": "90bb31cd72f5",
+    "kind": "html",
+    "text": "Example return note",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "90c45a2265e5",
+    "kind": "html",
+    "text": "Filter what gets through",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
     "id": "93383c6398f5",
     "kind": "text",
     "text": "How do I stay focused when AI and notifications are constantly fighting for my attention?",
@@ -13095,6 +13234,14 @@
     "id": "9583fe526b7c",
     "kind": "html",
     "text": "Next review: when you will check everything else.",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "9605eead791b",
+    "kind": "html",
+    "text": "Compared the prices.",
     "pages": [
       "/blog/how-to-stay-focused-with-ai-and-notifications.html"
     ]
@@ -13142,9 +13289,49 @@
     ]
   },
   {
+    "id": "a6c7a84baa67",
+    "kind": "html",
+    "text": "Finish",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
     "id": "a7dec62ea162",
     "kind": "html",
     "text": "Allowed interruption: who or what genuinely needs an immediate response.",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "aae56170375c",
+    "kind": "html",
+    "text": "An alert arrives",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "b3cadd9b0650",
+    "kind": "html",
+    "text": "Check whether supplier B includes delivery.",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "b911e8b8d5d6",
+    "kind": "html",
+    "text": "You open an AI detour",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "b9f44c1a58d6",
+    "kind": "html",
+    "text": "Two ways attention leaves the task",
     "pages": [
       "/blog/how-to-stay-focused-with-ai-and-notifications.html"
     ]
@@ -13186,9 +13373,25 @@
     ]
   },
   {
+    "id": "c36d819e7bc6",
+    "kind": "html",
+    "text": "Use",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
     "id": "c42b229510ac",
     "kind": "html",
     "text": "<a href=\"#separate-incoming-interruptions-from-the-detours-you-open\">Separate incoming interruptions from the detours you open</a>",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "c7f937836f5d",
+    "kind": "html",
+    "text": "Choose",
     "pages": [
       "/blog/how-to-stay-focused-with-ai-and-notifications.html"
     ]
@@ -13233,6 +13436,22 @@
       "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/use-ai-without-endless-prompts.html",
       "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "daae360e3558",
+    "kind": "html",
+    "text": "Open question",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "db174f316b1a",
+    "kind": "html",
+    "text": "A work session with a finish line",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
     ]
   },
   {
@@ -13281,6 +13500,22 @@
     "id": "f0ccc334a4ef",
     "kind": "html",
     "text": "<a href=\"https://carystothart.com/publications/attentional-cost-cell-phone-notification\">Stothart et al. (2015): notification experiment and author explanation</a>",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "f33ee0b4495c",
+    "kind": "html",
+    "text": "Match the boundary to the source of the interruption.",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "f5a324fdb6bb",
+    "kind": "html",
+    "text": "Leave yourself a way back in",
     "pages": [
       "/blog/how-to-stay-focused-with-ai-and-notifications.html"
     ]
@@ -15586,9 +15821,41 @@
     ]
   },
   {
+    "id": "14b8eb198e6a",
+    "kind": "html",
+    "text": "Use the checked result and finish the task.",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
     "id": "165facd5cf28",
     "kind": "text",
     "text": "How many prompts should I allow myself?",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "17bf0a339dcf",
+    "kind": "html",
+    "text": "Use accurate facts you are permitted to share.",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "1e476bfa6c1c",
+    "kind": "html",
+    "text": "Without a criterion, the loop stays open.",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "1ea442a134b2",
+    "kind": "html",
+    "text": "No",
     "pages": [
       "/blog/use-ai-without-endless-prompts.html"
     ]
@@ -15602,9 +15869,33 @@
     ]
   },
   {
+    "id": "240edad75816",
+    "kind": "html",
+    "text": "Another version",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
     "id": "2a5122944daa",
     "kind": "html",
     "text": "Decide what the answer needs to change",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "2aabf3169482",
+    "kind": "html",
+    "text": "Four parts of a useful request",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "2b59190cc5bd",
+    "kind": "html",
+    "text": "Constraints",
     "pages": [
       "/blog/use-ai-without-endless-prompts.html"
     ]
@@ -15618,6 +15909,22 @@
     ]
   },
   {
+    "id": "30c70aab5938",
+    "kind": "html",
+    "text": "A short customer update.",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "3683709dabc0",
+    "kind": "html",
+    "text": "Facts",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
     "id": "4129ed022e66",
     "kind": "html",
     "text": "Put the result back where the work gets finished",
@@ -15626,9 +15933,25 @@
     ]
   },
   {
+    "id": "41694fefb84f",
+    "kind": "html",
+    "text": "Name one specific defect, then revise.",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
     "id": "45c6bba80245",
     "kind": "html",
     "text": "AI can save work and still create work to review",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "476a835df526",
+    "kind": "html",
+    "text": "Delayed shipment. New date: Friday. No customer action needed.",
     "pages": [
       "/blog/use-ai-without-endless-prompts.html"
     ]
@@ -15645,6 +15968,14 @@
     "id": "4ebe1c18835f",
     "kind": "html",
     "text": "<a href=\"#give-each-follow-up-a-specific-purpose\">Give each follow-up a specific purpose</a>",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "51d4c9cd006c",
+    "kind": "html",
+    "text": "Under 120 words. No extra promises.",
     "pages": [
       "/blog/use-ai-without-endless-prompts.html"
     ]
@@ -15722,6 +16053,14 @@
     ]
   },
   {
+    "id": "78aa38c4c20f",
+    "kind": "html",
+    "text": "Give the conversation an exit",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
     "id": "79af3a01e67b",
     "kind": "html",
     "text": "For example: “Draft a customer update under 120 words using only these approved facts: the shipment is delayed, the revised date is Friday, and no action is needed from the customer. Include all three facts and avoid promising compensation. Flag anything missing rather than inventing it.” This is a hypothetical brief; use only accurate facts and information you are allowed to share.",
@@ -15738,9 +16077,25 @@
     ]
   },
   {
+    "id": "7f5bdea86164",
+    "kind": "html",
+    "text": "Example prompt brief",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
     "id": "82e7f9092f99",
     "kind": "html",
     "text": "<a href=\"#ai-can-save-work-and-still-create-work-to-review\">AI can save work and still create work to review</a>",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "85a39ab345d6",
+    "kind": "html",
+    "text": "Yes",
     "pages": [
       "/blog/use-ai-without-endless-prompts.html"
     ]
@@ -15757,6 +16112,22 @@
     "id": "87aa5f36c4b9",
     "kind": "html",
     "text": "For factual work, consult the underlying source, calculation, or record. Asking the same assistant whether it is certain is not an independent check. For a message, confirm names, dates, and commitments before sending. Then perform the real finishing action: save the draft for review, submit the document, or send the approved message through the normal process.",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "8d6e0dc416ac",
+    "kind": "html",
+    "text": "A usable result",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "9309d245533e",
+    "kind": "html",
+    "text": "Meets the brief → checked → moved into the real work.",
     "pages": [
       "/blog/use-ai-without-endless-prompts.html"
     ]
@@ -15818,6 +16189,30 @@
     ]
   },
   {
+    "id": "bc79cdffbaa8",
+    "kind": "html",
+    "text": "More options",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "cba22dbd8abf",
+    "kind": "html",
+    "text": "All three facts included. Nothing invented.",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "d237fbc1a647",
+    "kind": "html",
+    "text": "Choose the next move",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
     "id": "d445f70ab4be",
     "kind": "html",
     "text": "Give each follow-up a specific purpose",
@@ -15826,9 +16221,33 @@
     ]
   },
   {
+    "id": "d47a36f4f055",
+    "kind": "html",
+    "text": "Acceptance criteria",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
     "id": "d9c4ac0c8a0e",
     "kind": "html",
     "text": "Use four pieces of information: the output, the supplied facts, the constraints, and the acceptance criteria. You do not need a special prompt formula. You need a request that makes a useful answer distinguishable from an interesting detour.",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "dc6f5b8b6e8d",
+    "kind": "html",
+    "text": "Decide what the answer needs before sending another prompt.",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "df18af6ba484",
+    "kind": "html",
+    "text": "Unsure",
     "pages": [
       "/blog/use-ai-without-endless-prompts.html"
     ]
@@ -15845,6 +16264,38 @@
     "id": "e7af87ac1083",
     "kind": "html",
     "text": "When the answer misses the brief, identify the defect before replying. “Move the revised date into the first sentence” asks for an observable change. “Make it better” leaves the destination open. If the assistant offers extra analyses, decide whether one is necessary for the result you promised.",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "ebca66ffc6de",
+    "kind": "html",
+    "text": "Another variation helps only when you know what it needs to fix.",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "ebf12ef47cf5",
+    "kind": "html",
+    "text": "Draft",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "ecef5bb51cf4",
+    "kind": "html",
+    "text": "Does the answer meet the brief?",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "f7c926ecd484",
+    "kind": "html",
+    "text": "Check the source or ask the person who can decide.",
     "pages": [
       "/blog/use-ai-without-endless-prompts.html"
     ]
@@ -16098,6 +16549,14 @@
     ]
   },
   {
+    "id": "0cdda9e3feb9",
+    "kind": "html",
+    "text": "Needs action before your next check.",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
     "id": "0d1703984d41",
     "kind": "html",
     "text": "Check the other surfaces where messages appear: your computer, browser, watch, and the app’s own notification preferences. Muting one device does not prove that the same alert is silent everywhere. Make a reversible change to one group of unnecessary alerts, then observe what actually happens during a normal work period.",
@@ -16109,6 +16568,14 @@
     "id": "0dd6d0cc9db6",
     "kind": "html",
     "text": "Turn off: promotions and optional activity alerts you do not want requesting attention.",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "1162ac86bd33",
+    "kind": "html",
+    "text": "People, apps and mode settings.",
     "pages": [
       "/blog/which-notifications-to-keep-on-while-working.html"
     ]
@@ -16162,6 +16629,22 @@
     ]
   },
   {
+    "id": "4434d9d242ea",
+    "kind": "html",
+    "text": "Review later",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "45063fd09777",
+    "kind": "html",
+    "text": "The alert waits or stays silent as intended.",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
     "id": "4c22477dbbed",
     "kind": "html",
     "text": "Choose an ordinary time to test with someone whose messages should get through. Confirm that the alert reaches the device you will actually notice. Also check that a nonurgent example behaves as intended. Keep alarms and any reminders you rely on in the review; do not infer their behavior from a single successful message test.",
@@ -16173,6 +16656,22 @@
     "id": "535ad33aac1b",
     "kind": "html",
     "text": "Research and official device documentation checked December 11, 2026. Settings vary by platform and version. The suggested notification review is a practical adaptation, not a guarantee of attention, productivity, or message delivery.",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "5551ef1400e7",
+    "kind": "html",
+    "text": "One message, several places to check",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "5ad4dea9466a",
+    "kind": "html",
+    "text": "A chosen urgent contact",
     "pages": [
       "/blog/which-notifications-to-keep-on-while-working.html"
     ]
@@ -16194,9 +16693,41 @@
     ]
   },
   {
+    "id": "63dceb8800b2",
+    "kind": "html",
+    "text": "Phone",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "64e9acc696c9",
+    "kind": "html",
+    "text": "Clarify",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "666d8c2883ef",
+    "kind": "html",
+    "text": "Optional noise you do not need.",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
     "id": "66e4a49261e0",
     "kind": "html",
     "text": "Which Notifications Should You Keep On at Work? | Blurts",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "6f7194886e59",
+    "kind": "html",
+    "text": "Give each alert a destination",
     "pages": [
       "/blog/which-notifications-to-keep-on-while-working.html"
     ]
@@ -16213,6 +16744,14 @@
     "id": "724bac6a5eb8",
     "kind": "html",
     "text": "<a href=\"#handle-the-checking-you-initiate-yourself\">Handle the checking you initiate yourself</a>",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "76ed42d22129",
+    "kind": "html",
+    "text": "Computer",
     "pages": [
       "/blog/which-notifications-to-keep-on-while-working.html"
     ]
@@ -16242,6 +16781,14 @@
     ]
   },
   {
+    "id": "8de717dce17e",
+    "kind": "html",
+    "text": "Sort by what happens if the message waits.",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
     "id": "8ea759d7b2a9",
     "kind": "html",
     "text": "Keep immediate: a chosen contact or event that needs action before the next check.",
@@ -16266,6 +16813,14 @@
     ]
   },
   {
+    "id": "9564e92bdcd3",
+    "kind": "html",
+    "text": "Silencing one device does not prove the alert is quiet everywhere.",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
     "id": "965e0fffebc8",
     "kind": "html",
     "text": "Keep an interruption when waiting would create a real problem before your next planned check. Review useful but nonurgent updates at a chosen time. Turn off alerts that do not support a responsibility you want to keep. These decisions depend on the work period and the people relying on you, not on which app has the loudest badge.",
@@ -16277,6 +16832,22 @@
     "id": "a0224c1c50b5",
     "kind": "text",
     "text": "Should I turn off every notification?",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "a71e75732446",
+    "kind": "html",
+    "text": "Watch",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "a94efdb727ac",
+    "kind": "html",
+    "text": "A nonurgent example",
     "pages": [
       "/blog/which-notifications-to-keep-on-while-working.html"
     ]
@@ -16306,6 +16877,14 @@
     ]
   },
   {
+    "id": "b8715d6a07a3",
+    "kind": "html",
+    "text": "Browser and desktop app alerts.",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
     "id": "b8bd6fb039d5",
     "kind": "html",
     "text": "In <a href=\"https://static1.squarespace.com/static/57a40c19414fb54f51f8095f/t/685daca461a93c25f5b3dabe/1750969509917/2019%2BFitz%2BBatching.pdf\">Fitz and colleagues’ randomized notification-batching study</a>, the analysis included 237 smartphone users in India. Three daily notification batches improved some self-reported outcomes compared with normal delivery. Removing delivery entirely increased some anxiety and phone-related fear-of-missing-out measures. Participants could still open their apps. The short study does not establish an ideal schedule for every job, and feeling more productive is not the same as measured work output.",
@@ -16325,6 +16904,14 @@
     "id": "ba683b2fd78a",
     "kind": "html",
     "text": "<a href=\"#sort-examples-from-your-own-day\">Sort examples from your own day</a>",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "bef645b9a157",
+    "kind": "html",
+    "text": "An incoming notification",
     "pages": [
       "/blog/which-notifications-to-keep-on-while-working.html"
     ]
@@ -16354,6 +16941,14 @@
     ]
   },
   {
+    "id": "c85657e08eb7",
+    "kind": "html",
+    "text": "Use an ordinary test period before relying on the setup.",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
     "id": "c881290e8c76",
     "kind": "html",
     "text": "Test the exceptions before relying on them",
@@ -16370,6 +16965,62 @@
     ]
   },
   {
+    "id": "ca7981b46ecf",
+    "kind": "html",
+    "text": "Off",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "cf9b5f9b03ed",
+    "kind": "html",
+    "text": "Check alarms and important reminders separately, too.",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "da466f57880e",
+    "kind": "html",
+    "text": "Marked urgent, but the consequence is unclear.",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "dbf7fb2c674f",
+    "kind": "html",
+    "text": "Test both sides of the filter",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "df3ac965bfbb",
+    "kind": "html",
+    "text": "The alert reaches a device you notice.",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "e39f3665b58f",
+    "kind": "html",
+    "text": "Review the relevant settings on each surface you use.",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "ed6cb007a0d0",
+    "kind": "html",
+    "text": "Immediate",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
     "id": "ef47f8bf6a0a",
     "kind": "text",
     "text": "It was one condition in a particular study, not a universal recommendation. Choose a routine that meets your response obligations and evaluate both useful work and missed messages.",
@@ -16378,9 +17029,25 @@
     ]
   },
   {
+    "id": "f0daaa9d5fbe",
+    "kind": "html",
+    "text": "Mirrored or independent alerts.",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
     "id": "f4ecbc01c88e",
     "kind": "html",
     "text": "An AI chat can become another place to check for something new. Give it a defined job using the <a href=\"/blog/use-ai-without-endless-prompts.html\">bounded AI workflow</a>. After several work periods, review missed obligations as well as interruptions avoided. Keep the settings that fit both. If a necessary alert failed, repair that route before extending the quiet periods.",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "f5f85633d5c4",
+    "kind": "html",
+    "text": "Useful, but can wait until the agreed time.",
     "pages": [
       "/blog/which-notifications-to-keep-on-while-working.html"
     ]

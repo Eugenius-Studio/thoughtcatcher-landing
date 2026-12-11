@@ -27,6 +27,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Как пользоваться ИИ и не застревать в бесконечных запросах", "description": "Дайте ИИ-помощнику чёткую задачу, способ оценить ответ и точку остановки. Практический процесс превращения ответов в завершённую работу.", "datePublished": "2026-12-11T12:00:00-05:00", "dateModified": "2026-12-11T12:00:00-05:00", "mainEntityOfPage": "https://blurts.app/ru/blog/use-ai-without-endless-prompts.html", "author": {"@type": "Organization", "name": "Команда Blurts", "url": "https://blurts.app/ru/"}, "publisher": {"@type": "Organization", "name": "Blurts", "url": "https://blurts.app/ru/"}, "inLanguage": "ru", "articleSection": "Концентрация и внимание"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://blurts.app/ru/"}, {"@type": "ListItem", "position": 2, "name": "Блог", "item": "https://blurts.app/ru/blog/"}, {"@type": "ListItem", "position": 3, "name": "Как пользоваться ИИ и не застревать в бесконечных запросах", "item": "https://blurts.app/ru/blog/use-ai-without-endless-prompts.html"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Сколько запросов стоит себе разрешать?", "acceptedAnswer": {"@type": "Answer", "text": "Универсального полезного числа нет. Давайте каждому следующему запросу цель и останавливайтесь, когда результат отвечает вашим требованиям. Сложная задача может потребовать нескольких уточнений; повторяющиеся варианты без критерия — другая проблема."}}, {"@type": "Question", "name": "Можно ли больше доверять ответу после просьбы к ИИ проверить его?", "acceptedAnswer": {"@type": "Answer", "text": "Второй проход может выявить проблему, но это не независимая проверка. Сверяйте значимые факты с первоисточником, записями или расчётом, который можете проверить сами."}}]}</script>
+<link rel="stylesheet" href="/css/article-visuals.css?v=9887074ffa">
 <!-- i18n-head:start --><link rel="alternate" hreflang="en" href="https://blurts.app/blog/use-ai-without-endless-prompts.html"><link rel="alternate" hreflang="es" href="https://blurts.app/es/blog/use-ai-without-endless-prompts.html"><link rel="alternate" hreflang="de" href="https://blurts.app/de/blog/use-ai-without-endless-prompts.html"><link rel="alternate" hreflang="ko" href="https://blurts.app/ko/blog/use-ai-without-endless-prompts.html"><link rel="alternate" hreflang="ja" href="https://blurts.app/ja/blog/use-ai-without-endless-prompts.html"><link rel="alternate" hreflang="ru" href="https://blurts.app/ru/blog/use-ai-without-endless-prompts.html"><link rel="alternate" hreflang="fr" href="https://blurts.app/fr/blog/use-ai-without-endless-prompts.html"><link rel="alternate" hreflang="pt-BR" href="https://blurts.app/pt-BR/blog/use-ai-without-endless-prompts.html"><link rel="alternate" hreflang="x-default" href="https://blurts.app/blog/use-ai-without-endless-prompts.html"><meta property="og:locale" content="ru_RU"><link rel="stylesheet" href="/css/i18n.css?v=84b7d42a3a"><script>window.BLURTS_LANGUAGE="ru";window.BLURTS_STRINGS={"Get Blurts for {platform}": "Скачать Blurts для {platform}", "Also on {platform}.": "Также для {platform}.", "Session ID: {id}": "ID сеанса: {id}", "Authorization Failed": "Авторизация не удалась", "Something went wrong during authorization.": "Во время авторизации произошла ошибка.", "Need help?": "Нужна помощь?", "Please close this page and try signing in to Blurts again.": "Закройте страницу и попробуйте снова войти в Blurts.", "Missing Authorization Code": "Код авторизации отсутствует", "We didn't receive an authorization code from Notion.": "Мы не получили код авторизации от Notion.", "What to do:": "Что делать:", "Close this page and try signing in to Blurts again. If the problem persists, please restart the Blurts app.": "Закройте страницу и попробуйте снова войти в Blurts. Если проблема сохраняется, перезапустите приложение.", "Authorization Successful!": "Авторизация выполнена!", "Opening Blurts app...": "Открываем приложение Blurts…", "App didn't open?": "Приложение не открылось?", "If the Blurts app didn't open automatically, please open it manually. You can close this page now.": "Если Blurts не открылся автоматически, откройте приложение вручную. Эту страницу можно закрыть.", "Network error. Please try again or email us directly at support@blurts.app": "Ошибка сети. Попробуйте снова или напишите напрямую на support@blurts.app", "Language": "Язык", "Choose your language": "Выберите язык", "App screenshots are shown in their original language.": "Скриншоты приложения показаны на исходном языке."};
 function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.keys(values||{}).forEach(function(k){text=text.split('{'+k+'}').join(values[k]);});return text;}
 </script><script defer src="/js/i18n.js?v=a052dee056"></script><!-- i18n-head:end --></head>
@@ -78,6 +79,45 @@ function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.key
 <p>Вы попросили помочь написать короткое сообщение о текущем положении дел. Помощник предлагает три версии. Вы просите более тёплую, затем более короткую, затем более уверенную. Каждая выглядит правдоподобно, но ни одна не доходит до людей, которые ждут новостей. Разговор стал занятием без ясного завершения.</p>
 <p>Перед следующим запросом определите, какое решение или рабочий результат должен изменить ответ. «Помоги мне написать» может продолжаться бесконечно. «Подготовь короткое сообщение о задержке, новой дате и том, что нужно сделать клиенту» даёт материал для проверки. Решите, какие факты должны быть верными, а какие варианты формулировок — лишь вопрос предпочтений.</p>
 </section>
+<figure class="editorial-visual visual-kind-loop" aria-labelledby="prompt-loop-title">
+<figcaption>
+<span class="visual-kicker">Наглядное руководство</span>
+<h3 id="prompt-loop-title">Предусмотрите выход из разговора</h3>
+<p>Ещё один вариант полезен только тогда, когда вы знаете, что он должен исправить.</p>
+</figcaption>
+<div class="visual-loop">
+<div class="visual-loop-track">
+<span>Черновик</span>
+<svg class="visual-arrow" viewbox="0 0 32 24" width="32" height="24" aria-hidden="true" focusable="false">
+<path d="M2 12h26m-8-7 8 7-8 7" fill="none" stroke="currentColor" stroke-width="1.5"></path>
+</svg>
+<span>Ещё одна версия</span>
+<svg class="visual-arrow" viewbox="0 0 32 24" width="32" height="24" aria-hidden="true" focusable="false">
+<path d="M2 12h26m-8-7 8 7-8 7" fill="none" stroke="currentColor" stroke-width="1.5"></path>
+</svg>
+<span>Больше вариантов</span>
+<svg class="visual-arrow" viewbox="0 0 32 24" width="32" height="24" aria-hidden="true" focusable="false">
+<path d="M2 12h26m-8-7 8 7-8 7" fill="none" stroke="currentColor" stroke-width="1.5"></path>
+</svg>
+</div>
+<div class="visual-loop-return" aria-hidden="true">
+<svg viewbox="0 0 480 30" preserveaspectratio="none" aria-hidden="true" focusable="false">
+<path d="M468 0v14H12V3m-6 7 6-7 6 7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 5"></path>
+</svg>
+</div>
+<p>Без критерия цикл остаётся открытым.</p>
+</div>
+<div class="visual-exit">
+<svg class="visual-icon" viewbox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="16" cy="16" r="11"></circle>
+<path d="m10 16 4 4 8-9"></path>
+</svg>
+<div>
+<strong>Пригодный результат</strong>
+<p>Соответствует заданию → проверен → перенесён в реальную работу.</p>
+</div>
+</div>
+</figure>
 <section aria-labelledby="ai-can-save-work-and-still-create-work-to-review">
 <h2 id="ai-can-save-work-and-still-create-work-to-review">ИИ может сокращать объём работы и одновременно создавать материал для проверки</h2>
 <p>ИИ сам по себе не обязательно отвлекает. В <a href="https://www.microsoft.com/en-us/research/publication/shifting-work-patterns-with-generative-ai/">шестимесячном рандомизированном полевом эксперименте с участием примерно 6000 работников</a> доступ к встроенному ИИ-инструменту изменил некоторые индивидуальные рабочие привычки, включая время на почту, тогда как статистически значимого изменения времени встреч не было. Эти результаты относятся к конкретному внедрению на рабочих местах; они не обещают, что каждая сессия чата экономит время.</p>
@@ -90,6 +130,47 @@ function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.key
 <p>Например: «Подготовь сообщение клиенту объёмом менее 120 слов, используя только эти согласованные факты: отправка задерживается, новая дата — пятница, от клиента никаких действий не требуется. Включи все три факта и не обещай компенсацию. Отметь недостающие сведения, а не придумывай их». Это условный пример задания; используйте только точные факты и информацию, которой вам разрешено делиться.</p>
 <p>Ограничение полезно, потому что его можно оценить. Содержит ли черновик нужные факты? Не появляется ли в нём обещание, которое вы не можете дать? Понимает ли получатель, что будет дальше? Эти вопросы дают следующей правке основание.</p>
 </section>
+<figure class="editorial-visual visual-kind-brief" aria-labelledby="prompt-brief-title">
+<figcaption>
+<span class="visual-kicker">Пример краткого задания для ИИ</span>
+<h3 id="prompt-brief-title">Четыре части полезного запроса</h3>
+<p>Используйте точные факты, которыми вам разрешено делиться.</p>
+</figcaption>
+<div class="visual-grid">
+<div class="visual-tile">
+<svg class="visual-icon" viewbox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M8 4h12l5 5v19H8V4ZM20 4v6h5M12 15h9M12 20h7"></path>
+</svg>
+<strong>Результат</strong>
+<p>Короткое сообщение клиенту.</p>
+</div>
+<div class="visual-tile">
+<svg class="visual-icon" viewbox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="16" cy="16" r="11"></circle>
+<path d="m10 16 4 4 8-9"></path>
+</svg>
+<strong>Факты</strong>
+<p>Отправка задерживается. Новая дата — пятница. От клиента действий не требуется.</p>
+</div>
+<div class="visual-tile">
+<svg class="visual-icon" viewbox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="16" cy="16" r="11"></circle>
+<path d="M12 11v10M20 11v10"></path>
+</svg>
+<strong>Ограничения</strong>
+<p>Менее 120 слов. Без дополнительных обещаний.</p>
+</div>
+<div class="visual-tile">
+<svg class="visual-icon" viewbox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="16" cy="16" r="11"></circle>
+<circle cx="16" cy="16" r="6"></circle>
+<circle cx="16" cy="16" r="1"></circle>
+</svg>
+<strong>Критерии принятия</strong>
+<p>Все три факта включены. Ничего не придумано.</p>
+</div>
+</div>
+</figure>
 <section aria-labelledby="give-each-follow-up-a-specific-purpose">
 <h2 id="give-each-follow-up-a-specific-purpose">Дайте каждому следующему запросу конкретную цель</h2>
 <p>Когда ответ не соответствует заданию, определите недостаток до следующей реплики. «Перенеси новую дату в первое предложение» требует наблюдаемого изменения. «Сделай лучше» оставляет цель открытой. Если помощник предлагает дополнительные разборы, решите, нужен ли какой-либо из них для обещанного вами результата.</p>
@@ -101,6 +182,43 @@ function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.key
 <li>Останавливайтесь, когда ответ пригоден к использованию, а у ещё одного варианта нет ясной цели.</li>
 </ul>
 </section>
+<figure class="editorial-visual visual-kind-decision" aria-labelledby="prompt-decision-title">
+<figcaption>
+<span class="visual-kicker">Наглядное руководство</span>
+<h3 id="prompt-decision-title">Выберите следующий шаг</h3>
+<p>Решите, чего не хватает ответу, прежде чем отправлять новый запрос.</p>
+</figcaption>
+<div class="visual-question">
+<svg class="visual-icon" viewbox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="16" cy="16" r="11"></circle>
+<path d="M12 12a4 4 0 0 1 8 0c0 4-4 3-4 6M16 22v.1"></path>
+</svg>
+<strong>Ответ соответствует заданию?</strong>
+</div>
+<ul class="visual-branches">
+<li>
+<span class="visual-branch-label">Нет</span>
+<svg class="visual-arrow" viewbox="0 0 32 24" width="32" height="24" aria-hidden="true" focusable="false">
+<path d="M2 12h26m-8-7 8 7-8 7" fill="none" stroke="currentColor" stroke-width="1.5"></path>
+</svg>
+<p>Назовите один конкретный недостаток, затем доработайте.</p>
+</li>
+<li>
+<span class="visual-branch-label">Неясно</span>
+<svg class="visual-arrow" viewbox="0 0 32 24" width="32" height="24" aria-hidden="true" focusable="false">
+<path d="M2 12h26m-8-7 8 7-8 7" fill="none" stroke="currentColor" stroke-width="1.5"></path>
+</svg>
+<p>Проверьте источник или спросите человека, который может решить.</p>
+</li>
+<li>
+<span class="visual-branch-label">Да</span>
+<svg class="visual-arrow" viewbox="0 0 32 24" width="32" height="24" aria-hidden="true" focusable="false">
+<path d="M2 12h26m-8-7 8 7-8 7" fill="none" stroke="currentColor" stroke-width="1.5"></path>
+</svg>
+<p>Используйте проверенный результат и завершите задачу.</p>
+</li>
+</ul>
+</figure>
 <section aria-labelledby="put-the-result-back-where-the-work-gets-finished">
 <h2 id="put-the-result-back-where-the-work-gets-finished">Перенесите результат туда, где работа будет завершена</h2>
 <p>Скопируйте пригодный материал в настоящее письмо, документ или задачу. Проверьте его там, в контексте. Абзац, хорошо выглядевший в чате, может повторять предыдущий раздел или не содержать детали, нужной получателю. Разберитесь с этими конкретными проблемами, не пересматривая всё задание заново.</p>
