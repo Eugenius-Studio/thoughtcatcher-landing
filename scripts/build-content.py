@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'content/seo'
 ORIGIN = 'https://blurts.app'
 DATE = '2026-11-09'
-REVIEW_DATE = '2026-12-06'
+REVIEW_DATE = '2026-12-11'
 CSS_VERSION = hashlib.sha256((ROOT/'css/content.css').read_bytes()).hexdigest()[:10]
 E = html.escape
 
@@ -28,7 +28,8 @@ all_features = load('features.json')
 features = [p for p in all_features if p.get('status', 'current') not in ('preview', 'blocked', 'draft') and p.get('publish', True)]
 alternatives = [p for p in load('alternatives.json') if p.get('publish', True)]
 brain = [p for p in load('brain.json') if p.get('publish', True)]
-articles = comparisons + features + alternatives + brain
+focus = [p for p in load('focus.json') if p.get('publish', True)]
+articles = comparisons + features + alternatives + brain + focus
 for p in comparisons:
     p['category'] = 'Comparison'
 for p in features:
@@ -37,6 +38,8 @@ for p in alternatives:
     p['category'] = 'Alternatives'
 for p in brain:
     p['category'] = 'Brain & behavior'
+for p in focus:
+    p['category'] = 'Focus & attention'
 
 def date_label(value):
     from datetime import date
@@ -58,7 +61,7 @@ LOGO = '<svg viewBox="0 0 48 48" aria-hidden="true"><g fill="var(--orange)"><rec
 
 def header(current=''):
     links = ''.join(f'<a href="{url}"' + (' aria-current="page"' if current == url else '') + f'>{label}</a>' for url, label in [('/features/', 'Features'), ('/compare/', 'Compare'), ('/blog/', 'Blog')])
-    return '<header class="site-header"><nav class="site-nav" aria-label="Primary"><a class="site-brand" href="/" aria-label="Blurts home">' + LOGO + 'blurts</a><div class="site-links">' + links + '<details class="site-menu"><summary>Explore<svg class="menu-caret" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="menu-links"><a href="/use-cases/">Use cases</a><a href="/features/#integrations">Integrations</a><a href="/blog/#alternatives">App alternatives</a><a href="/blog/#brain">Brain &amp; behavior</a><a href="/blog/#guides">Practical guides</a><a href="/#how">How it works</a><a href="/#lang">Languages</a><a href="/#price">Pricing</a><a href="/#qs">Questions</a></div></details></div><a class="site-cta" href="/#start" onclick="gtag(\'event\',\'click\',{event_category:\'Nav\',event_label:\'Get Blurts\'});">Get Blurts</a></nav></header>'
+    return '<header class="site-header"><nav class="site-nav" aria-label="Primary"><a class="site-brand" href="/" aria-label="Blurts home">' + LOGO + 'blurts</a><div class="site-links">' + links + '<details class="site-menu"><summary>Explore<svg class="menu-caret" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="menu-links"><a href="/use-cases/">Use cases</a><a href="/features/#integrations">Integrations</a><a href="/blog/#focus">Focus &amp; attention</a><a href="/blog/#alternatives">App alternatives</a><a href="/blog/#brain">Brain &amp; behavior</a><a href="/blog/#guides">Practical guides</a><a href="/#how">How it works</a><a href="/#lang">Languages</a><a href="/#price">Pricing</a><a href="/#qs">Questions</a></div></details></div><a class="site-cta" href="/#start" onclick="gtag(\'event\',\'click\',{event_category:\'Nav\',event_label:\'Get Blurts\'});">Get Blurts</a></nav></header>'
 
 def integration(p):
     return any(t in p['slug'] for t in ('notion', 'google-tasks', 'microsoft-planner'))
@@ -78,7 +81,7 @@ def footer():
     groups = [('Compare', [(href(p), 'vs ' + p['competitor']) for p in comparisons]),
               ('Features', [('/features/', 'All Blurts features')] + [(href(p), p.get('navTitle', p['title'].split(':')[0])) for p in features if not integration(p) and p.get('category') != 'Account guide'][:7] + [(href(p), p['navTitle']) for p in features if p.get('category') == 'Account guide']),
               ('Integrations', [(href(p), p.get('navTitle', p['title'].split(':')[0])) for p in features if integration(p)]),
-              ('Use cases & guides', [('/use-cases/', 'Find your workflow'),('/blog/#alternatives','App alternatives'),('/blog/#brain','Brain & behavior')] + [(href(p), guide_labels.get(p['slug'],p['title'])) for p in GUIDES[:5]])]
+              ('Use cases & guides', [('/use-cases/', 'Find your workflow'),('/blog/#focus','Focus & attention'),('/blog/#alternatives','App alternatives'),('/blog/#brain','Brain & behavior')] + [(href(p), guide_labels.get(p['slug'],p['title'])) for p in GUIDES[:5]])]
     cols = ''.join('<div class="footer-column"><h2>' + label + '</h2><ul>' + ''.join(f'<li><a href="{url}">{E(text)}</a></li>' for url,text in links) + '</ul></div>' for label,links in groups)
     return '<footer class="discovery-footer" aria-label="Explore Blurts"><div class="footer-columns">' + cols + '</div><div class="footer-base"><span>© 2026 Blurts · Say it messy. Get it back clean.</span><span><a href="/privacy.html">Privacy</a> · <a href="mailto:support@blurts.app">Support</a></span></div></footer>'
 
@@ -190,7 +193,7 @@ def article(p):
       'blurts-vs-notion':['notion-integration','voice-to-tasks'],
       'blurts-vs-google-tasks':['google-tasks-integration','natural-language-due-dates'],
       'blurts-vs-microsoft-to-do':['microsoft-planner-integration','voice-to-tasks']}
-    editorial_peers = [x['slug'] for x in (alternatives if p in alternatives else brain) if x['slug']!=p['slug']] if p in alternatives or p in brain else []
+    editorial_peers = [x['slug'] for x in (alternatives if p in alternatives else focus if p in focus else brain) if x['slug']!=p['slug']] if p in alternatives or p in brain or p in focus else []
     wanted = p.get('related', editorial_peers or related_map.get(p['slug'],['voice-to-tasks','lens-task-filters','edit-complete-tasks']))
     related = [x for k in wanted for x in articles if x['slug']==k and x['slug']!=p['slug']][:2]
     output += '<section class="related"><h2>Keep exploring</h2>'+cards(related)+'</section></main>'+footer()+'</body></html>'
@@ -244,7 +247,8 @@ def main():
     collection('/compare/','Choose the workflow you will use.','Seven detailed Blurts comparisons, with competitor strengths, practical trade-offs, and a way to test each choice in your own day.','Compare task capture',
       '<section class="index-section"><h2>Start with the app you already use.</h2><p class="section-intro">Voice capture is available in several of these products. The useful question is what happens to the task after you speak.</p>'+cards(comparisons)+'</section>',comparisons)
     collection('/blog/','Less to carry in your head.','Practical guides to capturing thoughts, choosing a task workflow, and getting more from Blurts.','The Blurts library',
-      '<div class="jump-links"><a href="#comparisons">Comparisons</a><a href="#alternatives">App alternatives</a><a href="#brain">Brain &amp; behavior</a><a href="#features">Feature guides</a><a href="#guides">Practical guides</a></div>'
+      '<div class="jump-links"><a href="#focus">Focus &amp; attention</a><a href="#comparisons">Comparisons</a><a href="#alternatives">App alternatives</a><a href="#brain">Brain &amp; behavior</a><a href="#features">Feature guides</a><a href="#guides">Practical guides</a></div>'
+      +section('focus','Stay with the work you chose.','Practical ways to use AI, control interruptions, and return to a task.',focus)
       +section('comparisons','Make an informed choice.','Honest comparisons of capture, planning, and the work of switching.',comparisons)
       +section('alternatives','Find a close replacement.','Alternatives chosen for the job you already do, with practical differences to check before switching.',alternatives)
       +section('brain','Understand the mind behind the list.','Plain-language explanations of attention, memory, motivation, and ideas, grounded in research and its limits.',brain)
@@ -280,7 +284,7 @@ def main():
     ET.indent(tree,space='  ')
     tree.write(ROOT/'sitemap.xml',encoding='utf-8',xml_declaration=True)
     (DATA/'generated-paths.json').write_text(json.dumps(['/','/blog/','/features/','/compare/','/use-cases/']+[href(p) for p in articles],indent=2)+'\n')
-    print(f'Built {len(comparisons)} comparisons, {len(features)} feature guides, {len(alternatives)} alternatives articles, {len(brain)} brain articles, and 4 indexes; updated {len(GUIDES)} existing guides.')
+    print(f'Built {len(comparisons)} comparisons, {len(features)} feature guides, {len(alternatives)} alternatives articles, {len(brain)} brain articles, {len(focus)} focus articles, and 4 indexes; updated {len(GUIDES)} existing guides.')
 
 if __name__=='__main__':
     main()

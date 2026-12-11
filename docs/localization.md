@@ -1,18 +1,19 @@
 # Website localization and editorial expansion
 
-Prepared December 6, 2026, on `codex/site-localization`, based on `bd8e347` (the merged homepage SEO update). The existing static HTML architecture and GitHub Pages hosting are retained.
+Initially prepared December 6, 2026, on `codex/site-localization`, based on `bd8e347`. Updated December 11 on `codex/ai-attention-articles`, based on `f93806b` (the merged localization rollout). The existing static HTML architecture and GitHub Pages hosting are retained.
 
 ## Scope
 
-English plus Spanish (`es`), German (`de`), Korean (`ko`), Japanese (`ja`), Russian (`ru`), French (`fr`), and Brazilian Portuguese (`pt-BR`). Each of the 55 English pages has an equivalent localized route: 440 HTML pages, including 24 non-indexable OAuth/payment utility pages. The sitemap contains the remaining 416 URLs.
+English plus Spanish (`es`), German (`de`), Korean (`ko`), Japanese (`ja`), Russian (`ru`), French (`fr`), and Brazilian Portuguese (`pt-BR`). Each of the 58 English pages has an equivalent localized route: 464 HTML pages, including 24 non-indexable OAuth/payment utility pages. The sitemap contains the remaining 440 URLs.
 
-The blog contains 44 English articles, each available in all eight languages:
+The blog contains 47 English articles, each available in all eight languages:
 
 - Seven Blurts competitor comparisons.
 - Fifteen feature/account guides, including the new shared grocery list guide.
 - Seven existing practical productivity guides.
 - Five independent alternatives guides: Apple Notes, Google Keep, Todoist, Microsoft To Do, and Things 3.
 - Ten articles on everyday attention, memory, task selection, creativity, and sleep timing.
+- Three articles on staying focused around AI and notifications.
 
 The alternatives guides compare three or four close substitutes, explain tradeoffs, disclose Blurts authorship, and do not insert an unrelated Blurts recommendation. No similarity percentages or comparative performance measurements are invented. The research articles distinguish laboratory findings from everyday applications and retain sample sizes and study limitations. See `alternatives-research.md` and `brain-research.md` for sources and review notes.
 
@@ -22,7 +23,7 @@ Insights and task breakdown remain unpublished, as requested. Shared grocery beh
 
 Use Python 3.9 or newer; all build and validation scripts use the standard library.
 
-1. Edit English content. Generated articles live in `content/seo/{comparisons,features,alternatives,brain}.json`; legacy pages are edited in their HTML source.
+1. Edit English content. Generated articles live in `content/seo/{comparisons,features,alternatives,brain,focus}.json`; legacy pages are edited in their HTML source.
 2. Run `python3 scripts/build-content.py` to regenerate English article and index pages.
 3. Run `python3 scripts/localize.py extract` to update the translation source catalog.
 4. Translate every new or changed unit in each of the seven `content/i18n/<language>.json` catalogs. Preserve all inline tags, attributes, links, and runtime placeholders. A unit ID is derived from its normalized English text. Unused old IDs may remain safely until a deliberate cleanup.
@@ -74,3 +75,7 @@ Technical checks do not establish search rankings, indexing, rich-result eligibi
 - The Spanish library has 7 comparison, 5 alternatives, 10 brain, 15 feature, and 7 practical-guide cards. Explore links reach the new sections. Switching language after clicking an article's table of contents preserves the selected section. Escape closes the language menu. No browser console errors were observed in the final pass.
 - The OAuth error-path check renders supplied markup as literal text and localizes the message. No successful authorization, billing, or deletion request was submitted as part of website QA.
 - `--release` fails with exactly the expected owner-confirmation hold; it is not a production-release pass.
+
+## Focus article update — December 11, 2026
+
+The new Focus & attention collection adds three researched articles in all eight languages. Current totals are 47 blog articles, 464 HTML pages, 440 sitemap URLs, and 2,340 active translation units per catalog. Full technical validation passes; the existing owner-confirmation hold remains. Research, intent boundaries, and current validation details are in `focus-research.md`.

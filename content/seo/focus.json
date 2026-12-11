@@ -1,0 +1,272 @@
+[
+  {
+    "slug": "how-to-stay-focused-with-ai-and-notifications",
+    "title": "How do I stay focused when AI and notifications are constantly fighting for my attention?",
+    "seoTitle": "How to Stay Focused with AI and Notifications",
+    "description": "A practical plan for staying focused around AI tools and notifications: choose one outcome, limit interruptions, capture side tasks, and return to the work.",
+    "sections": [
+      {
+        "heading": "Start with one finish line and one rule for interruptions",
+        "paragraphs": [
+          "Choose a concrete result for your next work period, give AI one defined job, and let only genuinely time-sensitive messages interrupt you. Keep a place to capture other tasks without starting them. When you get pulled away, return to the next action you wrote down. You can try this in one ordinary work session; you do not need to rebuild your entire productivity system first.",
+          "For example, your result might be “send a draft recommendation comparing two suppliers.” That gives you a way to judge every new input. A missing delivery date may deserve attention now. A suggestion to explore five more suppliers may be useful later. The difference is what helps you finish the work you actually chose."
+        ]
+      },
+      {
+        "heading": "Separate incoming interruptions from the detours you open",
+        "paragraphs": [
+          "You open a document, ask an AI assistant for help with the opening, and notice a message banner. After replying, you ask for another version of the opening. The answer suggests a new angle, so you investigate that too. Half an hour later, you have more material and the same unfinished document.",
+          "These are two different routes away from the task. A notification arrives without an invitation at that moment. An AI conversation may begin as a useful request and expand because each answer makes another question available. Turning off alerts addresses the first route. Giving the conversation a specific deliverable and a stopping point addresses the second. Neither requires treating every tool as an enemy.",
+          "In [Stothart and colleagues’ notification experiment](https://carystothart.com/publications/attentional-cost-cell-phone-notification), alerts affected performance on a laboratory attention task even when participants did not handle their phones. The text-message result had a baseline caveat, and the study did not test AI chat or everyday report writing. It supports taking the arrival of an alert seriously; it does not establish a universal recovery time."
+        ]
+      },
+      {
+        "heading": "Make the next work period small enough to protect",
+        "paragraphs": [
+          "Write what will exist when the period ends: a checked calculation, a rough paragraph, or an answer sent to someone. “Work on the project” leaves too many possible directions. Keep the relevant document open and remove unrelated tabs from view. If your role requires frequent responses, choose a smaller period and agree on how truly urgent requests will reach you.",
+          "For a first attempt, fifteen minutes may be manageable. That is an example, not a scientifically optimal focus interval. Pick a duration that fits your responsibilities, including any scheduled check-in. A short period with a realistic boundary gives you a clearer experiment than promising yourself an interruption-free afternoon that your job cannot support."
+        ],
+        "bullets": [
+          "Result: one usable piece of work.",
+          "First action: the file, paragraph, or question to start with.",
+          "Allowed interruption: who or what genuinely needs an immediate response.",
+          "Next review: when you will check everything else."
+        ]
+      },
+      {
+        "heading": "Use AI for a bounded step, then apply the answer",
+        "paragraphs": [
+          "Before opening the assistant, write the request in terms of the current obstacle. “List three missing facts in this supplier comparison; do not add new suppliers” is easier to finish than “help me think about this decision.” Use only information you are permitted to share with the tool.",
+          "After the answer, choose an action: use a verified part, ask one targeted clarification, or set it aside. Move useful material into the document where the work will be finished. If you keep requesting variations without being able to say what is wrong with the current version, define that criterion before asking again. The [guide to avoiding endless AI prompts](/blog/use-ai-without-endless-prompts.html) develops this workflow in more detail."
+        ]
+      },
+      {
+        "heading": "Capture the side task without opening a second project",
+        "paragraphs": [
+          "A real obligation may appear while you work: book the appointment, ask about Friday, replace the printer paper. Put the action in one place you will review. A short note can be enough. Add the person, object, or timing needed to understand it later, then return to the document.",
+          "If speaking is easier, [Blurts can turn a short recording into tasks](/blog/voice-to-tasks.html) that you review. Use that for capturing intentions; notification controls still belong to your device or other apps. If reaching for your phone usually starts another detour, use a nearby paper note during the work period and process it afterward. Choose the capture method that lets you return most reliably."
+        ]
+      },
+      {
+        "heading": "Make returning part of the plan",
+        "paragraphs": [
+          "When an interruption is necessary, leave a one-line return note if you can: “Compared prices; next check whether supplier B includes delivery.” On return, read it before opening the inbox or assistant again. If the interruption changed the priority, update the plan deliberately. Our article on [returning after interruptions](/blog/why-your-brain-struggles-to-return-after-interruptions.html) explains the research behind preparing a return.",
+          "At the end, record what you produced and what pulled you away. Did an alert break through, did you check messages voluntarily, or did an AI answer expand the task? Change the part that actually failed. For the next attempt, you might remove one alert, narrow one prompt, or make the first action more specific. Judge the experiment by usable work and whether important responsibilities were met, not by achieving perfect concentration."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Should I stop using AI to stay focused?",
+        "a": "Not necessarily. Try using it for one defined step, then return to the work and check the result. If a particular use adds more reviewing and switching than it saves, leave that use out of your next work period."
+      },
+      {
+        "q": "What if I need to stay reachable?",
+        "a": "Keep an agreed route for urgent requests and schedule ordinary message checks around a realistic work period. The right boundary depends on your role; it does not require becoming unavailable to everyone."
+      },
+      {
+        "q": "Can a task app block distracting notifications?",
+        "a": "Task capture and notification filtering are different functions. This guide uses Blurts for recording intentions, and device or app settings for controlling alerts. It does not claim that Blurts blocks other apps or notifications."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Stothart et al. (2015): notification experiment and author explanation",
+        "url": "https://carystothart.com/publications/attentional-cost-cell-phone-notification"
+      }
+    ],
+    "related": [
+      "use-ai-without-endless-prompts",
+      "which-notifications-to-keep-on-while-working"
+    ],
+    "sourceNote": "Research checked December 11, 2026. The suggested work session is an editorial experiment, not a tested treatment or a scientifically optimal schedule. The cited notification study did not test generative AI.",
+    "category": "Focus & attention",
+    "publishedAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "cta": false,
+    "publish": true
+  },
+  {
+    "slug": "use-ai-without-endless-prompts",
+    "title": "How to use AI without getting stuck in endless prompts",
+    "seoTitle": "Use AI Without Getting Stuck in Endless Prompts",
+    "description": "Give an AI assistant a clear job, a way to judge the answer, and a stopping point. A practical workflow for turning responses into finished work.",
+    "sections": [
+      {
+        "heading": "Decide what the answer needs to change",
+        "paragraphs": [
+          "You asked for help writing a short update. The assistant offers three versions. You ask for a warmer one, then a shorter one, then one that sounds more confident. Each version seems plausible, but none reaches the people waiting for the update. The conversation has become an activity with no clear finish.",
+          "Before the next prompt, identify the decision or artifact the answer should change. “Help me write” could continue indefinitely. “Draft a short update explaining the delay, the revised date, and what the customer needs to do” gives you something to inspect. Decide which facts must be correct and which wording choices are merely preferences."
+        ]
+      },
+      {
+        "heading": "AI can save work and still create work to review",
+        "paragraphs": [
+          "AI is not inherently a distraction. In a [six-month randomized field experiment involving about 6,000 workers](https://www.microsoft.com/en-us/research/publication/shifting-work-patterns-with-generative-ai/), access to an integrated AI tool changed some individual work patterns, including email time, while meeting time did not change significantly. Those findings concern that workplace deployment; they do not promise that every chat session saves time.",
+          "A separate [survey of 319 knowledge workers by Lee and colleagues](https://www.microsoft.com/en-us/research/publication/the-impact-of-generative-ai-on-critical-thinking-self-reported-reductions-in-cognitive-effort-and-confidence-effects-from-a-survey-of-knowledge-workers/) examined 936 reported examples of AI use. Participants described work shifting toward checking information, integrating responses, and overseeing the task. Greater confidence in AI was associated with less reported critical-thinking engagement. This was a self-report survey, not an experiment demonstrating that AI causes loss of attention or thinking ability.",
+          "For your own workflow, count the work after generation too. If the tool produces six alternatives, somebody still has to compare them. If it introduces new facts, somebody has to verify them. Ask for the amount and kind of material you can actually use for the current task."
+        ]
+      },
+      {
+        "heading": "Write a compact brief before you open the chat",
+        "paragraphs": [
+          "Use four pieces of information: the output, the supplied facts, the constraints, and the acceptance criteria. You do not need a special prompt formula. You need a request that makes a useful answer distinguishable from an interesting detour.",
+          "For example: “Draft a customer update under 120 words using only these approved facts: the shipment is delayed, the revised date is Friday, and no action is needed from the customer. Include all three facts and avoid promising compensation. Flag anything missing rather than inventing it.” This is a hypothetical brief; use only accurate facts and information you are allowed to share.",
+          "The constraint is useful because you can evaluate it. Does the draft contain the necessary facts? Does it introduce a commitment you cannot make? Does the recipient know what happens next? Those questions give the next revision a reason."
+        ]
+      },
+      {
+        "heading": "Give each follow-up a specific purpose",
+        "paragraphs": [
+          "When the answer misses the brief, identify the defect before replying. “Move the revised date into the first sentence” asks for an observable change. “Make it better” leaves the destination open. If the assistant offers extra analyses, decide whether one is necessary for the result you promised.",
+          "When you are genuinely exploring, let the session explore. Give it a different finish line: three plausible approaches with their main tradeoffs, for example. Then stop generating long enough to choose. Exploration and production can both be useful, but knowing which one you are doing makes it easier to notice when the conversation has drifted."
+        ],
+        "bullets": [
+          "Revise when the answer misses a stated requirement.",
+          "Verify when an important claim needs an authoritative source.",
+          "Ask a person when a missing decision or permission cannot come from the model.",
+          "Stop when the answer is usable and another variation has no clear purpose."
+        ]
+      },
+      {
+        "heading": "Put the result back where the work gets finished",
+        "paragraphs": [
+          "Copy the usable material into the actual email, document, or task. Check it there, in context. A paragraph that looked good in chat may repeat the previous section or omit a detail the recipient needs. Work through those concrete issues instead of reopening the entire brief.",
+          "For factual work, consult the underlying source, calculation, or record. Asking the same assistant whether it is certain is not an independent check. For a message, confirm names, dates, and commitments before sending. Then perform the real finishing action: save the draft for review, submit the document, or send the approved message through the normal process."
+        ]
+      },
+      {
+        "heading": "Test one use of AI on a comparable task",
+        "paragraphs": [
+          "Pick a recurring task you understand well enough to assess. Try the compact brief and record the total time through checking and integration, the number of useful revisions, and whether the result was usable. Compare it with a similar task done in your usual way. Differences in difficulty matter, so treat the comparison as a practical observation rather than a scientific result.",
+          "Keep the use that helps with the actual bottleneck. Narrow or remove the use that mainly creates more material to sort. If notification banners are interrupting the experiment, use the separate [notification guide](/blog/which-notifications-to-keep-on-while-working.html). For a complete work-session setup, return to [staying focused with AI and notifications](/blog/how-to-stay-focused-with-ai-and-notifications.html)."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How many prompts should I allow myself?",
+        "a": "There is no universal useful number. Give each follow-up a purpose and stop when the result meets your requirements. A difficult task may need several clarifications; repeated variations without a criterion are a different problem."
+      },
+      {
+        "q": "Can I trust an answer more after asking the AI to check it?",
+        "a": "A second pass may reveal an issue, but it is not independent verification. Check consequential facts against the original source, records, or a calculation you can inspect."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Dillon et al. (2025): Shifting Work Patterns with Generative AI",
+        "url": "https://www.microsoft.com/en-us/research/publication/shifting-work-patterns-with-generative-ai/"
+      },
+      {
+        "label": "Lee et al. (2025): survey of AI use and critical thinking",
+        "url": "https://www.microsoft.com/en-us/research/publication/the-impact-of-generative-ai-on-critical-thinking-self-reported-reductions-in-cognitive-effort-and-confidence-effects-from-a-survey-of-knowledge-workers/"
+      }
+    ],
+    "related": [
+      "how-to-stay-focused-with-ai-and-notifications",
+      "which-notifications-to-keep-on-while-working"
+    ],
+    "sourceNote": "Research checked December 11, 2026. The field experiment and self-report survey address different questions. The example brief and stopping rules are editorial workflow suggestions, not interventions tested in those studies.",
+    "category": "Focus & attention",
+    "publishedAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "cta": false,
+    "publish": true
+  },
+  {
+    "slug": "which-notifications-to-keep-on-while-working",
+    "title": "Which notifications should you keep on while working?",
+    "seoTitle": "Which Notifications Should You Keep On at Work?",
+    "description": "Reduce notification overload without missing the people who need you. Sort alerts by consequence, set exceptions, and test a realistic checking routine.",
+    "sections": [
+      {
+        "heading": "Decide what cannot wait until your next check",
+        "paragraphs": [
+          "Keep an interruption when waiting would create a real problem before your next planned check. Review useful but nonurgent updates at a chosen time. Turn off alerts that do not support a responsibility you want to keep. These decisions depend on the work period and the people relying on you, not on which app has the loudest badge.",
+          "A support worker on duty, a parent waiting for a school call, and someone editing a report have different requirements. Start with those requirements. A notification setup works when it protects useful work while still delivering the messages you actually need in time."
+        ]
+      },
+      {
+        "heading": "Sort examples from your own day",
+        "paragraphs": [
+          "Look at a recent set of ordinary alerts and ask what would have happened if each had waited. Avoid declaring an entire messaging app urgent: the same app can carry an immediate request, a project update, and an unrelated conversation. Where the service allows it, make distinctions between people, channels, or notification types.",
+          "Write a short rule for each group. That makes it possible to test the setup and explain it to someone who expects a reply. If everything goes in the immediate group, inspect the real response expectations before adding more filters."
+        ],
+        "bullets": [
+          "Keep immediate: a chosen contact or event that needs action before the next check.",
+          "Review later: updates you need to read but can safely leave until the agreed time.",
+          "Turn off: promotions and optional activity alerts you do not want requesting attention.",
+          "Clarify: messages marked urgent whose actual deadline or consequence is unclear."
+        ]
+      },
+      {
+        "heading": "A checking routine is an experiment, not a universal timetable",
+        "paragraphs": [
+          "In [Fitz and colleagues’ randomized notification-batching study](https://static1.squarespace.com/static/57a40c19414fb54f51f8095f/t/685daca461a93c25f5b3dabe/1750969509917/2019%2BFitz%2BBatching.pdf), the analysis included 237 smartphone users in India. Three daily notification batches improved some self-reported outcomes compared with normal delivery. Removing delivery entirely increased some anxiety and phone-related fear-of-missing-out measures. Participants could still open their apps. The short study does not establish an ideal schedule for every job, and feeling more productive is not the same as measured work output.",
+          "Choose review times around your actual response obligations. For one person, checking after a short writing period is reasonable. For another, a shared inbox needs continuous coverage by someone on the team. You can use a schedule for one category of messages while keeping another category immediate. Keep important commitments visible when judging whether the arrangement helps."
+        ]
+      },
+      {
+        "heading": "Translate the rules into your device settings",
+        "paragraphs": [
+          "On iPhone, Apple documents [Focus controls for selected people and apps](https://support.apple.com/en-ie/guide/iphone/iph21d43af5b/27/ios/27). Open Settings, choose Focus and the profile you want, then review People and Apps. Check whether you are allowing selected senders or silencing selected senders; those choices have different effects. Review any time-sensitive or intelligent breakthrough options rather than assuming all alerts will be filtered identically.",
+          "On Android, Google documents [Modes and Do Not Disturb notification filters](https://support.google.com/android/answer/9069335?hl=en). On supported versions, look in Settings for Modes, select a mode, and review the people, apps, alarms, and other interruptions it permits. Menu names and capabilities vary by device and Android version. Use the manufacturer’s instructions if your settings differ.",
+          "Check the other surfaces where messages appear: your computer, browser, watch, and the app’s own notification preferences. Muting one device does not prove that the same alert is silent everywhere. Make a reversible change to one group of unnecessary alerts, then observe what actually happens during a normal work period."
+        ]
+      },
+      {
+        "heading": "Test the exceptions before relying on them",
+        "paragraphs": [
+          "Choose an ordinary time to test with someone whose messages should get through. Confirm that the alert reaches the device you will actually notice. Also check that a nonurgent example behaves as intended. Keep alarms and any reminders you rely on in the review; do not infer their behavior from a single successful message test.",
+          "For teammates, make the response arrangement concrete: “I will check the channel after this draft; call me if the delivery is blocked before then.” An agreement about what qualifies is more useful than a vague promise to be less available. If your work cannot support delayed replies, use a handoff or a smaller protected period instead."
+        ]
+      },
+      {
+        "heading": "Handle the checking you initiate yourself",
+        "paragraphs": [
+          "If alerts are quiet but you keep opening the inbox, another notification setting may not address the obstacle. Notice what prompted the check: uncertainty about a reply, a difficult sentence, or a habit of looking during pauses. Write the concern down or define the missing next action, then return to the work until the next agreed check.",
+          "An AI chat can become another place to check for something new. Give it a defined job using the [bounded AI workflow](/blog/use-ai-without-endless-prompts.html). After several work periods, review missed obligations as well as interruptions avoided. Keep the settings that fit both. If a necessary alert failed, repair that route before extending the quiet periods."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Should I turn off every notification?",
+        "a": "Not by default. Preserve the contacts, alarms, and events you rely on, and decide which other alerts can wait. Test the actual behavior of your chosen exceptions."
+      },
+      {
+        "q": "Is checking messages three times a day the best schedule?",
+        "a": "It was one condition in a particular study, not a universal recommendation. Choose a routine that meets your response obligations and evaluate both useful work and missed messages."
+      },
+      {
+        "q": "Why do I still check my phone when notifications are off?",
+        "a": "Opening an app yourself is different from responding to an alert. Identify the reason for that check and decide whether it requires an action now, a note for later, or a clearer next step in your current work."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fitz et al. (2019): Batching smartphone notifications can improve well-being",
+        "url": "https://static1.squarespace.com/static/57a40c19414fb54f51f8095f/t/685daca461a93c25f5b3dabe/1750969509917/2019%2BFitz%2BBatching.pdf"
+      },
+      {
+        "label": "Apple: allow or silence notifications for a Focus on iPhone",
+        "url": "https://support.apple.com/en-ie/guide/iphone/iph21d43af5b/27/ios/27"
+      },
+      {
+        "label": "Google: Modes and Do Not Disturb on Android",
+        "url": "https://support.google.com/android/answer/9069335?hl=en"
+      }
+    ],
+    "related": [
+      "how-to-stay-focused-with-ai-and-notifications",
+      "why-your-brain-struggles-to-return-after-interruptions"
+    ],
+    "sourceNote": "Research and official device documentation checked December 11, 2026. Settings vary by platform and version. The suggested notification review is a practical adaptation, not a guarantee of attention, productivity, or message delivery.",
+    "category": "Focus & attention",
+    "publishedAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "cta": false,
+    "publish": true
+  }
+]

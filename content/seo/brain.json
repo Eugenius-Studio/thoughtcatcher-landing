@@ -626,7 +626,7 @@
     "description": "How attention residue differs from rebuilding your place in a task, what interruption studies measured, and a practical way to leave yourself a useful restart note.",
     "category": "Brain & behavior",
     "publishedAt": "2026-12-06",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-11",
     "cta": false,
     "sourceNote": "Research checked December 5, 2026. Studies distinguish performance on the interrupting task from later resumption of the original task. The suggested restart note is a practical adaptation, not a guaranteed recovery time.",
     "sections": [
@@ -699,6 +699,10 @@
         "label": "Trafton et al. (2003): Preparing to resume an interrupted task",
         "url": "https://gregtrafton.com/papers/preparing.to.resume.pdf"
       }
+    ],
+    "related": [
+      "how-to-stay-focused-with-ai-and-notifications",
+      "why-writing-tasks-down-helps-your-brain"
     ]
   },
   {

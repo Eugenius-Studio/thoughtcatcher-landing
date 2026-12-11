@@ -810,6 +810,15 @@
     ]
   },
   {
+    "id": "095d7dda960c",
+    "kind": "text",
+    "text": "How to use AI without getting stuck in endless prompts",
+    "pages": [
+      "/blog/",
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
     "id": "0c7143fe9397",
     "kind": "html",
     "text": "<a href=\"/blog/blurts-vs-apple-reminders.html\">Blurts vs Apple Reminders and Siri: when built-in capture is enough</a>",
@@ -833,8 +842,18 @@
       "/blog/why-your-brain-gets-ideas-in-the-shower-or-on-a-walk.html",
       "/blog/why-your-brain-keeps-unfinished-tasks-in-mind.html",
       "/blog/why-your-brain-likes-tasks-at-night.html",
-      "/blog/why-your-brain-puts-urgent-tasks-before-important-work.html",
-      "/blog/why-your-brain-struggles-to-return-after-interruptions.html"
+      "/blog/why-your-brain-puts-urgent-tasks-before-important-work.html"
+    ]
+  },
+  {
+    "id": "10e6829051cf",
+    "kind": "html",
+    "text": "<span>From the Blurts team</span> <span>Reviewed December 11, 2026</span>",
+    "pages": [
+      "/blog/",
+      "/compare/",
+      "/features/",
+      "/use-cases/"
     ]
   },
   {
@@ -943,6 +962,14 @@
     ]
   },
   {
+    "id": "2e717ea73225",
+    "kind": "html",
+    "text": "Stay with the work you chose.",
+    "pages": [
+      "/blog/"
+    ]
+  },
+  {
     "id": "30b2ec6beed2",
     "kind": "text",
     "text": "Read See live words while recording in Blurts",
@@ -975,8 +1002,7 @@
       "/blog/why-your-brain-gets-ideas-in-the-shower-or-on-a-walk.html",
       "/blog/why-your-brain-keeps-unfinished-tasks-in-mind.html",
       "/blog/why-your-brain-likes-tasks-at-night.html",
-      "/blog/why-your-brain-puts-urgent-tasks-before-important-work.html",
-      "/blog/why-your-brain-struggles-to-return-after-interruptions.html"
+      "/blog/why-your-brain-puts-urgent-tasks-before-important-work.html"
     ]
   },
   {
@@ -1121,6 +1147,7 @@
     "text": "Brain &amp; behavior",
     "pages": [
       "/blog/",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-your-brain-avoids-overwhelming-tasks.html",
       "/blog/why-your-brain-chooses-easy-tasks.html",
@@ -1131,17 +1158,6 @@
       "/blog/why-your-brain-likes-tasks-at-night.html",
       "/blog/why-your-brain-puts-urgent-tasks-before-important-work.html",
       "/blog/why-your-brain-struggles-to-return-after-interruptions.html"
-    ]
-  },
-  {
-    "id": "626003cacc39",
-    "kind": "html",
-    "text": "<span>From the Blurts team</span> <span>Reviewed December 6, 2026</span>",
-    "pages": [
-      "/blog/",
-      "/compare/",
-      "/features/",
-      "/use-cases/"
     ]
   },
   {
@@ -1174,6 +1190,15 @@
       "/blog/multilingual-task-capture.html",
       "/features/",
       "/use-cases/"
+    ]
+  },
+  {
+    "id": "6c0c22e2ec1b",
+    "kind": "text",
+    "text": "Which notifications should you keep on while working?",
+    "pages": [
+      "/blog/",
+      "/blog/which-notifications-to-keep-on-while-working.html"
     ]
   },
   {
@@ -1276,6 +1301,17 @@
     ]
   },
   {
+    "id": "7da1c81e13ee",
+    "kind": "html",
+    "text": "<a href=\"/blog/how-to-stay-focused-with-ai-and-notifications.html\">How do I stay focused when AI and notifications are constantly fighting for my attention?</a>",
+    "pages": [
+      "/blog/",
+      "/blog/use-ai-without-endless-prompts.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
+      "/blog/why-your-brain-struggles-to-return-after-interruptions.html"
+    ]
+  },
+  {
     "id": "7e9aa4ff2c43",
     "kind": "text",
     "text": "Why your brain gets ideas just before you fall asleep",
@@ -1307,7 +1343,8 @@
     "kind": "text",
     "text": "Read Why your brain struggles to return after interruptions",
     "pages": [
-      "/blog/"
+      "/blog/",
+      "/blog/which-notifications-to-keep-on-while-working.html"
     ]
   },
   {
@@ -1315,7 +1352,8 @@
     "kind": "html",
     "text": "<a href=\"/blog/why-your-brain-struggles-to-return-after-interruptions.html\">Why your brain struggles to return after interruptions</a>",
     "pages": [
-      "/blog/"
+      "/blog/",
+      "/blog/which-notifications-to-keep-on-while-working.html"
     ]
   },
   {
@@ -1333,6 +1371,7 @@
     "text": "How attention residue differs from rebuilding your place in a task, what interruption studies measured, and a practical way to leave yourself a useful restart note.",
     "pages": [
       "/blog/",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-your-brain-struggles-to-return-after-interruptions.html"
     ]
   },
@@ -1385,6 +1424,17 @@
     ]
   },
   {
+    "id": "8d8dfe10c094",
+    "kind": "text",
+    "text": "Read How do I stay focused when AI and notifications are constantly fighting for my attention?",
+    "pages": [
+      "/blog/",
+      "/blog/use-ai-without-endless-prompts.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
+      "/blog/why-your-brain-struggles-to-return-after-interruptions.html"
+    ]
+  },
+  {
     "id": "93eb7e7eda84",
     "kind": "html",
     "text": "Your brain isn&#x27;t broken. It&#x27;s just not designed to hold 47 things at once while also making dinner.",
@@ -1404,6 +1454,14 @@
     "id": "97b0ea78169f",
     "kind": "html",
     "text": "<a href=\"/blog/how-to-capture-tasks-before-you-forget-them.html\">How to Capture Tasks Before You Forget Them</a>",
+    "pages": [
+      "/blog/"
+    ]
+  },
+  {
+    "id": "9a2ebc408bbc",
+    "kind": "html",
+    "text": "Practical ways to use AI, control interruptions, and return to a task.",
     "pages": [
       "/blog/"
     ]
@@ -1520,7 +1578,8 @@
     "text": "How external reminders support future intentions, what a bedtime list study really found, and how to make a note useful when it is time to act.",
     "pages": [
       "/blog/",
-      "/blog/why-writing-tasks-down-helps-your-brain.html"
+      "/blog/why-writing-tasks-down-helps-your-brain.html",
+      "/blog/why-your-brain-struggles-to-return-after-interruptions.html"
     ]
   },
   {
@@ -1571,8 +1630,7 @@
       "/blog/why-your-brain-gets-ideas-in-the-shower-or-on-a-walk.html",
       "/blog/why-your-brain-keeps-unfinished-tasks-in-mind.html",
       "/blog/why-your-brain-likes-tasks-at-night.html",
-      "/blog/why-your-brain-puts-urgent-tasks-before-important-work.html",
-      "/blog/why-your-brain-struggles-to-return-after-interruptions.html"
+      "/blog/why-your-brain-puts-urgent-tasks-before-important-work.html"
     ]
   },
   {
@@ -1632,8 +1690,7 @@
       "/blog/why-your-brain-gets-ideas-in-the-shower-or-on-a-walk.html",
       "/blog/why-your-brain-keeps-unfinished-tasks-in-mind.html",
       "/blog/why-your-brain-likes-tasks-at-night.html",
-      "/blog/why-your-brain-puts-urgent-tasks-before-important-work.html",
-      "/blog/why-your-brain-struggles-to-return-after-interruptions.html"
+      "/blog/why-your-brain-puts-urgent-tasks-before-important-work.html"
     ]
   },
   {
@@ -1668,7 +1725,8 @@
     "kind": "text",
     "text": "Read Why writing tasks down helps your brain remember what comes next",
     "pages": [
-      "/blog/"
+      "/blog/",
+      "/blog/why-your-brain-struggles-to-return-after-interruptions.html"
     ]
   },
   {
@@ -1676,7 +1734,8 @@
     "kind": "html",
     "text": "<a href=\"/blog/why-writing-tasks-down-helps-your-brain.html\">Why writing tasks down helps your brain remember what comes next</a>",
     "pages": [
-      "/blog/"
+      "/blog/",
+      "/blog/why-your-brain-struggles-to-return-after-interruptions.html"
     ]
   },
   {
@@ -1692,8 +1751,7 @@
       "/blog/why-your-brain-gets-ideas-before-sleep.html",
       "/blog/why-your-brain-gets-ideas-in-the-shower-or-on-a-walk.html",
       "/blog/why-your-brain-keeps-unfinished-tasks-in-mind.html",
-      "/blog/why-your-brain-puts-urgent-tasks-before-important-work.html",
-      "/blog/why-your-brain-struggles-to-return-after-interruptions.html"
+      "/blog/why-your-brain-puts-urgent-tasks-before-important-work.html"
     ]
   },
   {
@@ -1726,6 +1784,14 @@
     "id": "db23ffb46664",
     "kind": "text",
     "text": "Read Why your brain puts urgent tasks before important work",
+    "pages": [
+      "/blog/"
+    ]
+  },
+  {
+    "id": "db82dfcf0c9b",
+    "kind": "html",
+    "text": "<a href=\"#focus\">Focus &amp; attention</a> <a href=\"#comparisons\">Comparisons</a> <a href=\"#alternatives\">App alternatives</a> <a href=\"#brain\">Brain &amp; behavior</a> <a href=\"#features\">Feature guides</a> <a href=\"#guides\">Practical guides</a>",
     "pages": [
       "/blog/"
     ]
@@ -1791,14 +1857,6 @@
     "id": "e348c9984be7",
     "kind": "html",
     "text": "<a href=\"/blog/alternatives-to-things-3.html\">Alternatives to Things 3 for deliberate daily planning</a>",
-    "pages": [
-      "/blog/"
-    ]
-  },
-  {
-    "id": "e3ad8440baa7",
-    "kind": "html",
-    "text": "<a href=\"#comparisons\">Comparisons</a> <a href=\"#alternatives\">App alternatives</a> <a href=\"#brain\">Brain &amp; behavior</a> <a href=\"#features\">Feature guides</a> <a href=\"#guides\">Practical guides</a>",
     "pages": [
       "/blog/"
     ]
@@ -1880,8 +1938,7 @@
       "/blog/why-your-brain-gets-ideas-before-sleep.html",
       "/blog/why-your-brain-gets-ideas-in-the-shower-or-on-a-walk.html",
       "/blog/why-your-brain-keeps-unfinished-tasks-in-mind.html",
-      "/blog/why-your-brain-puts-urgent-tasks-before-important-work.html",
-      "/blog/why-your-brain-struggles-to-return-after-interruptions.html"
+      "/blog/why-your-brain-puts-urgent-tasks-before-important-work.html"
     ]
   },
   {
@@ -2020,6 +2077,7 @@
       "/blog/how-to-capture-tasks-before-you-forget-them.html",
       "/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html",
       "/blog/how-to-stay-focused-on-tasks-neurodivergent.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
@@ -2030,7 +2088,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-completing-tasks-is-hard-for-neurodivergent-people.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-you-forget-tasks.html",
@@ -2071,6 +2131,7 @@
       "/blog/edit-complete-tasks.html",
       "/blog/google-tasks-integration.html",
       "/blog/home-screen-widgets.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
       "/blog/microsoft-planner-integration.html",
@@ -2080,7 +2141,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-your-brain-avoids-overwhelming-tasks.html",
       "/blog/why-your-brain-chooses-easy-tasks.html",
@@ -2120,6 +2183,7 @@
       "/blog/how-to-capture-tasks-before-you-forget-them.html",
       "/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html",
       "/blog/how-to-stay-focused-on-tasks-neurodivergent.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
@@ -2130,7 +2194,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-completing-tasks-is-hard-for-neurodivergent-people.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-you-forget-tasks.html",
@@ -2176,6 +2242,7 @@
       "/blog/how-to-capture-tasks-before-you-forget-them.html",
       "/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html",
       "/blog/how-to-stay-focused-on-tasks-neurodivergent.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
@@ -2186,7 +2253,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-completing-tasks-is-hard-for-neurodivergent-people.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-you-forget-tasks.html",
@@ -2202,6 +2271,57 @@
       "/compare/",
       "/features/",
       "/",
+      "/use-cases/"
+    ]
+  },
+  {
+    "id": "1039401d80fc",
+    "kind": "html",
+    "text": "<a href=\"/use-cases/\">Use cases</a> <a href=\"/features/#integrations\">Integrations</a> <a href=\"/blog/#focus\">Focus &amp; attention</a> <a href=\"/blog/#alternatives\">App alternatives</a> <a href=\"/blog/#brain\">Brain &amp; behavior</a> <a href=\"/blog/#guides\">Practical guides</a> <a href=\"/#how\">How it works</a> <a href=\"/#lang\">Languages</a> <a href=\"/#price\">Pricing</a> <a href=\"/#qs\">Questions</a>",
+    "pages": [
+      "/blog/alternatives-to-apple-notes.html",
+      "/blog/alternatives-to-google-keep.html",
+      "/blog/alternatives-to-microsoft-to-do.html",
+      "/blog/alternatives-to-things-3.html",
+      "/blog/alternatives-to-todoist.html",
+      "/blog/automatic-task-organization.html",
+      "/blog/blurts-vs-apple-reminders.html",
+      "/blog/blurts-vs-google-tasks.html",
+      "/blog/blurts-vs-microsoft-to-do.html",
+      "/blog/blurts-vs-notion.html",
+      "/blog/blurts-vs-otter.html",
+      "/blog/blurts-vs-ticktick.html",
+      "/blog/blurts-vs-todoist.html",
+      "/blog/daily-task-reminder.html",
+      "/blog/edit-complete-tasks.html",
+      "/blog/google-tasks-integration.html",
+      "/blog/home-screen-widgets.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
+      "/blog/",
+      "/blog/lens-task-filters.html",
+      "/blog/live-transcription.html",
+      "/blog/microsoft-planner-integration.html",
+      "/blog/multilingual-task-capture.html",
+      "/blog/natural-language-due-dates.html",
+      "/blog/notion-integration.html",
+      "/blog/shared-grocery-list.html",
+      "/blog/sign-in-with-apple.html",
+      "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
+      "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
+      "/blog/why-writing-tasks-down-helps-your-brain.html",
+      "/blog/why-your-brain-avoids-overwhelming-tasks.html",
+      "/blog/why-your-brain-chooses-easy-tasks.html",
+      "/blog/why-your-brain-forgets-why-you-entered-a-room.html",
+      "/blog/why-your-brain-gets-ideas-before-sleep.html",
+      "/blog/why-your-brain-gets-ideas-in-the-shower-or-on-a-walk.html",
+      "/blog/why-your-brain-keeps-unfinished-tasks-in-mind.html",
+      "/blog/why-your-brain-likes-tasks-at-night.html",
+      "/blog/why-your-brain-puts-urgent-tasks-before-important-work.html",
+      "/blog/why-your-brain-struggles-to-return-after-interruptions.html",
+      "/compare/",
+      "/features/",
       "/use-cases/"
     ]
   },
@@ -2232,6 +2352,7 @@
       "/blog/how-to-capture-tasks-before-you-forget-them.html",
       "/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html",
       "/blog/how-to-stay-focused-on-tasks-neurodivergent.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
@@ -2242,7 +2363,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-completing-tasks-is-hard-for-neurodivergent-people.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-you-forget-tasks.html",
@@ -2296,6 +2419,7 @@
       "/blog/how-to-capture-tasks-before-you-forget-them.html",
       "/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html",
       "/blog/how-to-stay-focused-on-tasks-neurodivergent.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
@@ -2306,7 +2430,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-completing-tasks-is-hard-for-neurodivergent-people.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-you-forget-tasks.html",
@@ -2365,6 +2491,7 @@
       "/blog/how-to-capture-tasks-before-you-forget-them.html",
       "/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html",
       "/blog/how-to-stay-focused-on-tasks-neurodivergent.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
@@ -2375,7 +2502,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-completing-tasks-is-hard-for-neurodivergent-people.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-you-forget-tasks.html",
@@ -2403,25 +2532,9 @@
     ]
   },
   {
-    "id": "232477565549",
+    "id": "2129c2d4e5fd",
     "kind": "html",
-    "text": "<a href=\"#evernote-for-captured-reference-material\">Evernote: for captured reference material</a>",
-    "pages": [
-      "/blog/alternatives-to-apple-notes.html"
-    ]
-  },
-  {
-    "id": "2620f8f8447f",
-    "kind": "html",
-    "text": "<a href=\"https://evernote.com/features\">Evernote</a> brings together notes, web clipping, document scanning, and search within images and documents. It deserves a look if your library is mostly things you collect: research pages, paperwork, product information, and notes explaining why you saved them.",
-    "pages": [
-      "/blog/alternatives-to-apple-notes.html"
-    ]
-  },
-  {
-    "id": "273f888922eb",
-    "kind": "html",
-    "text": "<a href=\"/use-cases/\">Use cases</a> <a href=\"/features/#integrations\">Integrations</a> <a href=\"/blog/#alternatives\">App alternatives</a> <a href=\"/blog/#brain\">Brain &amp; behavior</a> <a href=\"/blog/#guides\">Practical guides</a> <a href=\"/#how\">How it works</a> <a href=\"/#lang\">Languages</a> <a href=\"/#price\">Pricing</a> <a href=\"/#qs\">Questions</a>",
+    "text": "<a href=\"/blog/#focus\">Focus &amp; attention</a>",
     "pages": [
       "/blog/alternatives-to-apple-notes.html",
       "/blog/alternatives-to-google-keep.html",
@@ -2440,6 +2553,12 @@
       "/blog/edit-complete-tasks.html",
       "/blog/google-tasks-integration.html",
       "/blog/home-screen-widgets.html",
+      "/blog/how-to-break-down-tasks-adhd-executive-dysfunction.html",
+      "/blog/how-to-build-a-neurodivergent-friendly-productivity-system.html",
+      "/blog/how-to-capture-tasks-before-you-forget-them.html",
+      "/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html",
+      "/blog/how-to-stay-focused-on-tasks-neurodivergent.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
@@ -2450,8 +2569,12 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
+      "/blog/why-completing-tasks-is-hard-for-neurodivergent-people.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
+      "/blog/why-you-forget-tasks.html",
       "/blog/why-your-brain-avoids-overwhelming-tasks.html",
       "/blog/why-your-brain-chooses-easy-tasks.html",
       "/blog/why-your-brain-forgets-why-you-entered-a-room.html",
@@ -2463,7 +2586,24 @@
       "/blog/why-your-brain-struggles-to-return-after-interruptions.html",
       "/compare/",
       "/features/",
+      "/",
       "/use-cases/"
+    ]
+  },
+  {
+    "id": "232477565549",
+    "kind": "html",
+    "text": "<a href=\"#evernote-for-captured-reference-material\">Evernote: for captured reference material</a>",
+    "pages": [
+      "/blog/alternatives-to-apple-notes.html"
+    ]
+  },
+  {
+    "id": "2620f8f8447f",
+    "kind": "html",
+    "text": "<a href=\"https://evernote.com/features\">Evernote</a> brings together notes, web clipping, document scanning, and search within images and documents. It deserves a look if your library is mostly things you collect: research pages, paperwork, product information, and notes explaining why you saved them.",
+    "pages": [
+      "/blog/alternatives-to-apple-notes.html"
     ]
   },
   {
@@ -2501,6 +2641,7 @@
       "/blog/how-to-capture-tasks-before-you-forget-them.html",
       "/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html",
       "/blog/how-to-stay-focused-on-tasks-neurodivergent.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
@@ -2511,7 +2652,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-completing-tasks-is-hard-for-neurodivergent-people.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-you-forget-tasks.html",
@@ -2560,6 +2703,7 @@
       "/blog/edit-complete-tasks.html",
       "/blog/google-tasks-integration.html",
       "/blog/home-screen-widgets.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
       "/blog/microsoft-planner-integration.html",
@@ -2569,7 +2713,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-your-brain-avoids-overwhelming-tasks.html",
       "/blog/why-your-brain-chooses-easy-tasks.html",
@@ -2609,6 +2755,7 @@
       "/blog/how-to-capture-tasks-before-you-forget-them.html",
       "/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html",
       "/blog/how-to-stay-focused-on-tasks-neurodivergent.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
@@ -2619,7 +2766,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-completing-tasks-is-hard-for-neurodivergent-people.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-you-forget-tasks.html",
@@ -2677,6 +2826,7 @@
       "/blog/how-to-capture-tasks-before-you-forget-them.html",
       "/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html",
       "/blog/how-to-stay-focused-on-tasks-neurodivergent.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
@@ -2687,7 +2837,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-completing-tasks-is-hard-for-neurodivergent-people.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-you-forget-tasks.html",
@@ -2770,6 +2922,7 @@
       "/blog/how-to-capture-tasks-before-you-forget-them.html",
       "/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html",
       "/blog/how-to-stay-focused-on-tasks-neurodivergent.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
@@ -2780,7 +2933,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-completing-tasks-is-hard-for-neurodivergent-people.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-you-forget-tasks.html",
@@ -2826,6 +2981,7 @@
       "/blog/how-to-capture-tasks-before-you-forget-them.html",
       "/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html",
       "/blog/how-to-stay-focused-on-tasks-neurodivergent.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
@@ -2836,7 +2992,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-completing-tasks-is-hard-for-neurodivergent-people.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-you-forget-tasks.html",
@@ -2882,6 +3040,7 @@
       "/blog/how-to-capture-tasks-before-you-forget-them.html",
       "/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html",
       "/blog/how-to-stay-focused-on-tasks-neurodivergent.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
@@ -2892,7 +3051,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-completing-tasks-is-hard-for-neurodivergent-people.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-you-forget-tasks.html",
@@ -2962,6 +3123,7 @@
       "/blog/how-to-capture-tasks-before-you-forget-them.html",
       "/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html",
       "/blog/how-to-stay-focused-on-tasks-neurodivergent.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
@@ -2972,7 +3134,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-completing-tasks-is-hard-for-neurodivergent-people.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-you-forget-tasks.html",
@@ -3018,6 +3182,7 @@
       "/blog/how-to-capture-tasks-before-you-forget-them.html",
       "/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html",
       "/blog/how-to-stay-focused-on-tasks-neurodivergent.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
@@ -3028,7 +3193,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-completing-tasks-is-hard-for-neurodivergent-people.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-you-forget-tasks.html",
@@ -3074,6 +3241,7 @@
       "/blog/how-to-capture-tasks-before-you-forget-them.html",
       "/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html",
       "/blog/how-to-stay-focused-on-tasks-neurodivergent.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
@@ -3084,7 +3252,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-completing-tasks-is-hard-for-neurodivergent-people.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-you-forget-tasks.html",
@@ -3133,6 +3303,7 @@
       "/blog/edit-complete-tasks.html",
       "/blog/google-tasks-integration.html",
       "/blog/home-screen-widgets.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
       "/blog/microsoft-planner-integration.html",
@@ -3142,7 +3313,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-your-brain-avoids-overwhelming-tasks.html",
       "/blog/why-your-brain-chooses-easy-tasks.html",
@@ -3182,6 +3355,7 @@
       "/blog/how-to-capture-tasks-before-you-forget-them.html",
       "/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html",
       "/blog/how-to-stay-focused-on-tasks-neurodivergent.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
@@ -3192,7 +3366,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-completing-tasks-is-hard-for-neurodivergent-people.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-you-forget-tasks.html",
@@ -3238,6 +3414,7 @@
       "/blog/how-to-capture-tasks-before-you-forget-them.html",
       "/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html",
       "/blog/how-to-stay-focused-on-tasks-neurodivergent.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
@@ -3248,7 +3425,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-completing-tasks-is-hard-for-neurodivergent-people.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-you-forget-tasks.html",
@@ -3317,6 +3496,7 @@
       "/blog/edit-complete-tasks.html",
       "/blog/google-tasks-integration.html",
       "/blog/home-screen-widgets.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
@@ -3327,7 +3507,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-your-brain-avoids-overwhelming-tasks.html",
       "/blog/why-your-brain-chooses-easy-tasks.html",
@@ -3370,6 +3552,7 @@
       "/blog/how-to-capture-tasks-before-you-forget-them.html",
       "/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html",
       "/blog/how-to-stay-focused-on-tasks-neurodivergent.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
@@ -3380,7 +3563,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-completing-tasks-is-hard-for-neurodivergent-people.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-you-forget-tasks.html",
@@ -3434,6 +3619,7 @@
       "/blog/how-to-capture-tasks-before-you-forget-them.html",
       "/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html",
       "/blog/how-to-stay-focused-on-tasks-neurodivergent.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
@@ -3444,7 +3630,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-completing-tasks-is-hard-for-neurodivergent-people.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-you-forget-tasks.html",
@@ -3498,6 +3686,7 @@
       "/blog/how-to-capture-tasks-before-you-forget-them.html",
       "/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html",
       "/blog/how-to-stay-focused-on-tasks-neurodivergent.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
@@ -3508,7 +3697,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-completing-tasks-is-hard-for-neurodivergent-people.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-you-forget-tasks.html",
@@ -3554,6 +3745,7 @@
       "/blog/how-to-capture-tasks-before-you-forget-them.html",
       "/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html",
       "/blog/how-to-stay-focused-on-tasks-neurodivergent.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
@@ -3564,7 +3756,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-completing-tasks-is-hard-for-neurodivergent-people.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-you-forget-tasks.html",
@@ -3650,6 +3844,7 @@
       "/blog/how-to-capture-tasks-before-you-forget-them.html",
       "/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html",
       "/blog/how-to-stay-focused-on-tasks-neurodivergent.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
@@ -3660,7 +3855,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-completing-tasks-is-hard-for-neurodivergent-people.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-you-forget-tasks.html",
@@ -3714,6 +3911,7 @@
       "/blog/how-to-capture-tasks-before-you-forget-them.html",
       "/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html",
       "/blog/how-to-stay-focused-on-tasks-neurodivergent.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
@@ -3724,7 +3922,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-completing-tasks-is-hard-for-neurodivergent-people.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-you-forget-tasks.html",
@@ -3770,6 +3970,7 @@
       "/blog/how-to-capture-tasks-before-you-forget-them.html",
       "/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html",
       "/blog/how-to-stay-focused-on-tasks-neurodivergent.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
@@ -3780,7 +3981,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-completing-tasks-is-hard-for-neurodivergent-people.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-you-forget-tasks.html",
@@ -3826,6 +4029,7 @@
       "/blog/how-to-capture-tasks-before-you-forget-them.html",
       "/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html",
       "/blog/how-to-stay-focused-on-tasks-neurodivergent.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
@@ -3836,7 +4040,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-completing-tasks-is-hard-for-neurodivergent-people.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-you-forget-tasks.html",
@@ -3897,6 +4103,7 @@
       "/blog/how-to-capture-tasks-before-you-forget-them.html",
       "/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html",
       "/blog/how-to-stay-focused-on-tasks-neurodivergent.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
@@ -3907,7 +4114,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-completing-tasks-is-hard-for-neurodivergent-people.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-you-forget-tasks.html",
@@ -4032,6 +4241,7 @@
       "/blog/how-to-capture-tasks-before-you-forget-them.html",
       "/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html",
       "/blog/how-to-stay-focused-on-tasks-neurodivergent.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
@@ -4042,7 +4252,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-completing-tasks-is-hard-for-neurodivergent-people.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-you-forget-tasks.html",
@@ -4096,6 +4308,7 @@
       "/blog/how-to-capture-tasks-before-you-forget-them.html",
       "/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html",
       "/blog/how-to-stay-focused-on-tasks-neurodivergent.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
@@ -4106,7 +4319,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-completing-tasks-is-hard-for-neurodivergent-people.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-you-forget-tasks.html",
@@ -4155,6 +4370,7 @@
       "/blog/edit-complete-tasks.html",
       "/blog/google-tasks-integration.html",
       "/blog/home-screen-widgets.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
@@ -4165,7 +4381,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-your-brain-avoids-overwhelming-tasks.html",
       "/blog/why-your-brain-chooses-easy-tasks.html",
@@ -4208,6 +4426,7 @@
       "/blog/how-to-capture-tasks-before-you-forget-them.html",
       "/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html",
       "/blog/how-to-stay-focused-on-tasks-neurodivergent.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
@@ -4218,7 +4437,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-completing-tasks-is-hard-for-neurodivergent-people.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-you-forget-tasks.html",
@@ -4283,6 +4504,7 @@
       "/blog/how-to-capture-tasks-before-you-forget-them.html",
       "/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html",
       "/blog/how-to-stay-focused-on-tasks-neurodivergent.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
@@ -4293,7 +4515,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-completing-tasks-is-hard-for-neurodivergent-people.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-you-forget-tasks.html",
@@ -4351,6 +4575,7 @@
       "/blog/edit-complete-tasks.html",
       "/blog/google-tasks-integration.html",
       "/blog/home-screen-widgets.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
       "/blog/microsoft-planner-integration.html",
@@ -4360,7 +4585,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-your-brain-avoids-overwhelming-tasks.html",
       "/blog/why-your-brain-chooses-easy-tasks.html",
@@ -4408,6 +4635,7 @@
       "/blog/how-to-capture-tasks-before-you-forget-them.html",
       "/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html",
       "/blog/how-to-stay-focused-on-tasks-neurodivergent.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
@@ -4418,7 +4646,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-completing-tasks-is-hard-for-neurodivergent-people.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-you-forget-tasks.html",
@@ -4454,6 +4684,9 @@
       "/blog/blurts-vs-otter.html",
       "/blog/blurts-vs-ticktick.html",
       "/blog/blurts-vs-todoist.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
+      "/blog/use-ai-without-endless-prompts.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-your-brain-avoids-overwhelming-tasks.html",
       "/blog/why-your-brain-chooses-easy-tasks.html",
@@ -4496,6 +4729,7 @@
       "/blog/edit-complete-tasks.html",
       "/blog/google-tasks-integration.html",
       "/blog/home-screen-widgets.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
@@ -4506,7 +4740,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-your-brain-avoids-overwhelming-tasks.html",
       "/blog/why-your-brain-chooses-easy-tasks.html",
@@ -4549,6 +4785,7 @@
       "/blog/how-to-capture-tasks-before-you-forget-them.html",
       "/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html",
       "/blog/how-to-stay-focused-on-tasks-neurodivergent.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
@@ -4559,7 +4796,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-completing-tasks-is-hard-for-neurodivergent-people.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-you-forget-tasks.html",
@@ -4621,6 +4860,7 @@
       "/blog/how-to-capture-tasks-before-you-forget-them.html",
       "/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html",
       "/blog/how-to-stay-focused-on-tasks-neurodivergent.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
@@ -4631,7 +4871,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-completing-tasks-is-hard-for-neurodivergent-people.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-you-forget-tasks.html",
@@ -4714,6 +4956,7 @@
       "/blog/edit-complete-tasks.html",
       "/blog/google-tasks-integration.html",
       "/blog/home-screen-widgets.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
       "/blog/microsoft-planner-integration.html",
@@ -4723,7 +4966,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-your-brain-avoids-overwhelming-tasks.html",
       "/blog/why-your-brain-chooses-easy-tasks.html",
@@ -4763,6 +5008,7 @@
       "/blog/how-to-capture-tasks-before-you-forget-them.html",
       "/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html",
       "/blog/how-to-stay-focused-on-tasks-neurodivergent.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
@@ -4773,7 +5019,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-completing-tasks-is-hard-for-neurodivergent-people.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-you-forget-tasks.html",
@@ -4814,6 +5062,7 @@
       "/blog/edit-complete-tasks.html",
       "/blog/google-tasks-integration.html",
       "/blog/home-screen-widgets.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
       "/blog/microsoft-planner-integration.html",
@@ -4823,7 +5072,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-your-brain-avoids-overwhelming-tasks.html",
       "/blog/why-your-brain-chooses-easy-tasks.html",
@@ -4871,6 +5122,7 @@
       "/blog/how-to-capture-tasks-before-you-forget-them.html",
       "/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html",
       "/blog/how-to-stay-focused-on-tasks-neurodivergent.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
@@ -4881,7 +5133,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-completing-tasks-is-hard-for-neurodivergent-people.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-you-forget-tasks.html",
@@ -4935,6 +5189,7 @@
       "/blog/how-to-capture-tasks-before-you-forget-them.html",
       "/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html",
       "/blog/how-to-stay-focused-on-tasks-neurodivergent.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
@@ -4945,7 +5200,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-completing-tasks-is-hard-for-neurodivergent-people.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-you-forget-tasks.html",
@@ -5007,6 +5264,7 @@
       "/blog/how-to-capture-tasks-before-you-forget-them.html",
       "/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html",
       "/blog/how-to-stay-focused-on-tasks-neurodivergent.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
       "/blog/",
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
@@ -5017,7 +5275,9 @@
       "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
       "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-completing-tasks-is-hard-for-neurodivergent-people.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-you-forget-tasks.html",
@@ -11372,6 +11632,21 @@
     ]
   },
   {
+    "id": "2276399fb677",
+    "kind": "html",
+    "text": "<a href=\"/use-cases/\">Use cases</a><a href=\"/features/#integrations\">Integrations</a><a href=\"/blog/#focus\">Focus &amp; attention</a><a href=\"/blog/#alternatives\">App alternatives</a><a href=\"/blog/#brain\">Brain &amp; behavior</a><a href=\"/blog/#guides\">Practical guides</a><a href=\"/#how\">How it works</a><a href=\"/#lang\">Languages</a><a href=\"/#price\">Pricing</a><a href=\"/#qs\">Questions</a>",
+    "pages": [
+      "/blog/how-to-break-down-tasks-adhd-executive-dysfunction.html",
+      "/blog/how-to-build-a-neurodivergent-friendly-productivity-system.html",
+      "/blog/how-to-capture-tasks-before-you-forget-them.html",
+      "/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html",
+      "/blog/how-to-stay-focused-on-tasks-neurodivergent.html",
+      "/blog/why-completing-tasks-is-hard-for-neurodivergent-people.html",
+      "/blog/why-you-forget-tasks.html",
+      "/"
+    ]
+  },
+  {
     "id": "2624c2b87e14",
     "kind": "html",
     "text": "Not forever. Not until it is done. Just two minutes.",
@@ -11526,21 +11801,6 @@
     "pages": [
       "/blog/how-to-break-down-tasks-adhd-executive-dysfunction.html",
       "/blog/"
-    ]
-  },
-  {
-    "id": "a06e6bef8353",
-    "kind": "html",
-    "text": "<a href=\"/use-cases/\">Use cases</a><a href=\"/features/#integrations\">Integrations</a><a href=\"/blog/#alternatives\">App alternatives</a><a href=\"/blog/#brain\">Brain &amp; behavior</a><a href=\"/blog/#guides\">Practical guides</a><a href=\"/#how\">How it works</a><a href=\"/#lang\">Languages</a><a href=\"/#price\">Pricing</a><a href=\"/#qs\">Questions</a>",
-    "pages": [
-      "/blog/how-to-break-down-tasks-adhd-executive-dysfunction.html",
-      "/blog/how-to-build-a-neurodivergent-friendly-productivity-system.html",
-      "/blog/how-to-capture-tasks-before-you-forget-them.html",
-      "/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html",
-      "/blog/how-to-stay-focused-on-tasks-neurodivergent.html",
-      "/blog/why-completing-tasks-is-hard-for-neurodivergent-people.html",
-      "/blog/why-you-forget-tasks.html",
-      "/"
     ]
   },
   {
@@ -12617,6 +12877,432 @@
     "text": "Use this: Capture the distracting thought. Return to the exact next action. Restart the timer. Reward the return.",
     "pages": [
       "/blog/how-to-stay-focused-on-tasks-neurodivergent.html"
+    ]
+  },
+  {
+    "id": "07efc3952fe1",
+    "kind": "html",
+    "text": "<span>By the Blurts team</span> <time datetime=\"2026-12-11\">December 11, 2026</time> <span>4 min read</span>",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
+      "/blog/use-ai-without-endless-prompts.html",
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "0fc99936fcea",
+    "kind": "html",
+    "text": "Use AI for a bounded step, then apply the answer",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "154b0d8d8489",
+    "kind": "html",
+    "text": "Before opening the assistant, write the request in terms of the current obstacle. “List three missing facts in this supplier comparison; do not add new suppliers” is easier to finish than “help me think about this decision.” Use only information you are permitted to share with the tool.",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "1a915ec8c579",
+    "kind": "text",
+    "text": "Should I stop using AI to stay focused?",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "2553b1f7560a",
+    "kind": "html",
+    "text": "For a first attempt, fifteen minutes may be manageable. That is an example, not a scientifically optimal focus interval. Pick a duration that fits your responsibilities, including any scheduled check-in. A short period with a realistic boundary gives you a clearer experiment than promising yourself an interruption-free afternoon that your job cannot support.",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "2d18a0caaa46",
+    "kind": "text",
+    "text": "Not necessarily. Try using it for one defined step, then return to the work and check the result. If a particular use adds more reviewing and switching than it saves, leave that use out of your next work period.",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "37cfcfeea290",
+    "kind": "html",
+    "text": "<a href=\"#capture-the-side-task-without-opening-a-second-project\">Capture the side task without opening a second project</a>",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "3d5fb73b3b83",
+    "kind": "html",
+    "text": "Choose a concrete result for your next work period, give AI one defined job, and let only genuinely time-sensitive messages interrupt you. Keep a place to capture other tasks without starting them. When you get pulled away, return to the next action you wrote down. You can try this in one ordinary work session; you do not need to rebuild your entire productivity system first.",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "3f046d80ad85",
+    "kind": "text",
+    "text": "What if I need to stay reachable?",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "461bd4f2738a",
+    "kind": "html",
+    "text": "Give an AI assistant a clear job, a way to judge the answer, and a stopping point. A practical workflow for turning responses into finished work.",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
+      "/blog/",
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "4766f548cfd5",
+    "kind": "html",
+    "text": "At the end, record what you produced and what pulled you away. Did an alert break through, did you check messages voluntarily, or did an AI answer expand the task? Change the part that actually failed. For the next attempt, you might remove one alert, narrow one prompt, or make the first action more specific. Judge the experiment by usable work and whether important responsibilities were met, not by achieving perfect concentration.",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "4bebb630e532",
+    "kind": "text",
+    "text": "Read How to use AI without getting stuck in endless prompts",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
+      "/blog/"
+    ]
+  },
+  {
+    "id": "553533a5097e",
+    "kind": "html",
+    "text": "You open a document, ask an AI assistant for help with the opening, and notice a message banner. After replying, you ask for another version of the opening. The answer suggests a new angle, so you investigate that too. Half an hour later, you have more material and the same unfinished document.",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "5977dadad113",
+    "kind": "html",
+    "text": "<a href=\"#make-the-next-work-period-small-enough-to-protect\">Make the next work period small enough to protect</a>",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "59e9158d3b9b",
+    "kind": "html",
+    "text": "<a href=\"/\">Home</a> / <a href=\"/blog/\">Blog</a> / Focus &amp; attention",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
+      "/blog/use-ai-without-endless-prompts.html",
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "5bed747a409a",
+    "kind": "html",
+    "text": "Reduce notification overload without missing the people who need you. Sort alerts by consequence, set exceptions, and test a realistic checking routine.",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
+      "/blog/",
+      "/blog/use-ai-without-endless-prompts.html",
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "61156fa20eca",
+    "kind": "html",
+    "text": "Capture the side task without opening a second project",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "636dda74fe7f",
+    "kind": "html",
+    "text": "Write what will exist when the period ends: a checked calculation, a rough paragraph, or an answer sent to someone. “Work on the project” leaves too many possible directions. Keep the relevant document open and remove unrelated tabs from view. If your role requires frequent responses, choose a smaller period and agree on how truly urgent requests will reach you.",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "748cd4336d01",
+    "kind": "html",
+    "text": "These are two different routes away from the task. A notification arrives without an invitation at that moment. An AI conversation may begin as a useful request and expand because each answer makes another question available. Turning off alerts addresses the first route. Giving the conversation a specific deliverable and a stopping point addresses the second. Neither requires treating every tool as an enemy.",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "7687b5d7dd6a",
+    "kind": "html",
+    "text": "First action: the file, paragraph, or question to start with.",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "7a3bfb30a114",
+    "kind": "text",
+    "text": "Keep an agreed route for urgent requests and schedule ordinary message checks around a realistic work period. The right boundary depends on your role; it does not require becoming unavailable to everyone.",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "7c3f08f21a5f",
+    "kind": "html",
+    "text": "<a href=\"#use-ai-for-a-bounded-step-then-apply-the-answer\">Use AI for a bounded step, then apply the answer</a>",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "877c2843c265",
+    "kind": "html",
+    "text": "If speaking is easier, <a href=\"/blog/voice-to-tasks.html\">Blurts can turn a short recording into tasks</a> that you review. Use that for capturing intentions; notification controls still belong to your device or other apps. If reaching for your phone usually starts another detour, use a nearby paper note during the work period and process it afterward. Choose the capture method that lets you return most reliably.",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "8b874ba2c1ac",
+    "kind": "html",
+    "text": "<a href=\"/blog/use-ai-without-endless-prompts.html\">How to use AI without getting stuck in endless prompts</a>",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
+      "/blog/"
+    ]
+  },
+  {
+    "id": "93383c6398f5",
+    "kind": "text",
+    "text": "How do I stay focused when AI and notifications are constantly fighting for my attention?",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
+      "/blog/"
+    ]
+  },
+  {
+    "id": "9583fe526b7c",
+    "kind": "html",
+    "text": "Next review: when you will check everything else.",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "9857c3caad95",
+    "kind": "html",
+    "text": "Start with one finish line and one rule for interruptions",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "98a10210dcf1",
+    "kind": "text",
+    "text": "Read Which notifications should you keep on while working?",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
+      "/blog/",
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "98bf1734ec67",
+    "kind": "html",
+    "text": "How to Stay Focused with AI and Notifications | Blurts",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "99d3c16765f9",
+    "kind": "html",
+    "text": "Result: one usable piece of work.",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "9ef5ed22f79f",
+    "kind": "html",
+    "text": "<a href=\"#start-with-one-finish-line-and-one-rule-for-interruptions\">Start with one finish line and one rule for interruptions</a>",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "a7dec62ea162",
+    "kind": "html",
+    "text": "Allowed interruption: who or what genuinely needs an immediate response.",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "babfb58bfaab",
+    "kind": "text",
+    "text": "A practical plan for staying focused around AI tools and notifications: choose one outcome, limit interruptions, capture side tasks, and return to the work.",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
+      "/blog/",
+      "/blog/use-ai-without-endless-prompts.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
+      "/blog/why-your-brain-struggles-to-return-after-interruptions.html"
+    ]
+  },
+  {
+    "id": "bda2df70687e",
+    "kind": "html",
+    "text": "In <a href=\"https://carystothart.com/publications/attentional-cost-cell-phone-notification\">Stothart and colleagues’ notification experiment</a>, alerts affected performance on a laboratory attention task even when participants did not handle their phones. The text-message result had a baseline caveat, and the study did not test AI chat or everyday report writing. It supports taking the arrival of an alert seriously; it does not establish a universal recovery time.",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "bf1094aba97a",
+    "kind": "html",
+    "text": "Research checked December 11, 2026. The suggested work session is an editorial experiment, not a tested treatment or a scientifically optimal schedule. The cited notification study did not test generative AI.",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "c2acec356e29",
+    "kind": "html",
+    "text": "Separate incoming interruptions from the detours you open",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "c42b229510ac",
+    "kind": "html",
+    "text": "<a href=\"#separate-incoming-interruptions-from-the-detours-you-open\">Separate incoming interruptions from the detours you open</a>",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "c871d470c00c",
+    "kind": "html",
+    "text": "<a href=\"#make-returning-part-of-the-plan\">Make returning part of the plan</a>",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "ccb4fc7accea",
+    "kind": "html",
+    "text": "When an interruption is necessary, leave a one-line return note if you can: “Compared prices; next check whether supplier B includes delivery.” On return, read it before opening the inbox or assistant again. If the interruption changed the priority, update the plan deliberately. Our article on <a href=\"/blog/why-your-brain-struggles-to-return-after-interruptions.html\">returning after interruptions</a> explains the research behind preparing a return.",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "d3f11c3ce8dc",
+    "kind": "html",
+    "text": "A real obligation may appear while you work: book the appointment, ask about Friday, replace the printer paper. Put the action in one place you will review. A short note can be enough. Add the person, object, or timing needed to understand it later, then return to the document.",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "d58904c37eba",
+    "kind": "html",
+    "text": "For example, your result might be “send a draft recommendation comparing two suppliers.” That gives you a way to judge every new input. A missing delivery date may deserve attention now. A suggestion to explore five more suppliers may be useful later. The difference is what helps you finish the work you actually chose.",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "d5d10f4ee793",
+    "kind": "text",
+    "text": "Focus & attention",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
+      "/blog/use-ai-without-endless-prompts.html",
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "e762c0639663",
+    "kind": "html",
+    "text": "<a href=\"/blog/which-notifications-to-keep-on-while-working.html\">Which notifications should you keep on while working?</a>",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
+      "/blog/",
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "e813863e6bd6",
+    "kind": "html",
+    "text": "Make returning part of the plan",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "e9a6a1412ccf",
+    "kind": "html",
+    "text": "After the answer, choose an action: use a verified part, ask one targeted clarification, or set it aside. Move useful material into the document where the work will be finished. If you keep requesting variations without being able to say what is wrong with the current version, define that criterion before asking again. The <a href=\"/blog/use-ai-without-endless-prompts.html\">guide to avoiding endless AI prompts</a> develops this workflow in more detail.",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "ec87a88e25b0",
+    "kind": "html",
+    "text": "Make the next work period small enough to protect",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "ef0a53087cec",
+    "kind": "text",
+    "text": "Can a task app block distracting notifications?",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "f0ccc334a4ef",
+    "kind": "html",
+    "text": "<a href=\"https://carystothart.com/publications/attentional-cost-cell-phone-notification\">Stothart et al. (2015): notification experiment and author explanation</a>",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
+    ]
+  },
+  {
+    "id": "f615c8cd6937",
+    "kind": "html",
+    "text": "Focus &amp; attention",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
+      "/blog/",
+      "/blog/use-ai-without-endless-prompts.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
+      "/blog/why-your-brain-struggles-to-return-after-interruptions.html"
+    ]
+  },
+  {
+    "id": "f9d9a9b6ad98",
+    "kind": "text",
+    "text": "Task capture and notification filtering are different functions. This guide uses Blurts for recording intentions, and device or app settings for controlling alerts. It does not claim that Blurts blocks other apps or notifications.",
+    "pages": [
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html"
     ]
   },
   {
@@ -14868,6 +15554,310 @@
     ]
   },
   {
+    "id": "0337d694d41a",
+    "kind": "html",
+    "text": "<a href=\"#write-a-compact-brief-before-you-open-the-chat\">Write a compact brief before you open the chat</a>",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "05012aa50335",
+    "kind": "html",
+    "text": "<a href=\"#test-one-use-of-ai-on-a-comparable-task\">Test one use of AI on a comparable task</a>",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "0ee217683268",
+    "kind": "html",
+    "text": "The constraint is useful because you can evaluate it. Does the draft contain the necessary facts? Does it introduce a commitment you cannot make? Does the recipient know what happens next? Those questions give the next revision a reason.",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "0f8a2153ed42",
+    "kind": "html",
+    "text": "Pick a recurring task you understand well enough to assess. Try the compact brief and record the total time through checking and integration, the number of useful revisions, and whether the result was usable. Compare it with a similar task done in your usual way. Differences in difficulty matter, so treat the comparison as a practical observation rather than a scientific result.",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "165facd5cf28",
+    "kind": "text",
+    "text": "How many prompts should I allow myself?",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "226eb66d6292",
+    "kind": "text",
+    "text": "A second pass may reveal an issue, but it is not independent verification. Check consequential facts against the original source, records, or a calculation you can inspect.",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "2a5122944daa",
+    "kind": "html",
+    "text": "Decide what the answer needs to change",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "2e83e4cedaca",
+    "kind": "html",
+    "text": "Copy the usable material into the actual email, document, or task. Check it there, in context. A paragraph that looked good in chat may repeat the previous section or omit a detail the recipient needs. Work through those concrete issues instead of reopening the entire brief.",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "4129ed022e66",
+    "kind": "html",
+    "text": "Put the result back where the work gets finished",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "45c6bba80245",
+    "kind": "html",
+    "text": "AI can save work and still create work to review",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "48a23108da77",
+    "kind": "html",
+    "text": "Verify when an important claim needs an authoritative source.",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "4ebe1c18835f",
+    "kind": "html",
+    "text": "<a href=\"#give-each-follow-up-a-specific-purpose\">Give each follow-up a specific purpose</a>",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "54334eb72146",
+    "kind": "text",
+    "text": "There is no universal useful number. Give each follow-up a purpose and stop when the result meets your requirements. A difficult task may need several clarifications; repeated variations without a criterion are a different problem.",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "54c62343d1d0",
+    "kind": "html",
+    "text": "<a href=\"https://www.microsoft.com/en-us/research/publication/shifting-work-patterns-with-generative-ai/\">Dillon et al. (2025): Shifting Work Patterns with Generative AI</a>",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "5dc0148819ae",
+    "kind": "html",
+    "text": "<a href=\"https://www.microsoft.com/en-us/research/publication/the-impact-of-generative-ai-on-critical-thinking-self-reported-reductions-in-cognitive-effort-and-confidence-effects-from-a-survey-of-knowledge-workers/\">Lee et al. (2025): survey of AI use and critical thinking</a>",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "6422a1d70aeb",
+    "kind": "html",
+    "text": "Revise when the answer misses a stated requirement.",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "666d3ed43152",
+    "kind": "html",
+    "text": "You asked for help writing a short update. The assistant offers three versions. You ask for a warmer one, then a shorter one, then one that sounds more confident. Each version seems plausible, but none reaches the people waiting for the update. The conversation has become an activity with no clear finish.",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "69dd32de68fb",
+    "kind": "html",
+    "text": "For your own workflow, count the work after generation too. If the tool produces six alternatives, somebody still has to compare them. If it introduces new facts, somebody has to verify them. Ask for the amount and kind of material you can actually use for the current task.",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "6aa98132c30b",
+    "kind": "html",
+    "text": "<a href=\"#put-the-result-back-where-the-work-gets-finished\">Put the result back where the work gets finished</a>",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "6b51041978c0",
+    "kind": "html",
+    "text": "Use AI Without Getting Stuck in Endless Prompts | Blurts",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "6e6ca6309a5f",
+    "kind": "html",
+    "text": "Before the next prompt, identify the decision or artifact the answer should change. “Help me write” could continue indefinitely. “Draft a short update explaining the delay, the revised date, and what the customer needs to do” gives you something to inspect. Decide which facts must be correct and which wording choices are merely preferences.",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "79af3a01e67b",
+    "kind": "html",
+    "text": "For example: “Draft a customer update under 120 words using only these approved facts: the shipment is delayed, the revised date is Friday, and no action is needed from the customer. Include all three facts and avoid promising compensation. Flag anything missing rather than inventing it.” This is a hypothetical brief; use only accurate facts and information you are allowed to share.",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "7d5f9faf8998",
+    "kind": "html",
+    "text": "Stop when the answer is usable and another variation has no clear purpose.",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "82e7f9092f99",
+    "kind": "html",
+    "text": "<a href=\"#ai-can-save-work-and-still-create-work-to-review\">AI can save work and still create work to review</a>",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "85e01499e350",
+    "kind": "html",
+    "text": "When you are genuinely exploring, let the session explore. Give it a different finish line: three plausible approaches with their main tradeoffs, for example. Then stop generating long enough to choose. Exploration and production can both be useful, but knowing which one you are doing makes it easier to notice when the conversation has drifted.",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "87aa5f36c4b9",
+    "kind": "html",
+    "text": "For factual work, consult the underlying source, calculation, or record. Asking the same assistant whether it is certain is not an independent check. For a message, confirm names, dates, and commitments before sending. Then perform the real finishing action: save the draft for review, submit the document, or send the approved message through the normal process.",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "95f7d648ec5b",
+    "kind": "html",
+    "text": "Ask a person when a missing decision or permission cannot come from the model.",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "9ebe123e5f9d",
+    "kind": "html",
+    "text": "<a href=\"#decide-what-the-answer-needs-to-change\">Decide what the answer needs to change</a>",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "a258b81e54f7",
+    "kind": "html",
+    "text": "Research checked December 11, 2026. The field experiment and self-report survey address different questions. The example brief and stopping rules are editorial workflow suggestions, not interventions tested in those studies.",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "a67721d50258",
+    "kind": "html",
+    "text": "Keep the use that helps with the actual bottleneck. Narrow or remove the use that mainly creates more material to sort. If notification banners are interrupting the experiment, use the separate <a href=\"/blog/which-notifications-to-keep-on-while-working.html\">notification guide</a>. For a complete work-session setup, return to <a href=\"/blog/how-to-stay-focused-with-ai-and-notifications.html\">staying focused with AI and notifications</a>.",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "a8fc9b1e8bc5",
+    "kind": "html",
+    "text": "AI is not inherently a distraction. In a <a href=\"https://www.microsoft.com/en-us/research/publication/shifting-work-patterns-with-generative-ai/\">six-month randomized field experiment involving about 6,000 workers</a>, access to an integrated AI tool changed some individual work patterns, including email time, while meeting time did not change significantly. Those findings concern that workplace deployment; they do not promise that every chat session saves time.",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "abc860fc5913",
+    "kind": "text",
+    "text": "Can I trust an answer more after asking the AI to check it?",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "bbff659d29c5",
+    "kind": "html",
+    "text": "Test one use of AI on a comparable task",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "d445f70ab4be",
+    "kind": "html",
+    "text": "Give each follow-up a specific purpose",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "d9c4ac0c8a0e",
+    "kind": "html",
+    "text": "Use four pieces of information: the output, the supplied facts, the constraints, and the acceptance criteria. You do not need a special prompt formula. You need a request that makes a useful answer distinguishable from an interesting detour.",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "e5c7e20f8fe0",
+    "kind": "html",
+    "text": "Write a compact brief before you open the chat",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "e7af87ac1083",
+    "kind": "html",
+    "text": "When the answer misses the brief, identify the defect before replying. “Move the revised date into the first sentence” asks for an observable change. “Make it better” leaves the destination open. If the assistant offers extra analyses, decide whether one is necessary for the result you promised.",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
+    "id": "f879e141e09f",
+    "kind": "html",
+    "text": "A separate <a href=\"https://www.microsoft.com/en-us/research/publication/the-impact-of-generative-ai-on-critical-thinking-self-reported-reductions-in-cognitive-effort-and-confidence-effects-from-a-survey-of-knowledge-workers/\">survey of 319 knowledge workers by Lee and colleagues</a> examined 936 reported examples of AI use. Participants described work shifting toward checking information, integrating responses, and overseeing the task. Greater confidence in AI was associated with less reported critical-thinking engagement. This was a self-report survey, not an experiment demonstrating that AI causes loss of attention or thinking ability.",
+    "pages": [
+      "/blog/use-ai-without-endless-prompts.html"
+    ]
+  },
+  {
     "id": "0043d4b73fe6",
     "kind": "html",
     "text": "You might say: “Send Lena the revised outline tomorrow, pick up printer paper, and check whether the meeting room is available.” The intended outcome is three distinct commitments. Check that the room item remains a request to check availability, rather than an instruction to book it. This example illustrates what to inspect; it is not a guarantee of identical output every time.",
@@ -15089,6 +16079,326 @@
     "text": "Can I edit before saving?",
     "pages": [
       "/blog/voice-to-tasks.html"
+    ]
+  },
+  {
+    "id": "0034673420d0",
+    "kind": "html",
+    "text": "If alerts are quiet but you keep opening the inbox, another notification setting may not address the obstacle. Notice what prompted the check: uncertainty about a reply, a difficult sentence, or a habit of looking during pauses. Write the concern down or define the missing next action, then return to the work until the next agreed check.",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "069c526fa802",
+    "kind": "html",
+    "text": "<a href=\"https://support.apple.com/en-ie/guide/iphone/iph21d43af5b/27/ios/27\">Apple: allow or silence notifications for a Focus on iPhone</a>",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "0d1703984d41",
+    "kind": "html",
+    "text": "Check the other surfaces where messages appear: your computer, browser, watch, and the app’s own notification preferences. Muting one device does not prove that the same alert is silent everywhere. Make a reversible change to one group of unnecessary alerts, then observe what actually happens during a normal work period.",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "0dd6d0cc9db6",
+    "kind": "html",
+    "text": "Turn off: promotions and optional activity alerts you do not want requesting attention.",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "14149123d9cd",
+    "kind": "html",
+    "text": "Look at a recent set of ordinary alerts and ask what would have happened if each had waited. Avoid declaring an entire messaging app urgent: the same app can carry an immediate request, a project update, and an unrelated conversation. Where the service allows it, make distinctions between people, channels, or notification types.",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "149ddc5bae94",
+    "kind": "html",
+    "text": "Handle the checking you initiate yourself",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "1c759a5b4d91",
+    "kind": "text",
+    "text": "Opening an app yourself is different from responding to an alert. Identify the reason for that check and decide whether it requires an action now, a note for later, or a clearer next step in your current work.",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "30ad26de26c5",
+    "kind": "html",
+    "text": "<a href=\"#a-checking-routine-is-an-experiment-not-a-universal-timetable\">A checking routine is an experiment, not a universal timetable</a>",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "3311ea59b925",
+    "kind": "html",
+    "text": "Decide what cannot wait until your next check",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "3aca1b983872",
+    "kind": "html",
+    "text": "<a href=\"#test-the-exceptions-before-relying-on-them\">Test the exceptions before relying on them</a>",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "4c22477dbbed",
+    "kind": "html",
+    "text": "Choose an ordinary time to test with someone whose messages should get through. Confirm that the alert reaches the device you will actually notice. Also check that a nonurgent example behaves as intended. Keep alarms and any reminders you rely on in the review; do not infer their behavior from a single successful message test.",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "535ad33aac1b",
+    "kind": "html",
+    "text": "Research and official device documentation checked December 11, 2026. Settings vary by platform and version. The suggested notification review is a practical adaptation, not a guarantee of attention, productivity, or message delivery.",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "5bb68e1ac52e",
+    "kind": "html",
+    "text": "<a href=\"#translate-the-rules-into-your-device-settings\">Translate the rules into your device settings</a>",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "63cc108d0dee",
+    "kind": "html",
+    "text": "On Android, Google documents <a href=\"https://support.google.com/android/answer/9069335?hl=en\">Modes and Do Not Disturb notification filters</a>. On supported versions, look in Settings for Modes, select a mode, and review the people, apps, alarms, and other interruptions it permits. Menu names and capabilities vary by device and Android version. Use the manufacturer’s instructions if your settings differ.",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "66e4a49261e0",
+    "kind": "html",
+    "text": "Which Notifications Should You Keep On at Work? | Blurts",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "715a542f58f8",
+    "kind": "html",
+    "text": "Choose review times around your actual response obligations. For one person, checking after a short writing period is reasonable. For another, a shared inbox needs continuous coverage by someone on the team. You can use a schedule for one category of messages while keeping another category immediate. Keep important commitments visible when judging whether the arrangement helps.",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "724bac6a5eb8",
+    "kind": "html",
+    "text": "<a href=\"#handle-the-checking-you-initiate-yourself\">Handle the checking you initiate yourself</a>",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "794bd5222872",
+    "kind": "html",
+    "text": "Translate the rules into your device settings",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "7f3c833d74d7",
+    "kind": "html",
+    "text": "A checking routine is an experiment, not a universal timetable",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "862dadb0962d",
+    "kind": "text",
+    "text": "Why do I still check my phone when notifications are off?",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "8ea759d7b2a9",
+    "kind": "html",
+    "text": "Keep immediate: a chosen contact or event that needs action before the next check.",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "91cec146ee7a",
+    "kind": "html",
+    "text": "Write a short rule for each group. That makes it possible to test the setup and explain it to someone who expects a reply. If everything goes in the immediate group, inspect the real response expectations before adding more filters.",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "93cc409091f3",
+    "kind": "html",
+    "text": "Sort examples from your own day",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "965e0fffebc8",
+    "kind": "html",
+    "text": "Keep an interruption when waiting would create a real problem before your next planned check. Review useful but nonurgent updates at a chosen time. Turn off alerts that do not support a responsibility you want to keep. These decisions depend on the work period and the people relying on you, not on which app has the loudest badge.",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "a0224c1c50b5",
+    "kind": "text",
+    "text": "Should I turn off every notification?",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "b2af9fb27bce",
+    "kind": "html",
+    "text": "A support worker on duty, a parent waiting for a school call, and someone editing a report have different requirements. Start with those requirements. A notification setup works when it protects useful work while still delivering the messages you actually need in time.",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "b33de923b05f",
+    "kind": "text",
+    "text": "Is checking messages three times a day the best schedule?",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "b720784ea9b6",
+    "kind": "html",
+    "text": "Review later: updates you need to read but can safely leave until the agreed time.",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "b8bd6fb039d5",
+    "kind": "html",
+    "text": "In <a href=\"https://static1.squarespace.com/static/57a40c19414fb54f51f8095f/t/685daca461a93c25f5b3dabe/1750969509917/2019%2BFitz%2BBatching.pdf\">Fitz and colleagues’ randomized notification-batching study</a>, the analysis included 237 smartphone users in India. Three daily notification batches improved some self-reported outcomes compared with normal delivery. Removing delivery entirely increased some anxiety and phone-related fear-of-missing-out measures. Participants could still open their apps. The short study does not establish an ideal schedule for every job, and feeling more productive is not the same as measured work output.",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "b9c9bee5dfe1",
+    "kind": "html",
+    "text": "Clarify: messages marked urgent whose actual deadline or consequence is unclear.",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "ba683b2fd78a",
+    "kind": "html",
+    "text": "<a href=\"#sort-examples-from-your-own-day\">Sort examples from your own day</a>",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "bf2c3db169af",
+    "kind": "html",
+    "text": "For teammates, make the response arrangement concrete: “I will check the channel after this draft; call me if the delivery is blocked before then.” An agreement about what qualifies is more useful than a vague promise to be less available. If your work cannot support delayed replies, use a handoff or a smaller protected period instead.",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "c15f4fbe8ac4",
+    "kind": "html",
+    "text": "<a href=\"https://static1.squarespace.com/static/57a40c19414fb54f51f8095f/t/685daca461a93c25f5b3dabe/1750969509917/2019%2BFitz%2BBatching.pdf\">Fitz et al. (2019): Batching smartphone notifications can improve well-being</a>",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "c808dd12d91e",
+    "kind": "html",
+    "text": "On iPhone, Apple documents <a href=\"https://support.apple.com/en-ie/guide/iphone/iph21d43af5b/27/ios/27\">Focus controls for selected people and apps</a>. Open Settings, choose Focus and the profile you want, then review People and Apps. Check whether you are allowing selected senders or silencing selected senders; those choices have different effects. Review any time-sensitive or intelligent breakthrough options rather than assuming all alerts will be filtered identically.",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "c881290e8c76",
+    "kind": "html",
+    "text": "Test the exceptions before relying on them",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "c88fbce3dccb",
+    "kind": "text",
+    "text": "Not by default. Preserve the contacts, alarms, and events you rely on, and decide which other alerts can wait. Test the actual behavior of your chosen exceptions.",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "ef47f8bf6a0a",
+    "kind": "text",
+    "text": "It was one condition in a particular study, not a universal recommendation. Choose a routine that meets your response obligations and evaluate both useful work and missed messages.",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "f4ecbc01c88e",
+    "kind": "html",
+    "text": "An AI chat can become another place to check for something new. Give it a defined job using the <a href=\"/blog/use-ai-without-endless-prompts.html\">bounded AI workflow</a>. After several work periods, review missed obligations as well as interruptions avoided. Keep the settings that fit both. If a necessary alert failed, repair that route before extending the quiet periods.",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "f60f3140745a",
+    "kind": "html",
+    "text": "<a href=\"#decide-what-cannot-wait-until-your-next-check\">Decide what cannot wait until your next check</a>",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
+    ]
+  },
+  {
+    "id": "fec81b543904",
+    "kind": "html",
+    "text": "<a href=\"https://support.google.com/android/answer/9069335?hl=en\">Google: Modes and Do Not Disturb on Android</a>",
+    "pages": [
+      "/blog/which-notifications-to-keep-on-while-working.html"
     ]
   },
   {
