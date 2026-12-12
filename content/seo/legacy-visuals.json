@@ -1,0 +1,415 @@
+[
+  {
+    "slug": "how-to-break-down-tasks-adhd-executive-dysfunction",
+    "visuals": [
+      {
+        "id": "concrete-actions",
+        "type": "routes",
+        "beforeHeading": "Try the 2-minute ramp",
+        "kicker": "Practical examples",
+        "title": "Turn a category into something you can do",
+        "caption": "Choose a visible action with an object.",
+        "items": [
+          {
+            "icon": "note",
+            "label": "Kitchen",
+            "response": {
+              "label": "Put plates in the sink",
+              "text": "One place to start."
+            }
+          },
+          {
+            "icon": "computer",
+            "label": "Website",
+            "response": {
+              "label": "Draft the pricing section",
+              "text": "One part of the page."
+            }
+          },
+          {
+            "icon": "clock",
+            "label": "Birthday",
+            "response": {
+              "label": "Order candles by Friday",
+              "text": "One action with a deadline."
+            }
+          }
+        ],
+        "result": "Start with the next visible step"
+      },
+      {
+        "id": "small-start-plan",
+        "type": "note",
+        "beforeHeading": "Tiny is not childish",
+        "kicker": "Example starting plan",
+        "title": "Make the first attempt specific",
+        "caption": "Choose a duration you can manage; this is an example, not a required interval.",
+        "label": "Start the document",
+        "items": [
+          {
+            "label": "Action",
+            "text": "Open the draft and write one rough sentence."
+          },
+          {
+            "label": "Place",
+            "text": "The document already open on your screen."
+          },
+          {
+            "label": "Boundary",
+            "text": "Try for two minutes, then decide what comes next."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "how-to-build-a-neurodivergent-friendly-productivity-system",
+    "visuals": [
+      {
+        "id": "system-bottleneck",
+        "type": "decision",
+        "beforeHeading": "Pick one home base",
+        "kicker": "Practical guide",
+        "title": "Start with the part that gets stuck",
+        "caption": "Choose support for the difficulty you actually notice.",
+        "question": "Where does the task get lost?",
+        "items": [
+          {
+            "label": "Capture",
+            "text": "Use an inbox you can reach quickly."
+          },
+          {
+            "label": "Starting",
+            "text": "Write a smaller next action."
+          },
+          {
+            "label": "Finishing",
+            "text": "Define the visible result that counts as done."
+          }
+        ]
+      },
+      {
+        "id": "low-energy-plan",
+        "type": "brief",
+        "beforeHeading": "Review without judgment",
+        "kicker": "Example fallback plan",
+        "title": "Keep a version for lower-energy days",
+        "caption": "Adjust the plan to the day you have.",
+        "items": [
+          {
+            "icon": "target",
+            "label": "Minimum task",
+            "text": "Choose one small action you can attempt."
+          },
+          {
+            "icon": "clock",
+            "label": "Buffer",
+            "text": "Leave room between commitments."
+          },
+          {
+            "icon": "pause",
+            "label": "Break",
+            "text": "Make space to pause and recover."
+          },
+          {
+            "icon": "note",
+            "label": "Reset",
+            "text": "Move unfinished work to a realistic next opportunity."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "how-to-capture-tasks-before-you-forget-them",
+    "visuals": [
+      {
+        "id": "capture-review-flow",
+        "type": "steps",
+        "beforeHeading": "Use voice when typing is too much",
+        "kicker": "Practical workflow",
+        "title": "Capture first, clarify when you review",
+        "caption": "Keep the initial recording step simple.",
+        "items": [
+          {
+            "icon": "note",
+            "label": "Capture",
+            "text": "Save enough of the thought to recognize it."
+          },
+          {
+            "icon": "search",
+            "label": "Review",
+            "text": "Return to one inbox at a chosen time."
+          },
+          {
+            "icon": "target",
+            "label": "Clarify",
+            "text": "Turn vague notes into concrete next actions."
+          }
+        ],
+        "note": "Choose a capture method that is safe and convenient in the moment."
+      },
+      {
+        "id": "capture-example",
+        "type": "note",
+        "beforeHeading": "The goal",
+        "kicker": "Example inbox review",
+        "title": "Give a rough note a useful next step",
+        "caption": "The first note does not need perfect wording.",
+        "label": "An appointment to arrange",
+        "items": [
+          {
+            "label": "Captured",
+            "text": "Dentist appointment."
+          },
+          {
+            "label": "Next action",
+            "text": "Call the dentist to ask for an appointment."
+          },
+          {
+            "label": "Useful detail",
+            "text": "Add the number or timing you need when you review."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "how-to-finish-tasks-instead-of-leaving-them-almost-done",
+    "visuals": [
+      {
+        "id": "finish-last-action",
+        "type": "routes",
+        "beforeHeading": "Use a completion ritual",
+        "kicker": "Practical examples",
+        "title": "Find the action after “almost done”",
+        "caption": "Make completion something you can observe.",
+        "items": [
+          {
+            "icon": "note",
+            "label": "Email drafted",
+            "response": {
+              "label": "Send the approved message",
+              "text": "Confirm it left the draft folder."
+            }
+          },
+          {
+            "icon": "check",
+            "label": "Form filled out",
+            "response": {
+              "label": "Submit the completed form",
+              "text": "Look for the confirmation."
+            }
+          }
+        ],
+        "result": "Mark done when the result is confirmed"
+      },
+      {
+        "id": "waiting-note",
+        "type": "note",
+        "beforeHeading": "Finishing is nervous-system relief",
+        "kicker": "Example follow-up note",
+        "title": "Give waiting work a place to live",
+        "caption": "Record what needs to happen before you can finish.",
+        "label": "Waiting for a reply",
+        "items": [
+          {
+            "label": "Who and what",
+            "text": "Sam: confirm the design review date."
+          },
+          {
+            "label": "Follow-up",
+            "text": "Check again on the date you choose."
+          },
+          {
+            "label": "Context",
+            "text": "Keep the original conversation with the task."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "how-to-stay-focused-on-tasks-neurodivergent",
+    "visuals": [
+      {
+        "id": "one-task-surface",
+        "type": "brief",
+        "beforeHeading": "Use timers kindly",
+        "kicker": "Example work setup",
+        "title": "Bring the next action into view",
+        "caption": "Gather what this task needs in one place.",
+        "items": [
+          {
+            "icon": "note",
+            "label": "The work",
+            "text": "Open the document you will use."
+          },
+          {
+            "icon": "target",
+            "label": "The next step",
+            "text": "Write the action you will start with."
+          },
+          {
+            "icon": "clock",
+            "label": "The boundary",
+            "text": "Choose when to pause and review."
+          },
+          {
+            "icon": "pause",
+            "label": "Later",
+            "text": "Keep a place for unrelated thoughts."
+          }
+        ]
+      },
+      {
+        "id": "return-to-focus",
+        "type": "steps",
+        "beforeHeading": "A focus reset script",
+        "kicker": "Practical reset",
+        "title": "Make returning a repeatable action",
+        "caption": "Use this when a distraction pulls you away.",
+        "items": [
+          {
+            "icon": "note",
+            "label": "Capture",
+            "text": "Write down the thought that needs a later review."
+          },
+          {
+            "icon": "search",
+            "label": "Locate",
+            "text": "Find your exact next action."
+          },
+          {
+            "icon": "target",
+            "label": "Resume",
+            "text": "Restart with a manageable work period."
+          }
+        ],
+        "note": "The aim is returning to useful work, not never getting distracted."
+      }
+    ]
+  },
+  {
+    "slug": "why-completing-tasks-is-hard-for-neurodivergent-people",
+    "visuals": [
+      {
+        "id": "kitchen-start",
+        "type": "steps",
+        "beforeHeading": "Working memory can drop the task",
+        "kicker": "Example task breakdown",
+        "title": "Make one part of the kitchen visible",
+        "caption": "A broad project can become a short sequence.",
+        "items": [
+          {
+            "icon": "search",
+            "label": "Choose",
+            "text": "Start with the plates."
+          },
+          {
+            "icon": "target",
+            "label": "Act",
+            "text": "Put the plates in the sink."
+          },
+          {
+            "icon": "check",
+            "label": "Review",
+            "text": "Pause and choose the next small action."
+          }
+        ],
+        "note": "This illustrates a smaller starting point, not a treatment or a complete cleaning routine."
+      },
+      {
+        "id": "support-match",
+        "type": "matrix",
+        "beforeHeading": "Try this instead",
+        "kicker": "Practical guide",
+        "title": "Match support to the difficult step",
+        "caption": "Notice the obstacle before adding another tool.",
+        "items": [
+          {
+            "icon": "note",
+            "label": "Remembering",
+            "text": "Put the commitment somewhere you will review."
+          },
+          {
+            "icon": "target",
+            "label": "Starting",
+            "text": "Choose a clear first action."
+          },
+          {
+            "icon": "pause",
+            "label": "Staying with it",
+            "text": "Reduce competing signals where possible."
+          },
+          {
+            "icon": "check",
+            "label": "Finishing",
+            "text": "Name the result that closes this task."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "why-you-forget-tasks",
+    "visuals": [
+      {
+        "id": "capture-at-safe-moment",
+        "type": "steps",
+        "beforeHeading": "What actually works: capture now, organize later",
+        "kicker": "Practical capture guide",
+        "title": "Give the thought a place to land",
+        "caption": "Choose a safe moment to use your capture tool.",
+        "items": [
+          {
+            "icon": "note",
+            "label": "Record",
+            "text": "Keep enough detail to recognize the intention."
+          },
+          {
+            "icon": "check",
+            "label": "Confirm",
+            "text": "Check that the note or task was saved."
+          },
+          {
+            "icon": "search",
+            "label": "Review",
+            "text": "Return to it when you can act."
+          }
+        ],
+        "note": "A saved task still needs a review; capture alone does not finish it."
+      },
+      {
+        "id": "review-spoken-list",
+        "type": "brief",
+        "beforeHeading": "The takeaway",
+        "kicker": "Example capture review",
+        "title": "Check each action after processing",
+        "caption": "One spoken sentence may contain several tasks.",
+        "items": [
+          {
+            "icon": "phone",
+            "label": "Call",
+            "text": "The pediatrician, with the intended date."
+          },
+          {
+            "icon": "note",
+            "label": "Buy",
+            "text": "Wipes."
+          },
+          {
+            "icon": "check",
+            "label": "Return",
+            "text": "The package."
+          },
+          {
+            "icon": "search",
+            "label": "Follow up",
+            "text": "On the daycare forms."
+          }
+        ]
+      }
+    ]
+  }
+]

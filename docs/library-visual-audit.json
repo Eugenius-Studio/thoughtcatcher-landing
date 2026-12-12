@@ -1,0 +1,556 @@
+{
+  "reviewedOn": "2026-12-12",
+  "scope": "All 47 published English blog articles and their seven translations; unpublished feature drafts excluded. Editorial review for visual relevance and claim consistency, not a fresh external source audit.",
+  "languages": [
+    "en",
+    "es",
+    "de",
+    "ko",
+    "ja",
+    "ru",
+    "fr",
+    "pt-BR"
+  ],
+  "articles": 47,
+  "graphicsAdded": 80,
+  "graphicsTotal": 89,
+  "textOnlyArticlesBefore": 36,
+  "screenshotArticlesWithoutDiagramsBefore": 8,
+  "illustratedArticlesBefore": 3,
+  "approach": "Two explanatory graphics on each text-only article; one complementary graphic on each screenshot-based article; retain the three focus articles with three graphics each.",
+  "entries": [
+    {
+      "slug": "alternatives-to-apple-notes",
+      "graphicsBefore": 0,
+      "graphicsAfter": 2,
+      "graphicsAdded": 2,
+      "screenshotFigures": 0,
+      "figureTitleIds": [
+        "alternatives-apple-notes-hardest-note-title",
+        "alternatives-apple-notes-sample-move-title"
+      ]
+    },
+    {
+      "slug": "alternatives-to-google-keep",
+      "graphicsBefore": 0,
+      "graphicsAfter": 2,
+      "graphicsAdded": 2,
+      "screenshotFigures": 0,
+      "figureTitleIds": [
+        "alternatives-keep-pocket-note-title",
+        "alternatives-keep-five-day-trial-title"
+      ]
+    },
+    {
+      "slug": "alternatives-to-microsoft-to-do",
+      "graphicsBefore": 0,
+      "graphicsAfter": 2,
+      "graphicsAdded": 2,
+      "screenshotFigures": 0,
+      "figureTitleIds": [
+        "alternatives-to-do-outlook-choice-title",
+        "alternatives-to-do-weekly-review-title"
+      ]
+    },
+    {
+      "slug": "alternatives-to-things-3",
+      "graphicsBefore": 0,
+      "graphicsAfter": 2,
+      "graphicsAdded": 2,
+      "screenshotFigures": 0,
+      "figureTitleIds": [
+        "alternatives-things-date-meanings-title",
+        "alternatives-things-trial-project-title"
+      ]
+    },
+    {
+      "slug": "alternatives-to-todoist",
+      "graphicsBefore": 0,
+      "graphicsAfter": 2,
+      "graphicsAdded": 2,
+      "screenshotFigures": 0,
+      "figureTitleIds": [
+        "alternatives-todoist-workshop-meanings-title",
+        "alternatives-todoist-behavior-trial-title"
+      ]
+    },
+    {
+      "slug": "automatic-task-organization",
+      "graphicsBefore": 0,
+      "graphicsAfter": 1,
+      "graphicsAdded": 1,
+      "screenshotFigures": 1,
+      "figureTitleIds": [
+        "feature-types-describe-work-title"
+      ]
+    },
+    {
+      "slug": "blurts-vs-apple-reminders",
+      "graphicsBefore": 0,
+      "graphicsAfter": 2,
+      "graphicsAdded": 2,
+      "screenshotFigures": 0,
+      "figureTitleIds": [
+        "compare-reminders-capture-fit-title",
+        "compare-reminders-two-examples-title"
+      ]
+    },
+    {
+      "slug": "blurts-vs-google-tasks",
+      "graphicsBefore": 0,
+      "graphicsAfter": 2,
+      "graphicsAdded": 2,
+      "screenshotFigures": 0,
+      "figureTitleIds": [
+        "compare-google-task-origins-title",
+        "compare-google-account-proof-title"
+      ]
+    },
+    {
+      "slug": "blurts-vs-microsoft-to-do",
+      "graphicsBefore": 0,
+      "graphicsAfter": 2,
+      "graphicsAdded": 2,
+      "screenshotFigures": 0,
+      "figureTitleIds": [
+        "compare-microsoft-destinations-title",
+        "compare-microsoft-next-morning-title"
+      ]
+    },
+    {
+      "slug": "blurts-vs-notion",
+      "graphicsBefore": 0,
+      "graphicsAfter": 2,
+      "graphicsAdded": 2,
+      "screenshotFigures": 0,
+      "figureTitleIds": [
+        "compare-notion-problem-choice-title",
+        "compare-notion-database-check-title"
+      ]
+    },
+    {
+      "slug": "blurts-vs-otter",
+      "graphicsBefore": 0,
+      "graphicsAfter": 2,
+      "graphicsAdded": 2,
+      "screenshotFigures": 0,
+      "figureTitleIds": [
+        "compare-otter-output-choice-title",
+        "compare-otter-commitment-review-title"
+      ]
+    },
+    {
+      "slug": "blurts-vs-ticktick",
+      "graphicsBefore": 0,
+      "graphicsAfter": 2,
+      "graphicsAdded": 2,
+      "screenshotFigures": 0,
+      "figureTitleIds": [
+        "compare-ticktick-existing-routine-title",
+        "compare-ticktick-evening-trial-title"
+      ]
+    },
+    {
+      "slug": "blurts-vs-todoist",
+      "graphicsBefore": 0,
+      "graphicsAfter": 2,
+      "graphicsAdded": 2,
+      "screenshotFigures": 0,
+      "figureTitleIds": [
+        "compare-todoist-destination-title",
+        "compare-todoist-intent-check-title"
+      ]
+    },
+    {
+      "slug": "daily-task-reminder",
+      "graphicsBefore": 0,
+      "graphicsAfter": 2,
+      "graphicsAdded": 2,
+      "screenshotFigures": 0,
+      "figureTitleIds": [
+        "feature-reminder-permission-title",
+        "feature-reminder-snapshot-title"
+      ]
+    },
+    {
+      "slug": "edit-complete-tasks",
+      "graphicsBefore": 0,
+      "graphicsAfter": 1,
+      "graphicsAdded": 1,
+      "screenshotFigures": 1,
+      "figureTitleIds": [
+        "feature-task-control-choice-title"
+      ]
+    },
+    {
+      "slug": "google-tasks-integration",
+      "graphicsBefore": 0,
+      "graphicsAfter": 2,
+      "graphicsAdded": 2,
+      "screenshotFigures": 0,
+      "figureTitleIds": [
+        "feature-google-account-list-title",
+        "feature-google-linked-copies-title"
+      ]
+    },
+    {
+      "slug": "home-screen-widgets",
+      "graphicsBefore": 0,
+      "graphicsAfter": 2,
+      "graphicsAdded": 2,
+      "screenshotFigures": 0,
+      "figureTitleIds": [
+        "feature-widget-entrances-title",
+        "feature-widget-snapshot-limits-title"
+      ]
+    },
+    {
+      "slug": "how-to-break-down-tasks-adhd-executive-dysfunction",
+      "graphicsBefore": 0,
+      "graphicsAfter": 2,
+      "graphicsAdded": 2,
+      "screenshotFigures": 0,
+      "figureTitleIds": [
+        "concrete-actions-title",
+        "small-start-plan-title"
+      ]
+    },
+    {
+      "slug": "how-to-build-a-neurodivergent-friendly-productivity-system",
+      "graphicsBefore": 0,
+      "graphicsAfter": 2,
+      "graphicsAdded": 2,
+      "screenshotFigures": 0,
+      "figureTitleIds": [
+        "system-bottleneck-title",
+        "low-energy-plan-title"
+      ]
+    },
+    {
+      "slug": "how-to-capture-tasks-before-you-forget-them",
+      "graphicsBefore": 0,
+      "graphicsAfter": 2,
+      "graphicsAdded": 2,
+      "screenshotFigures": 0,
+      "figureTitleIds": [
+        "capture-review-flow-title",
+        "capture-example-title"
+      ]
+    },
+    {
+      "slug": "how-to-finish-tasks-instead-of-leaving-them-almost-done",
+      "graphicsBefore": 0,
+      "graphicsAfter": 2,
+      "graphicsAdded": 2,
+      "screenshotFigures": 0,
+      "figureTitleIds": [
+        "finish-last-action-title",
+        "waiting-note-title"
+      ]
+    },
+    {
+      "slug": "how-to-stay-focused-on-tasks-neurodivergent",
+      "graphicsBefore": 0,
+      "graphicsAfter": 2,
+      "graphicsAdded": 2,
+      "screenshotFigures": 0,
+      "figureTitleIds": [
+        "one-task-surface-title",
+        "return-to-focus-title"
+      ]
+    },
+    {
+      "slug": "how-to-stay-focused-with-ai-and-notifications",
+      "graphicsBefore": 3,
+      "graphicsAfter": 3,
+      "graphicsAdded": 0,
+      "screenshotFigures": 0,
+      "figureTitleIds": [
+        "attention-routes-title",
+        "focus-session-title",
+        "return-note-title"
+      ]
+    },
+    {
+      "slug": "lens-task-filters",
+      "graphicsBefore": 0,
+      "graphicsAfter": 1,
+      "graphicsAdded": 1,
+      "screenshotFigures": 1,
+      "figureTitleIds": [
+        "feature-lens-find-task-title"
+      ]
+    },
+    {
+      "slug": "live-transcription",
+      "graphicsBefore": 0,
+      "graphicsAfter": 2,
+      "graphicsAdded": 2,
+      "screenshotFigures": 0,
+      "figureTitleIds": [
+        "feature-live-final-text-title",
+        "feature-blank-preview-checks-title"
+      ]
+    },
+    {
+      "slug": "microsoft-planner-integration",
+      "graphicsBefore": 0,
+      "graphicsAfter": 1,
+      "graphicsAdded": 1,
+      "screenshotFigures": 2,
+      "figureTitleIds": [
+        "feature-planner-assignment-title"
+      ]
+    },
+    {
+      "slug": "multilingual-task-capture",
+      "graphicsBefore": 0,
+      "graphicsAfter": 2,
+      "graphicsAdded": 2,
+      "screenshotFigures": 0,
+      "figureTitleIds": [
+        "feature-language-layers-title",
+        "feature-mixed-language-review-title"
+      ]
+    },
+    {
+      "slug": "natural-language-due-dates",
+      "graphicsBefore": 0,
+      "graphicsAfter": 1,
+      "graphicsAdded": 1,
+      "screenshotFigures": 1,
+      "figureTitleIds": [
+        "feature-timing-context-title"
+      ]
+    },
+    {
+      "slug": "notion-integration",
+      "graphicsBefore": 0,
+      "graphicsAfter": 1,
+      "graphicsAdded": 1,
+      "screenshotFigures": 2,
+      "figureTitleIds": [
+        "feature-notion-property-check-title"
+      ]
+    },
+    {
+      "slug": "shared-grocery-list",
+      "graphicsBefore": 0,
+      "graphicsAfter": 2,
+      "graphicsAdded": 2,
+      "screenshotFigures": 0,
+      "figureTitleIds": [
+        "feature-grocery-join-trip-title",
+        "feature-grocery-next-trip-title"
+      ]
+    },
+    {
+      "slug": "sign-in-with-apple",
+      "graphicsBefore": 0,
+      "graphicsAfter": 1,
+      "graphicsAdded": 1,
+      "screenshotFigures": 1,
+      "figureTitleIds": [
+        "feature-apple-identity-destination-title"
+      ]
+    },
+    {
+      "slug": "task-archive",
+      "graphicsBefore": 0,
+      "graphicsAfter": 2,
+      "graphicsAdded": 2,
+      "screenshotFigures": 0,
+      "figureTitleIds": [
+        "feature-archive-capture-age-title",
+        "feature-archive-future-deadline-title"
+      ]
+    },
+    {
+      "slug": "use-ai-without-endless-prompts",
+      "graphicsBefore": 3,
+      "graphicsAfter": 3,
+      "graphicsAdded": 0,
+      "screenshotFigures": 0,
+      "figureTitleIds": [
+        "prompt-loop-title",
+        "prompt-brief-title",
+        "prompt-decision-title"
+      ]
+    },
+    {
+      "slug": "voice-to-tasks",
+      "graphicsBefore": 0,
+      "graphicsAfter": 1,
+      "graphicsAdded": 1,
+      "screenshotFigures": 1,
+      "figureTitleIds": [
+        "feature-capture-next-step-title"
+      ]
+    },
+    {
+      "slug": "which-notifications-to-keep-on-while-working",
+      "graphicsBefore": 3,
+      "graphicsAfter": 3,
+      "graphicsAdded": 0,
+      "screenshotFigures": 0,
+      "figureTitleIds": [
+        "notification-sort-title",
+        "notification-surfaces-title",
+        "notification-test-title"
+      ]
+    },
+    {
+      "slug": "why-completing-tasks-is-hard-for-neurodivergent-people",
+      "graphicsBefore": 0,
+      "graphicsAfter": 2,
+      "graphicsAdded": 2,
+      "screenshotFigures": 0,
+      "figureTitleIds": [
+        "kitchen-start-title",
+        "support-match-title"
+      ]
+    },
+    {
+      "slug": "why-writing-tasks-down-helps-your-brain",
+      "graphicsBefore": 0,
+      "graphicsAfter": 2,
+      "graphicsAdded": 2,
+      "screenshotFigures": 0,
+      "figureTitleIds": [
+        "writing-tasks-cue-opportunity-title",
+        "writing-tasks-reminder-review-title"
+      ]
+    },
+    {
+      "slug": "why-you-forget-tasks",
+      "graphicsBefore": 0,
+      "graphicsAfter": 2,
+      "graphicsAdded": 2,
+      "screenshotFigures": 0,
+      "figureTitleIds": [
+        "capture-at-safe-moment-title",
+        "review-spoken-list-title"
+      ]
+    },
+    {
+      "slug": "why-your-brain-avoids-overwhelming-tasks",
+      "graphicsBefore": 0,
+      "graphicsAfter": 2,
+      "graphicsAdded": 2,
+      "screenshotFigures": 0,
+      "figureTitleIds": [
+        "overwhelming-tasks-match-obstacle-title",
+        "overwhelming-tasks-commitment-check-title"
+      ]
+    },
+    {
+      "slug": "why-your-brain-chooses-easy-tasks",
+      "graphicsBefore": 0,
+      "graphicsAfter": 2,
+      "graphicsAdded": 2,
+      "screenshotFigures": 0,
+      "figureTitleIds": [
+        "easy-tasks-value-and-entry-title",
+        "easy-tasks-proposal-entrance-title"
+      ]
+    },
+    {
+      "slug": "why-your-brain-forgets-why-you-entered-a-room",
+      "graphicsBefore": 0,
+      "graphicsAfter": 2,
+      "graphicsAdded": 2,
+      "screenshotFigures": 0,
+      "figureTitleIds": [
+        "doorway-room-cues-title",
+        "doorway-carry-purpose-title"
+      ]
+    },
+    {
+      "slug": "why-your-brain-gets-ideas-before-sleep",
+      "graphicsBefore": 0,
+      "graphicsAfter": 2,
+      "graphicsAdded": 2,
+      "screenshotFigures": 0,
+      "figureTitleIds": [
+        "sleep-ideas-bedtime-note-title",
+        "sleep-ideas-daylight-review-title"
+      ]
+    },
+    {
+      "slug": "why-your-brain-gets-ideas-in-the-shower-or-on-a-walk",
+      "graphicsBefore": 0,
+      "graphicsAfter": 2,
+      "graphicsAdded": 2,
+      "screenshotFigures": 0,
+      "figureTitleIds": [
+        "walking-ideas-generate-and-check-title",
+        "walking-ideas-break-experiment-title"
+      ]
+    },
+    {
+      "slug": "why-your-brain-keeps-unfinished-tasks-in-mind",
+      "graphicsBefore": 0,
+      "graphicsAfter": 2,
+      "graphicsAdded": 2,
+      "screenshotFigures": 0,
+      "figureTitleIds": [
+        "unfinished-tasks-email-plan-title",
+        "unfinished-tasks-next-decision-title"
+      ]
+    },
+    {
+      "slug": "why-your-brain-likes-tasks-at-night",
+      "graphicsBefore": 0,
+      "graphicsAfter": 2,
+      "graphicsAdded": 2,
+      "screenshotFigures": 0,
+      "figureTitleIds": [
+        "night-tasks-conditions-title",
+        "night-tasks-evening-note-title"
+      ]
+    },
+    {
+      "slug": "why-your-brain-puts-urgent-tasks-before-important-work",
+      "graphicsBefore": 0,
+      "graphicsAfter": 2,
+      "graphicsAdded": 2,
+      "screenshotFigures": 0,
+      "figureTitleIds": [
+        "urgent-tasks-date-meanings-title",
+        "urgent-tasks-consequences-title"
+      ]
+    },
+    {
+      "slug": "why-your-brain-struggles-to-return-after-interruptions",
+      "graphicsBefore": 0,
+      "graphicsAfter": 2,
+      "graphicsAdded": 2,
+      "screenshotFigures": 0,
+      "figureTitleIds": [
+        "interruptions-two-experiences-title",
+        "interruptions-restart-example-title"
+      ]
+    }
+  ],
+  "validation": {
+    "activeTranslationUnitsPerLanguage": 3128,
+    "newUnitsPerLanguage": 717,
+    "previousCatalogEntriesPreservedPerLanguage": 2452,
+    "localizedArticlePages": 376,
+    "localizedFigureInstances": 712,
+    "browserWidths": [
+      320,
+      390,
+      1280
+    ],
+    "browserPageChecks": 1128,
+    "browserDiagramChecks": 2136,
+    "browserLayoutIssues": 0,
+    "technicalPagesChecked": 464,
+    "internalLinksAndAssetsChecked": 35681,
+    "sitemapUrls": 440,
+    "unchangedOriginalScreenshots": 8,
+    "idempotentGeneratedFiles": 467,
+    "releaseHold": "Existing privacy/account owner-confirmation hold unchanged; not a release approval."
+  }
+}

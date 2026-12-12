@@ -8,7 +8,7 @@
     "preview": false,
     "cta": false,
     "publishedAt": "2026-12-06",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-12",
     "verifiedAt": "2026-12-05",
     "sections": [
       {
@@ -112,6 +112,62 @@
         "label": "Evernote features",
         "url": "https://evernote.com/features"
       }
+    ],
+    "visuals": [
+      {
+        "id": "alternatives-apple-notes-hardest-note",
+        "type": "brief",
+        "afterSection": 5,
+        "title": "Let your hardest ordinary note set the test",
+        "caption": "Choose a candidate using the material you genuinely return to.",
+        "items": [
+          {
+            "icon": "note",
+            "label": "Repair details",
+            "text": "Keep the photograph, supplier link, and measurement together."
+          },
+          {
+            "icon": "note",
+            "label": "Writing",
+            "text": "Check whether reusable text remains comfortable to edit."
+          },
+          {
+            "icon": "search",
+            "label": "Reference",
+            "text": "Retrieve the detail you only partly remember."
+          },
+          {
+            "icon": "check",
+            "label": "Shared decisions",
+            "text": "Include the other person’s access in the choice."
+          }
+        ]
+      },
+      {
+        "id": "alternatives-apple-notes-sample-move",
+        "type": "steps",
+        "afterSection": 6,
+        "title": "Move ten notes before moving the library",
+        "caption": "Keep the originals while testing the documented transfer path.",
+        "items": [
+          {
+            "icon": "note",
+            "label": "Sample",
+            "text": "Include text, checklists, tables, attachments, long notes, and shared material."
+          },
+          {
+            "icon": "search",
+            "label": "Inspect",
+            "text": "Check content, links, dates, organization, and access across devices."
+          },
+          {
+            "icon": "check",
+            "label": "Decide",
+            "text": "After a week, review retrieval and updating effort."
+          }
+        ],
+        "note": "Identify manual repairs before moving the rest."
+      }
     ]
   },
   {
@@ -123,7 +179,7 @@
     "preview": false,
     "cta": false,
     "publishedAt": "2026-12-06",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-12",
     "verifiedAt": "2026-12-05",
     "sections": [
       {
@@ -219,6 +275,62 @@
         "label": "Recording audio in Apple Notes",
         "url": "https://support.apple.com/en-euro/guide/iphone/iphbe11247b5/ios"
       }
+    ],
+    "visuals": [
+      {
+        "id": "alternatives-keep-pocket-note",
+        "type": "matrix",
+        "afterSection": 0,
+        "title": "Keep the pocket-note habit intact",
+        "caption": "Evaluate the quick everyday sequence before building a new organization system.",
+        "items": [
+          {
+            "icon": "note",
+            "label": "Save",
+            "text": "Capture the small thought before it disappears."
+          },
+          {
+            "icon": "phone",
+            "label": "Include",
+            "text": "Try the photographs, recordings, and checklists you actually use."
+          },
+          {
+            "icon": "search",
+            "label": "Find",
+            "text": "Retrieve information without maintaining a complicated structure."
+          },
+          {
+            "icon": "check",
+            "label": "Share",
+            "text": "Check the information your collaborator can really see."
+          }
+        ]
+      },
+      {
+        "id": "alternatives-keep-five-day-trial",
+        "type": "steps",
+        "afterSection": 5,
+        "title": "Try five days of ordinary scraps",
+        "caption": "Use one candidate for new notes while keeping the old collection accessible.",
+        "items": [
+          {
+            "icon": "note",
+            "label": "Capture",
+            "text": "Save real details, including your usual image or recording."
+          },
+          {
+            "icon": "search",
+            "label": "Retrieve",
+            "text": "Search by a remembered word and reopen on another device."
+          },
+          {
+            "icon": "check",
+            "label": "Collaborate",
+            "text": "Edit one shared list from both accounts."
+          }
+        ],
+        "note": "Inspect transferred content and access before deleting originals."
+      }
     ]
   },
   {
@@ -230,7 +342,7 @@
     "preview": false,
     "cta": false,
     "publishedAt": "2026-12-06",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-12",
     "verifiedAt": "2026-12-05",
     "sections": [
       {
@@ -335,6 +447,57 @@
         "label": "Apple Reminders capabilities",
         "url": "https://support.apple.com/en-us/102484"
       }
+    ],
+    "visuals": [
+      {
+        "id": "alternatives-todoist-workshop-meanings",
+        "type": "brief",
+        "afterSection": 5,
+        "title": "Preserve four meanings in one project",
+        "caption": "Use the community workshop to test what each entry must communicate.",
+        "items": [
+          {
+            "icon": "clock",
+            "label": "Reserve the room",
+            "text": "Keep the genuine booking deadline clear."
+          },
+          {
+            "icon": "note",
+            "label": "Draft the outline",
+            "text": "Show when you intend to start the work."
+          },
+          {
+            "icon": "chat",
+            "label": "Ask for a review",
+            "text": "Make the colleague’s responsibility understandable."
+          },
+          {
+            "icon": "bell",
+            "label": "Bring supplies",
+            "text": "Choose a reminder useful for the actual errand."
+          }
+        ]
+      },
+      {
+        "id": "alternatives-todoist-behavior-trial",
+        "type": "test",
+        "afterSection": 6,
+        "title": "Test behavior before importing the archive",
+        "caption": "Keep one copy authoritative while you try an active project.",
+        "items": [
+          {
+            "icon": "clock",
+            "label": "A weekly task completed late",
+            "text": "Inspect the next occurrence and distinguish work dates from deadlines."
+          },
+          {
+            "icon": "chat",
+            "label": "A task assigned to someone else",
+            "text": "Confirm what that person sees and can change."
+          }
+        ],
+        "note": "Check notes, links, subtasks, and attachments after transfer."
+      }
     ]
   },
   {
@@ -346,7 +509,7 @@
     "preview": false,
     "cta": false,
     "publishedAt": "2026-12-06",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-12",
     "verifiedAt": "2026-12-05",
     "sections": [
       {
@@ -451,6 +614,55 @@
         "label": "Microsoft To Do flagged-email requirements",
         "url": "https://support.microsoft.com/en-us/todo/using-microsoft-to-do-with-flagged-email-from-outlook"
       }
+    ],
+    "visuals": [
+      {
+        "id": "alternatives-to-do-outlook-choice",
+        "type": "decision",
+        "afterSection": 5,
+        "title": "Decide how much the Outlook link matters",
+        "caption": "Copied task text does not automatically preserve the original email relationship.",
+        "question": "Is flagged-email access essential?",
+        "items": [
+          {
+            "label": "Yes",
+            "text": "Consider staying with To Do when your mailbox is supported."
+          },
+          {
+            "label": "Occasionally",
+            "text": "Test the real effort of manually creating follow-ups."
+          },
+          {
+            "label": "Unclear",
+            "text": "Verify account and mailbox requirements before diagnosing a migration need."
+          }
+        ]
+      },
+      {
+        "id": "alternatives-to-do-weekly-review",
+        "type": "steps",
+        "afterSection": 6,
+        "title": "Rebuild the daily choice during a trial week",
+        "caption": "Include email follow-ups, personal tasks, and a shared list.",
+        "items": [
+          {
+            "icon": "target",
+            "label": "Choose each morning",
+            "text": "Select a realistic set of actions."
+          },
+          {
+            "icon": "search",
+            "label": "Work from the details",
+            "text": "Reopen source emails and check shared edits and reminders."
+          },
+          {
+            "icon": "question",
+            "label": "Inspect unfinished work",
+            "text": "Separate genuine overdue obligations from yesterday’s intentions."
+          }
+        ],
+        "note": "Retain originals until necessary details are accounted for."
+      }
     ]
   },
   {
@@ -462,7 +674,7 @@
     "preview": false,
     "cta": false,
     "publishedAt": "2026-12-06",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-12",
     "verifiedAt": "2026-12-05",
     "sections": [
       {
@@ -578,6 +790,58 @@
       {
         "label": "Things text-sharing limitations",
         "url": "https://culturedcode.com/things/support/articles/2803566/"
+      }
+    ],
+    "visuals": [
+      {
+        "id": "alternatives-things-date-meanings",
+        "type": "brief",
+        "afterSection": 0,
+        "title": "Keep the meaning behind each date",
+        "caption": "A replacement can hold every title while changing the picture of today.",
+        "items": [
+          {
+            "icon": "clock",
+            "label": "Intended start",
+            "text": "Next Tuesday describes when you want to begin."
+          },
+          {
+            "icon": "target",
+            "label": "Deadline",
+            "text": "Next Friday describes when the work must be finished."
+          },
+          {
+            "icon": "note",
+            "label": "Someday",
+            "text": "A possible future idea remains separate from committed work."
+          }
+        ]
+      },
+      {
+        "id": "alternatives-things-trial-project",
+        "type": "note",
+        "afterSection": 6,
+        "title": "Move the work day without moving the deadline",
+        "caption": "Check meaning in a small project before trusting a migration route.",
+        "label": "Trial project",
+        "items": [
+          {
+            "label": "Monday",
+            "text": "Request the measurements."
+          },
+          {
+            "label": "Tuesday",
+            "text": "Draft the plan; move this intended work day once."
+          },
+          {
+            "label": "Friday",
+            "text": "Keep the submission deadline intact after that change."
+          },
+          {
+            "label": "Later",
+            "text": "Leave the possible improvement separate from committed actions."
+          }
+        ]
       }
     ]
   }

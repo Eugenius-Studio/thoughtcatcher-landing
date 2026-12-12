@@ -100,7 +100,54 @@
         "No verified Todoist connector",
         "Manual transfer would add a step"
       ]
-    ]
+    ],
+    "visuals": [
+      {
+        "id": "compare-todoist-destination",
+        "type": "decision",
+        "afterSection": 2,
+        "title": "Let the destination guide the trial",
+        "caption": "Judge capture by where you will actually review the tasks.",
+        "question": "Where does your work live?",
+        "items": [
+          {
+            "label": "Todoist",
+            "text": "Try native Ramble first; Blurts adds a transfer step."
+          },
+          {
+            "label": "Supported destination",
+            "text": "Test Blurts with Notion, Google Tasks, or Microsoft Planner."
+          },
+          {
+            "label": "Still unclear",
+            "text": "Choose a review location before adding another inbox."
+          }
+        ]
+      },
+      {
+        "id": "compare-todoist-intent-check",
+        "type": "note",
+        "afterSection": 3,
+        "title": "Review the meaning of the ramble",
+        "caption": "Use the same ordinary speech in both tools; inspect each resulting action.",
+        "label": "Mixed-task example",
+        "items": [
+          {
+            "label": "Outline",
+            "text": "Send Maya the revised outline tomorrow; keep tomorrow attached here."
+          },
+          {
+            "label": "Venue",
+            "text": "Check whether a deposit is needed; do not turn uncertainty into payment."
+          },
+          {
+            "label": "Errand",
+            "text": "Keep coffee filters visible outside your work list."
+          }
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-12"
   },
   {
     "slug": "blurts-vs-ticktick",
@@ -207,7 +254,61 @@
         "No verified TickTick connector",
         "Evaluate native capture before adding a second inbox"
       ]
-    ]
+    ],
+    "visuals": [
+      {
+        "id": "compare-ticktick-existing-routine",
+        "type": "routes",
+        "afterSection": 2,
+        "title": "Keep the useful parts of your routine",
+        "caption": "Choose a trial around the part that still fails.",
+        "items": [
+          {
+            "icon": "clock",
+            "label": "Planning already works",
+            "response": {
+              "label": "Test native capture",
+              "text": "Try TickTick AI Voice Add before adding an inbox."
+            }
+          },
+          {
+            "icon": "chat",
+            "label": "Intentions still disappear",
+            "response": {
+              "label": "Test Blurts capture",
+              "text": "Include manual transfer; no direct TickTick connection is supported."
+            }
+          }
+        ],
+        "result": "Keep one clear place to review commitments."
+      },
+      {
+        "id": "compare-ticktick-evening-trial",
+        "type": "steps",
+        "afterSection": 3,
+        "title": "Carry the evening test into tomorrow",
+        "caption": "Compare the complete routine, including the planning tools you already use.",
+        "items": [
+          {
+            "icon": "chat",
+            "label": "Speak",
+            "text": "Include work, shopping, a household chore, and a changed date."
+          },
+          {
+            "icon": "search",
+            "label": "Inspect",
+            "text": "Check separate actions, corrections, dates, and any repeated schedule."
+          },
+          {
+            "icon": "target",
+            "label": "Continue",
+            "text": "Plan tomorrow and retrieve the shopping item on your phone."
+          }
+        ],
+        "note": "Count cleanup and transfer effort too."
+      }
+    ],
+    "updatedAt": "2026-12-12"
   },
   {
     "slug": "blurts-vs-apple-reminders",
@@ -318,7 +419,56 @@
         "Direct Reminders export is not verified",
         "Keep existing lists while testing a separate workflow"
       ]
-    ]
+    ],
+    "visuals": [
+      {
+        "id": "compare-reminders-capture-fit",
+        "type": "decision",
+        "afterSection": 2,
+        "title": "Choose the capture problem to test",
+        "caption": "Preserve the reminders and shared lists that already work.",
+        "question": "What needs help today?",
+        "items": [
+          {
+            "label": "One timed action",
+            "text": "Begin with your existing Reminders and Siri routine."
+          },
+          {
+            "label": "Several scattered intentions",
+            "text": "Test Blurts extraction and review the wording."
+          },
+          {
+            "label": "Delivery to Reminders",
+            "text": "Verify that exact handoff; Apple sign-in does not connect the list."
+          }
+        ]
+      },
+      {
+        "id": "compare-reminders-two-examples",
+        "type": "brief",
+        "afterSection": 3,
+        "title": "Give the two examples different checks",
+        "caption": "A clear reminder and an uncertain intention need different kinds of review.",
+        "items": [
+          {
+            "icon": "clock",
+            "label": "Library book",
+            "text": "Verify tomorrow morning and where you will see the reminder."
+          },
+          {
+            "icon": "question",
+            "label": "Restaurant question",
+            "text": "Keep “ask which restaurant” from becoming “book a restaurant.”"
+          },
+          {
+            "icon": "phone",
+            "label": "Your actual setup",
+            "text": "Test the device, account, language, and household access you use."
+          }
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-12"
   },
   {
     "slug": "blurts-vs-google-tasks",
@@ -425,7 +575,61 @@
         "Creates Google Tasks, not calendar events",
         "Dated tasks can be managed in Google Calendar"
       ]
-    ]
+    ],
+    "visuals": [
+      {
+        "id": "compare-google-task-origins",
+        "type": "routes",
+        "afterSection": 3,
+        "title": "Compare two starting points",
+        "caption": "Keep the destination constant while testing how an intention arrives.",
+        "items": [
+          {
+            "icon": "note",
+            "label": "Starts in Gmail",
+            "response": {
+              "label": "Preserve the source",
+              "text": "Test the route from email to task and back."
+            }
+          },
+          {
+            "icon": "chat",
+            "label": "Starts in your head",
+            "response": {
+              "label": "Compare spoken capture",
+              "text": "Inspect Blurts and available Gemini outputs for dates and conditions."
+            }
+          }
+        ],
+        "result": "Verify every result in the Google Tasks list."
+      },
+      {
+        "id": "compare-google-account-proof",
+        "type": "steps",
+        "afterSection": 4,
+        "title": "Prove the handoff in the right account",
+        "caption": "A successful capture message is only the beginning of this check.",
+        "items": [
+          {
+            "icon": "phone",
+            "label": "Confirm account",
+            "text": "Use the personal or work account you actually review."
+          },
+          {
+            "icon": "search",
+            "label": "Open destination",
+            "text": "Find the new task in the chosen Google Tasks list."
+          },
+          {
+            "icon": "check",
+            "label": "Check maintenance",
+            "text": "Inspect dates and edits without assuming changes return to Blurts."
+          }
+        ],
+        "note": "Include any extra review or copying."
+      }
+    ],
+    "updatedAt": "2026-12-12"
   },
   {
     "slug": "blurts-vs-microsoft-to-do",
@@ -437,7 +641,7 @@
       {
         "heading": "Capture and daily review solve different parts of the problem",
         "paragraphs": [
-          "Microsoft To Do is a strong starting point when your tasks belong beside Outlook and your day begins with a deliberate list of priorities. Blurts focuses on an earlier moment: taking spoken thoughts and turning them into clean tasks. If To Do already works as your review system, the practical question is whether a different capture route helps you feed it without extra maintenance.",
+          "Microsoft To Do is a strong starting point when your tasks belong beside Outlook and your day begins with a deliberate list of priorities. Blurts focuses on an earlier moment: taking spoken thoughts and turning them into clean tasks. If To Do already works as your review system, compare a different capture route with the review and transfer work it adds. Blurts sends to Microsoft Planner, not directly to Microsoft To Do.",
           "That makes this less of an automatic replacement decision than a workflow decision. You may need a better way to record thoughts without needing a new place to organize your day. Alternatively, the native tools you already use may be sufficient. Judge both choices by whether commitments arrive in the right place with enough context to act."
         ],
         "bullets": []
@@ -540,7 +744,61 @@
         "No direct Microsoft To Do connector verified",
         "Do not assume Planner delivery equals To Do sync"
       ]
-    ]
+    ],
+    "visuals": [
+      {
+        "id": "compare-microsoft-destinations",
+        "type": "routes",
+        "afterSection": 2,
+        "title": "Name the Microsoft destination precisely",
+        "caption": "A shared sign-in brand does not establish the same task workflow.",
+        "items": [
+          {
+            "icon": "note",
+            "label": "Supported Outlook flags",
+            "response": {
+              "label": "Microsoft To Do",
+              "text": "Check the account and mailbox requirements for email follow-ups."
+            }
+          },
+          {
+            "icon": "chat",
+            "label": "Blurts Microsoft delivery",
+            "response": {
+              "label": "Microsoft Planner",
+              "text": "Select a plan and bucket; do not assume later updates synchronize."
+            }
+          }
+        ],
+        "result": "Planner delivery is not a direct To Do connector."
+      },
+      {
+        "id": "compare-microsoft-next-morning",
+        "type": "steps",
+        "afterSection": 3,
+        "title": "Take the spoken follow-up into your workday",
+        "caption": "Use commitments that have not yet reached Outlook.",
+        "items": [
+          {
+            "icon": "chat",
+            "label": "Capture",
+            "text": "Record the delivery check, revised document, and facilities question."
+          },
+          {
+            "icon": "search",
+            "label": "Inspect",
+            "text": "Keep separate actions and preserve the document’s approval condition."
+          },
+          {
+            "icon": "target",
+            "label": "Review tomorrow",
+            "text": "Find the commitments where you choose the day’s work."
+          }
+        ],
+        "note": "Success includes retrieval and usable details, not only transcription."
+      }
+    ],
+    "updatedAt": "2026-12-12"
   },
   {
     "slug": "blurts-vs-notion",
@@ -647,7 +905,61 @@
         "When quick capture is the missing step",
         "When collaborative knowledge and project structure matter"
       ]
-    ]
+    ],
+    "visuals": [
+      {
+        "id": "compare-notion-problem-choice",
+        "type": "decision",
+        "afterSection": 0,
+        "title": "Locate the problem before adding capture",
+        "caption": "Choose the part of the workflow that actually needs repair.",
+        "question": "Where does the task get lost?",
+        "items": [
+          {
+            "label": "Before recording",
+            "text": "Test whether easier capture preserves the intention."
+          },
+          {
+            "label": "Inside the workspace",
+            "text": "Clarify ownership, project context, or competing views."
+          },
+          {
+            "label": "During the handoff",
+            "text": "Check the selected database and the view you use."
+          }
+        ]
+      },
+      {
+        "id": "compare-notion-database-check",
+        "type": "matrix",
+        "afterSection": 3,
+        "title": "Inspect the task where work happens",
+        "caption": "A saved entry can still be absent from your working view.",
+        "items": [
+          {
+            "icon": "target",
+            "label": "Destination",
+            "text": "Use a small database matching essential workflow properties."
+          },
+          {
+            "icon": "note",
+            "label": "Fields",
+            "text": "Inspect which details arrived and which need manual entry."
+          },
+          {
+            "icon": "search",
+            "label": "Visibility",
+            "text": "Find the task through your usual filtered view."
+          },
+          {
+            "icon": "check",
+            "label": "Access",
+            "text": "Confirm permissions for the people who need the task."
+          }
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-12"
   },
   {
     "slug": "blurts-vs-otter",
@@ -762,6 +1074,53 @@
         "No verified Otter connector",
         "Meeting action extraction already exists"
       ]
-    ]
+    ],
+    "visuals": [
+      {
+        "id": "compare-otter-output-choice",
+        "type": "decision",
+        "afterSection": 0,
+        "title": "Choose what must survive the conversation",
+        "caption": "Start with the future moment when you need the result.",
+        "question": "What will you need afterward?",
+        "items": [
+          {
+            "label": "Words and reasoning",
+            "text": "Evaluate Otter’s searchable conversation workflow."
+          },
+          {
+            "label": "Your own intentions",
+            "text": "Test Blurts for short personal task capture."
+          },
+          {
+            "label": "Both outputs",
+            "text": "Keep conversation context and personal actions distinct; choose one completion record."
+          }
+        ]
+      },
+      {
+        "id": "compare-otter-commitment-review",
+        "type": "note",
+        "afterSection": 4,
+        "title": "Review the commitment, not the output length",
+        "caption": "A transcript and a task list both need a check against what was intended.",
+        "label": "Before treating an action as agreed",
+        "items": [
+          {
+            "label": "Wording",
+            "text": "Did “maybe ask for a quote” become a firm instruction?"
+          },
+          {
+            "label": "Ownership",
+            "text": "Who actually accepted the action?"
+          },
+          {
+            "label": "Condition",
+            "text": "Does “after approval” still require approval?"
+          }
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-12"
   }
 ]

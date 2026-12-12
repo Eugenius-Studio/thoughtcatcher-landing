@@ -24,9 +24,10 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-9QP1NHP4F2">
 </script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-9QP1NHP4F2');</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Capture spoken tasks directly into your Google Tasks list", "description": "Connect Blurts with Google Tasks, choose a list, understand task fields and update behavior, and distinguish Google Tasks from Calendar events.", "datePublished": "2026-11-09T12:00:00-05:00", "dateModified": "2026-11-09T12:00:00-05:00", "mainEntityOfPage": "https://blurts.app/blog/google-tasks-integration.html", "author": {"@type": "Organization", "name": "Blurts team", "url": "https://blurts.app/"}, "publisher": {"@type": "Organization", "name": "Blurts", "url": "https://blurts.app/"}, "inLanguage": "en", "articleSection": "Integration"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Capture spoken tasks directly into your Google Tasks list", "description": "Connect Blurts with Google Tasks, choose a list, understand task fields and update behavior, and distinguish Google Tasks from Calendar events.", "datePublished": "2026-11-09T12:00:00-05:00", "dateModified": "2026-12-12T12:00:00-05:00", "mainEntityOfPage": "https://blurts.app/blog/google-tasks-integration.html", "author": {"@type": "Organization", "name": "Blurts team", "url": "https://blurts.app/"}, "publisher": {"@type": "Organization", "name": "Blurts", "url": "https://blurts.app/"}, "inLanguage": "en", "articleSection": "Integration"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://blurts.app/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://blurts.app/blog/"}, {"@type": "ListItem", "position": 3, "name": "Capture spoken tasks directly into your Google Tasks list", "item": "https://blurts.app/blog/google-tasks-integration.html"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this a Google Calendar integration?", "acceptedAnswer": {"@type": "Answer", "text": "It connects to Google Tasks. Google may display Tasks within Calendar, but Blurts is not creating calendar events through this integration."}}, {"@type": "Question", "name": "Which details transfer?", "acceptedAnswer": {"@type": "Answer", "text": "The reviewed flow sends title, notes, and due information, and handles linked-task updates, completion, and deletion from Blurts. It does not map every Blurts classification to a native Google field."}}, {"@type": "Question", "name": "Will Google edits return to Blurts?", "acceptedAnswer": {"@type": "Answer", "text": "Do not assume reverse synchronization. Verify any future two-way behavior separately; this guide describes the supported outbound workflow."}}]}</script>
+<link rel="stylesheet" href="/css/article-visuals.css?v=d455ce8e04">
 <!-- i18n-head:start --><link rel="alternate" hreflang="en" href="https://blurts.app/blog/google-tasks-integration.html"><link rel="alternate" hreflang="es" href="https://blurts.app/es/blog/google-tasks-integration.html"><link rel="alternate" hreflang="de" href="https://blurts.app/de/blog/google-tasks-integration.html"><link rel="alternate" hreflang="ko" href="https://blurts.app/ko/blog/google-tasks-integration.html"><link rel="alternate" hreflang="ja" href="https://blurts.app/ja/blog/google-tasks-integration.html"><link rel="alternate" hreflang="ru" href="https://blurts.app/ru/blog/google-tasks-integration.html"><link rel="alternate" hreflang="fr" href="https://blurts.app/fr/blog/google-tasks-integration.html"><link rel="alternate" hreflang="pt-BR" href="https://blurts.app/pt-BR/blog/google-tasks-integration.html"><link rel="alternate" hreflang="x-default" href="https://blurts.app/blog/google-tasks-integration.html"><meta property="og:locale" content="en_US"><link rel="stylesheet" href="/css/i18n.css?v=84b7d42a3a"><script>window.BLURTS_LANGUAGE="en";window.BLURTS_STRINGS={"Get Blurts for {platform}": "Get Blurts for {platform}", "Also on {platform}.": "Also on {platform}.", "Session ID: {id}": "Session ID: {id}", "Authorization Failed": "Authorization Failed", "Something went wrong during authorization.": "Something went wrong during authorization.", "Need help?": "Need help?", "Please close this page and try signing in to Blurts again.": "Please close this page and try signing in to Blurts again.", "Missing Authorization Code": "Missing Authorization Code", "We didn't receive an authorization code from Notion.": "We didn't receive an authorization code from Notion.", "What to do:": "What to do:", "Close this page and try signing in to Blurts again. If the problem persists, please restart the Blurts app.": "Close this page and try signing in to Blurts again. If the problem persists, please restart the Blurts app.", "Authorization Successful!": "Authorization Successful!", "Opening Blurts app...": "Opening Blurts app...", "App didn't open?": "App didn't open?", "If the Blurts app didn't open automatically, please open it manually. You can close this page now.": "If the Blurts app didn't open automatically, please open it manually. You can close this page now.", "Network error. Please try again or email us directly at support@blurts.app": "Network error. Please try again or email us directly at support@blurts.app", "Language": "Language", "Choose your language": "Choose your language", "App screenshots are shown in their original language.": "App screenshots are shown in their original language."};
 function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.keys(values||{}).forEach(function(k){text=text.split('{'+k+'}').join(values[k]);});return text;}
 </script><script defer src="/js/i18n.js?v=a052dee056"></script><!-- i18n-head:end --></head>
@@ -59,6 +60,7 @@ function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.key
 <div class="menu-links">
 <a href="/use-cases/">Use cases</a>
 <a href="/features/#integrations">Integrations</a>
+<a href="/blog/#focus">Focus &amp; attention</a>
 <a href="/blog/#alternatives">App alternatives</a>
 <a href="/blog/#brain">Brain &amp; behavior</a>
 <a href="/blog/#guides">Practical guides</a>
@@ -103,6 +105,56 @@ function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.key
 <li>Start with a small test task whose destination you can inspect.</li>
 </ul>
 </section>
+<figure class="editorial-visual visual-kind-steps" aria-labelledby="feature-google-account-list-title">
+<figcaption>
+<span class="visual-kicker">Visual guide</span>
+<h3 id="feature-google-account-list-title">Verify both the account and the list</h3>
+<p>A connection setting is a starting point for a small delivery test.</p>
+</figcaption>
+<ol class="visual-steps">
+<li>
+<svg class="visual-icon" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="9" y="3" width="14" height="26" rx="3"/>
+<path d="M14 7h4M15 25h2"/>
+</svg>
+<div>
+<strong>Sign in</strong>
+<p>Use the Google account intended for these tasks.</p>
+</div>
+<svg class="visual-arrow" viewBox="0 0 32 24" width="32" height="24" aria-hidden="true" focusable="false">
+<path d="M2 12h26m-8-7 8 7-8 7" fill="none" stroke="currentColor" stroke-width="1.5"/>
+</svg>
+</li>
+<li>
+<svg class="visual-icon" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="16" cy="16" r="11"/>
+<circle cx="16" cy="16" r="6"/>
+<circle cx="16" cy="16" r="1"/>
+</svg>
+<div>
+<strong>Select</strong>
+<p>Check Task List, or use Change List.</p>
+</div>
+<svg class="visual-arrow" viewBox="0 0 32 24" width="32" height="24" aria-hidden="true" focusable="false">
+<path d="M2 12h26m-8-7 8 7-8 7" fill="none" stroke="currentColor" stroke-width="1.5"/>
+</svg>
+</li>
+<li>
+<svg class="visual-icon" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="14" cy="14" r="8"/>
+<path d="m20 20 7 7"/>
+</svg>
+<div>
+<strong>Inspect</strong>
+<p>Record a small test and look in the selected Google Tasks list.</p>
+</div>
+<svg class="visual-arrow" viewBox="0 0 32 24" width="32" height="24" aria-hidden="true" focusable="false">
+<path d="M2 12h26m-8-7 8 7-8 7" fill="none" stroke="currentColor" stroke-width="1.5"/>
+</svg>
+</li>
+</ol>
+<p class="visual-footnote">Saved in Blurts and delivered to Google are separate outcomes.</p>
+</figure>
 <section aria-labelledby="what-is-sent">
 <h2 id="what-is-sent">What is sent</h2>
 <p>The integration creates a Google task with a title and can include notes and a due value. It also supports Blurts-initiated updates to the linked task’s title, notes, and date, plus completion and deletion handling. Blurts-specific area, type, and priority fields do not become equivalent native Google task fields in this flow.</p>
@@ -118,6 +170,39 @@ function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.key
 <p>Check the account and selected list first. Then inspect the connection, since expired or revoked authorization can prevent delivery. A task saved in Blurts can remain available even when the external operation fails. Re-recording immediately can create duplicates, so first determine whether the issue is capture or delivery.</p>
 <p>Changing the destination list should not be treated as a migration of all previously linked tasks. Inspect older linked items separately if you change lists. Disconnecting Google Tasks preserves local Blurts tasks, but it does not mean previously delivered Google items are automatically removed. Keep your review routine clear about where active commitments are tracked.</p>
 </section>
+<figure class="editorial-visual visual-kind-matrix" aria-labelledby="feature-google-linked-copies-title">
+<figcaption>
+<span class="visual-kicker">Visual guide</span>
+<h3 id="feature-google-linked-copies-title">Changing the connection does not settle every copy</h3>
+<p>Inspect existing linked items separately when you change where future captures go.</p>
+</figcaption>
+<div class="visual-grid">
+<div class="visual-tile">
+<svg class="visual-icon" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="16" cy="16" r="11"/>
+<circle cx="16" cy="16" r="6"/>
+<circle cx="16" cy="16" r="1"/>
+</svg>
+<strong>New destination</strong>
+<p>Changing lists is not a migration of older tasks.</p>
+</div>
+<div class="visual-tile">
+<svg class="visual-icon" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="16" cy="16" r="11"/>
+<path d="M12 11v10M20 11v10"/>
+</svg>
+<strong>Disconnect</strong>
+<p>Local Blurts tasks remain; previous Google items are not automatically removed.</p>
+</div>
+<div class="visual-tile">
+<svg class="visual-icon" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M8 4h12l5 5v19H8V4ZM20 4v6h5M12 15h9M12 20h7"/>
+</svg>
+<strong>Google edits</strong>
+<p>Do not assume changes return to Blurts.</p>
+</div>
+</div>
+</figure>
 <section class="faq" aria-labelledby="questions">
 <h2 id="questions">Common questions</h2>
 <h3>Is this a Google Calendar integration?</h3>
@@ -259,6 +344,9 @@ function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.key
 <ul>
 <li>
 <a href="/use-cases/">Find your workflow</a>
+</li>
+<li>
+<a href="/blog/#focus">Focus &amp; attention</a>
 </li>
 <li>
 <a href="/blog/#alternatives">App alternatives</a>

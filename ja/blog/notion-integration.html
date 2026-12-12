@@ -24,9 +24,10 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-9QP1NHP4F2">
 </script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-9QP1NHP4F2');</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Blurtsで話して記録したタスクをNotionデータベースに送る", "description": "BlurtsをNotionに接続してタスクデータベースを選び、対応するプロパティを確認します。双方向同期を前提にせず、送信の問題に対処する方法も紹介します。", "datePublished": "2026-11-09T12:00:00-05:00", "dateModified": "2026-11-09T12:00:00-05:00", "mainEntityOfPage": "https://blurts.app/ja/blog/notion-integration.html", "author": {"@type": "Organization", "name": "Blurtsチーム", "url": "https://blurts.app/ja/"}, "publisher": {"@type": "Organization", "name": "Blurts", "url": "https://blurts.app/ja/"}, "inLanguage": "ja", "articleSection": "連携"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Blurtsで話して記録したタスクをNotionデータベースに送る", "description": "BlurtsをNotionに接続してタスクデータベースを選び、対応するプロパティを確認します。双方向同期を前提にせず、送信の問題に対処する方法も紹介します。", "datePublished": "2026-11-09T12:00:00-05:00", "dateModified": "2026-12-12T12:00:00-05:00", "mainEntityOfPage": "https://blurts.app/ja/blog/notion-integration.html", "author": {"@type": "Organization", "name": "Blurtsチーム", "url": "https://blurts.app/ja/"}, "publisher": {"@type": "Organization", "name": "Blurts", "url": "https://blurts.app/ja/"}, "inLanguage": "ja", "articleSection": "連携"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://blurts.app/ja/"}, {"@type": "ListItem", "position": 2, "name": "ブログ", "item": "https://blurts.app/ja/blog/"}, {"@type": "ListItem", "position": 3, "name": "Blurtsで話して記録したタスクをNotionデータベースに送る", "item": "https://blurts.app/ja/blog/notion-integration.html"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "既存のNotionデータベースを使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。アクセスでき、プロパティに互換性があれば使えます。小さなテストタスクで項目の対応を確認してください。"}}, {"@type": "Question", "name": "いつものNotionのビューにタスクがないのはなぜですか？", "acceptedAnswer": {"@type": "Answer", "text": "元のデータベースとビューのフィルターを確認してください。新しいタスクには、そのビューが求める独自のリレーション、担当者、その他のプロパティがない場合があります。"}}, {"@type": "Question", "name": "接続済みバッジは、タスクが送信された証拠になりますか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。接続状態を示すものです。実際のタスクページを確認し、送信エラーは別に対処してください。"}}]}</script>
+<link rel="stylesheet" href="/css/article-visuals.css?v=d455ce8e04">
 <!-- i18n-head:start --><link rel="alternate" hreflang="en" href="https://blurts.app/blog/notion-integration.html"><link rel="alternate" hreflang="es" href="https://blurts.app/es/blog/notion-integration.html"><link rel="alternate" hreflang="de" href="https://blurts.app/de/blog/notion-integration.html"><link rel="alternate" hreflang="ko" href="https://blurts.app/ko/blog/notion-integration.html"><link rel="alternate" hreflang="ja" href="https://blurts.app/ja/blog/notion-integration.html"><link rel="alternate" hreflang="ru" href="https://blurts.app/ru/blog/notion-integration.html"><link rel="alternate" hreflang="fr" href="https://blurts.app/fr/blog/notion-integration.html"><link rel="alternate" hreflang="pt-BR" href="https://blurts.app/pt-BR/blog/notion-integration.html"><link rel="alternate" hreflang="x-default" href="https://blurts.app/blog/notion-integration.html"><meta property="og:locale" content="ja_JP"><link rel="stylesheet" href="/css/i18n.css?v=84b7d42a3a"><script>window.BLURTS_LANGUAGE="ja";window.BLURTS_STRINGS={"Get Blurts for {platform}": "{platform}用Blurtsを入手", "Also on {platform}.": "{platform}でも使えます。", "Session ID: {id}": "セッションID：{id}", "Authorization Failed": "認証に失敗しました", "Something went wrong during authorization.": "認証中に問題が発生しました。", "Need help?": "お困りですか？", "Please close this page and try signing in to Blurts again.": "このページを閉じて、Blurtsへのサインインをもう一度お試しください。", "Missing Authorization Code": "認証コードがありません", "We didn't receive an authorization code from Notion.": "Notionから認証コードを受け取れませんでした。", "What to do:": "対処方法：", "Close this page and try signing in to Blurts again. If the problem persists, please restart the Blurts app.": "このページを閉じて、Blurtsへのサインインをもう一度お試しください。問題が続く場合は、Blurtsアプリを再起動してください。", "Authorization Successful!": "認証が完了しました！", "Opening Blurts app...": "Blurtsアプリを開いています...", "App didn't open?": "アプリが開きませんか？", "If the Blurts app didn't open automatically, please open it manually. You can close this page now.": "Blurtsアプリが自動で開かない場合は、手動で開いてください。このページは閉じて構いません。", "Network error. Please try again or email us directly at support@blurts.app": "ネットワークエラーです。もう一度お試しいただくか、support@blurts.appに直接メールしてください。", "Language": "言語", "Choose your language": "言語を選択", "App screenshots are shown in their original language.": "アプリのスクリーンショットは元の言語で表示しています。"};
 function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.keys(values||{}).forEach(function(k){text=text.split('{'+k+'}').join(values[k]);});return text;}
 </script><script defer src="/js/i18n.js?v=a052dee056"></script><!-- i18n-head:end --></head>
@@ -56,7 +57,7 @@ function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.key
 <path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
 </svg>
 </summary>
-<div class="menu-links"><a href="/ja/use-cases/">活用例</a> <a href="/ja/features/#integrations">連携</a> <a href="/ja/blog/#alternatives">代替アプリ</a> <a href="/ja/blog/#brain">脳と行動</a> <a href="/ja/blog/#guides">実践ガイド</a> <a href="/ja/#how">使い方</a> <a href="/ja/#lang">言語</a> <a href="/ja/#price">料金</a> <a href="/ja/#qs">質問</a></div>
+<div class="menu-links"><a href="/ja/use-cases/">活用例</a> <a href="/ja/features/#integrations">連携</a> <a href="/ja/blog/#focus">集中と注意</a> <a href="/ja/blog/#alternatives">代替アプリ</a> <a href="/ja/blog/#brain">脳と行動</a> <a href="/ja/blog/#guides">実用ガイド</a> <a href="/ja/#how">使い方</a> <a href="/ja/#lang">言語</a> <a href="/ja/#price">料金</a> <a href="/ja/#qs">よくある質問</a></div>
 </details>
 </div>
 <a class="site-cta" href="/ja/#start" onclick="gtag(&#x27;event&#x27;,&#x27;click&#x27;,{event_category:&#x27;Nav&#x27;,event_label:&#x27;Get Blurts&#x27;});">Blurtsを入手</a>
@@ -99,6 +100,47 @@ function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.key
 <p>Blurtsはタスク名を送り、Type、Priority、AreaまたはCategory、Due Date、Status、Descriptionを互換性のあるプロパティに対応付けられます。認識できるプロパティ名と型に依存します。どんな構造にも対応する汎用マッパーではなく、同じ目的でも型が合わなければ期待する値が入らない場合があります。</p>
 <p>たとえば新しく作ったBlurtsのタスクデータベースは、種類・領域・優先度・状態に選択式、期限に日付、説明にテキストの項目を使います。既存のNotionプロジェクトデータベースは別の決まりかもしれません。追加のリレーション、担当者、独自の項目を必要とするビューに頼る前に、小さなテストタスクを確認してください。</p>
 </section>
+<figure class="editorial-visual visual-kind-brief" aria-labelledby="feature-notion-property-check-title">
+<figcaption>
+<span class="visual-kicker">図解ガイド</span>
+<h3 id="feature-notion-property-check-title">表示を頼りにする前に、プロパティを確認する</h3>
+<p>名前の一致だけでは足りず、プロパティの種類も合う必要があります。</p>
+<p class="screenshot-language-note">アプリのスクリーンショットは元の言語で表示しています。</p></figcaption>
+<div class="visual-grid">
+<div class="visual-tile">
+<svg class="visual-icon" viewbox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M8 4h12l5 5v19H8V4ZM20 4v6h5M12 15h9M12 20h7"></path>
+</svg>
+<strong>タイトル</strong>
+<p>実際のタスクページを確認しましょう。</p>
+</div>
+<div class="visual-tile">
+<svg class="visual-icon" viewbox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="16" cy="16" r="11"></circle>
+<circle cx="16" cy="16" r="6"></circle>
+<circle cx="16" cy="16" r="1"></circle>
+</svg>
+<strong>選択項目</strong>
+<p>Type、Area、Priority、Statusは、対応する選択プロパティを使います。</p>
+</div>
+<div class="visual-tile">
+<svg class="visual-icon" viewbox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="16" cy="16" r="11"></circle>
+<path d="M16 9v8l5 3"></path>
+</svg>
+<strong>日付とテキスト</strong>
+<p>Due Dateは日付、Descriptionはテキストを使います。</p>
+</div>
+<div class="visual-tile">
+<svg class="visual-icon" viewbox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="14" cy="14" r="8"></circle>
+<path d="m20 20 7 7"></path>
+</svg>
+<strong>カスタム表示</strong>
+<p>リレーションや担当者のフィルターで、存在するページが隠れることがあります。</p>
+</div>
+</div>
+</figure>
 <section aria-labelledby="a-useful-first-test">
 <h2 id="a-useful-first-test">最初に試すとよいこと</h2>
 <p>「明日Samと下書きを確認する」のような簡単な行動を録音します。Blurtsに保存したタスクが出たら、選んだNotionデータベースで新しいページを見ます。タイトル、期限、状態、対応付けられた詳細を確認してください。次に普段使うビューを見ます。ページはデータベースにあっても、ビューのフィルターで隠れる場合があります。</p>
@@ -201,6 +243,7 @@ function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.key
 <h2>活用例とガイド</h2>
 <ul>
 <li><a href="/ja/use-cases/">自分に合う使い方を探す</a></li>
+<li><a href="/ja/blog/#focus">集中と注意</a></li>
 <li><a href="/ja/blog/#alternatives">代替アプリ</a></li>
 <li><a href="/ja/blog/#brain">脳と行動</a></li>
 <li><a href="/ja/blog/how-to-break-down-tasks-adhd-executive-dysfunction.html">手に余るタスクを小さく分ける</a></li>
