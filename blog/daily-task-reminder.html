@@ -24,9 +24,10 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-9QP1NHP4F2">
 </script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-9QP1NHP4F2');</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Set up the Blurts daily task reminder", "description": "Get a morning prompt to review your tasks, understand the 9:30am schedule, and distinguish the daily reminder from individual deadline alarms.", "datePublished": "2026-11-09T12:00:00-05:00", "dateModified": "2026-11-09T12:00:00-05:00", "mainEntityOfPage": "https://blurts.app/blog/daily-task-reminder.html", "author": {"@type": "Organization", "name": "Blurts team", "url": "https://blurts.app/"}, "publisher": {"@type": "Organization", "name": "Blurts", "url": "https://blurts.app/"}, "inLanguage": "en", "articleSection": "Feature guide"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Set up the Blurts daily task reminder", "description": "Get a morning prompt to review your tasks, understand the 9:30am schedule, and distinguish the daily reminder from individual deadline alarms.", "datePublished": "2026-11-09T12:00:00-05:00", "dateModified": "2026-12-12T12:00:00-05:00", "mainEntityOfPage": "https://blurts.app/blog/daily-task-reminder.html", "author": {"@type": "Organization", "name": "Blurts team", "url": "https://blurts.app/"}, "publisher": {"@type": "Organization", "name": "Blurts", "url": "https://blurts.app/"}, "inLanguage": "en", "articleSection": "Feature guide"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://blurts.app/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://blurts.app/blog/"}, {"@type": "ListItem", "position": 3, "name": "Set up the Blurts daily task reminder", "item": "https://blurts.app/blog/daily-task-reminder.html"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I choose a different reminder time?", "acceptedAnswer": {"@type": "Answer", "text": "The current implementation uses 9:30am and does not expose a custom-time picker."}}, {"@type": "Question", "name": "Will I be alerted at each task’s due time?", "acceptedAnswer": {"@type": "Answer", "text": "No. The daily notification and task due times are separate features."}}, {"@type": "Question", "name": "Why can the count differ from the list?", "acceptedAnswer": {"@type": "Answer", "text": "Notification content is based on local task state when scheduled, not a fresh server query at delivery time. Open the app to review the current list."}}]}</script>
+<link rel="stylesheet" href="/css/article-visuals.css?v=d455ce8e04">
 <!-- i18n-head:start --><link rel="alternate" hreflang="en" href="https://blurts.app/blog/daily-task-reminder.html"><link rel="alternate" hreflang="es" href="https://blurts.app/es/blog/daily-task-reminder.html"><link rel="alternate" hreflang="de" href="https://blurts.app/de/blog/daily-task-reminder.html"><link rel="alternate" hreflang="ko" href="https://blurts.app/ko/blog/daily-task-reminder.html"><link rel="alternate" hreflang="ja" href="https://blurts.app/ja/blog/daily-task-reminder.html"><link rel="alternate" hreflang="ru" href="https://blurts.app/ru/blog/daily-task-reminder.html"><link rel="alternate" hreflang="fr" href="https://blurts.app/fr/blog/daily-task-reminder.html"><link rel="alternate" hreflang="pt-BR" href="https://blurts.app/pt-BR/blog/daily-task-reminder.html"><link rel="alternate" hreflang="x-default" href="https://blurts.app/blog/daily-task-reminder.html"><meta property="og:locale" content="en_US"><link rel="stylesheet" href="/css/i18n.css?v=84b7d42a3a"><script>window.BLURTS_LANGUAGE="en";window.BLURTS_STRINGS={"Get Blurts for {platform}": "Get Blurts for {platform}", "Also on {platform}.": "Also on {platform}.", "Session ID: {id}": "Session ID: {id}", "Authorization Failed": "Authorization Failed", "Something went wrong during authorization.": "Something went wrong during authorization.", "Need help?": "Need help?", "Please close this page and try signing in to Blurts again.": "Please close this page and try signing in to Blurts again.", "Missing Authorization Code": "Missing Authorization Code", "We didn't receive an authorization code from Notion.": "We didn't receive an authorization code from Notion.", "What to do:": "What to do:", "Close this page and try signing in to Blurts again. If the problem persists, please restart the Blurts app.": "Close this page and try signing in to Blurts again. If the problem persists, please restart the Blurts app.", "Authorization Successful!": "Authorization Successful!", "Opening Blurts app...": "Opening Blurts app...", "App didn't open?": "App didn't open?", "If the Blurts app didn't open automatically, please open it manually. You can close this page now.": "If the Blurts app didn't open automatically, please open it manually. You can close this page now.", "Network error. Please try again or email us directly at support@blurts.app": "Network error. Please try again or email us directly at support@blurts.app", "Language": "Language", "Choose your language": "Choose your language", "App screenshots are shown in their original language.": "App screenshots are shown in their original language."};
 function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.keys(values||{}).forEach(function(k){text=text.split('{'+k+'}').join(values[k]);});return text;}
 </script><script defer src="/js/i18n.js?v=a052dee056"></script><!-- i18n-head:end --></head>
@@ -104,11 +105,87 @@ function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.key
 <li>Use a dedicated alarm elsewhere for a critical exact-time commitment.</li>
 </ul>
 </section>
+<figure class="editorial-visual visual-kind-steps" aria-labelledby="feature-reminder-permission-title">
+<figcaption>
+<span class="visual-kicker">Visual guide</span>
+<h3 id="feature-reminder-permission-title">Permission comes before the daily prompt</h3>
+<p>The operating system controls whether notifications can be shown.</p>
+</figcaption>
+<ol class="visual-steps">
+<li>
+<svg class="visual-icon" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 6h20v15H15l-6 5v-5H6V6Z"/>
+<path d="M11 11h10M11 16h6"/>
+</svg>
+<div>
+<strong>Choose</strong>
+<p>Accept the reminder offer after a successful save.</p>
+</div>
+<svg class="visual-arrow" viewBox="0 0 32 24" width="32" height="24" aria-hidden="true" focusable="false">
+<path d="M2 12h26m-8-7 8 7-8 7" fill="none" stroke="currentColor" stroke-width="1.5"/>
+</svg>
+</li>
+<li>
+<svg class="visual-icon" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M8 18h16l-2-4V11a6 6 0 0 0-12 0v3l-2 4ZM13 23a3 3 0 0 0 6 0"/>
+</svg>
+<div>
+<strong>Allow</strong>
+<p>Grant system notification permission for Blurts.</p>
+</div>
+<svg class="visual-arrow" viewBox="0 0 32 24" width="32" height="24" aria-hidden="true" focusable="false">
+<path d="M2 12h26m-8-7 8 7-8 7" fill="none" stroke="currentColor" stroke-width="1.5"/>
+</svg>
+</li>
+<li>
+<svg class="visual-icon" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M8 4h12l5 5v19H8V4ZM20 4v6h5M12 15h9M12 20h7"/>
+</svg>
+<div>
+<strong>Review</strong>
+<p>Open the app to inspect the current task list.</p>
+</div>
+<svg class="visual-arrow" viewBox="0 0 32 24" width="32" height="24" aria-hidden="true" focusable="false">
+<path d="M2 12h26m-8-7 8 7-8 7" fill="none" stroke="currentColor" stroke-width="1.5"/>
+</svg>
+</li>
+</ol>
+<p class="visual-footnote">Scheduled for 9:30am local time; not an exact-time task alarm.</p>
+</figure>
 <section aria-labelledby="what-the-notification-can-say">
 <h2 id="what-the-notification-can-say">What the notification can say</h2>
 <p>When there are pending tasks for today or items past their date, the reminder can show counts and open the task list. When today’s tasks are complete, it can offer a prompt to capture more. With no tasks, it can suggest recording thoughts; those no-task nudges are capped rather than scheduled without limit.</p>
 <p>The content is prepared from the local task store, then scheduled ahead. It is not a live server calculation at the moment the phone displays the notification. If your task state changes elsewhere or the app has not refreshed, the count in a scheduled notification can be older than the list you see when you open the app.</p>
 </section>
+<figure class="editorial-visual visual-kind-note" aria-labelledby="feature-reminder-snapshot-title">
+<figcaption>
+<span class="visual-kicker">Visual guide</span>
+<h3 id="feature-reminder-snapshot-title">Why a reminder count can be stale</h3>
+<p>Notification text reflects the task state used when scheduling.</p>
+</figcaption>
+<div class="visual-paper">
+<div class="visual-paper-top">
+<svg class="visual-icon" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M8 4h12l5 5v19H8V4ZM20 4v6h5M12 15h9M12 20h7"/>
+</svg>
+<strong>Snapshot, then review</strong>
+</div>
+<dl>
+<div>
+<dt>When prepared</dt>
+<dd>The app reads its local task information.</dd>
+</div>
+<div>
+<dt>When displayed</dt>
+<dd>The text is not recalculated from the server.</dd>
+</div>
+<div>
+<dt>When you open Blurts</dt>
+<dd>Inspect the current list, including folds and the archive.</dd>
+</div>
+</dl>
+</div>
+</figure>
 <section aria-labelledby="use-it-as-the-start-of-a-short-review">
 <h2 id="use-it-as-the-start-of-a-short-review">Use it as the start of a short review</h2>
 <p>Imagine you captured three follow-ups yesterday and have not opened your list this morning. The notification is a cue to check what is still pending. Open the list, review dates and priorities, complete anything already finished, and decide which item you will act on next. The value comes from that review, not from collecting another notification.</p>

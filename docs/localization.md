@@ -1,6 +1,6 @@
 # Website localization and editorial expansion
 
-Initially prepared December 6, 2026, on `codex/site-localization`, based on `bd8e347`. Updated December 11 on `codex/ai-attention-articles`, based on `f93806b` (the merged localization rollout). The existing static HTML architecture and GitHub Pages hosting are retained.
+Initially prepared December 6, 2026, on `codex/site-localization`, based on `bd8e347`. Updated December 12 on `codex/ai-attention-articles`, based on `f93806b` (the merged localization rollout). The existing static HTML architecture and GitHub Pages hosting are retained.
 
 ## Scope
 
@@ -23,7 +23,7 @@ Insights and task breakdown remain unpublished, as requested. Shared grocery beh
 
 Use Python 3.9 or newer; all build and validation scripts use the standard library.
 
-1. Edit English content. Generated articles live in `content/seo/{comparisons,features,alternatives,brain,focus}.json`; legacy pages are edited in their HTML source.
+1. Edit English content. Generated articles live in `content/seo/{comparisons,features,alternatives,brain,focus}.json`; legacy prose is edited in its HTML source, while the seven legacy guides’ diagrams live in `content/seo/legacy-visuals.json`.
 2. Run `python3 scripts/build-content.py` to regenerate English article and index pages.
 3. Run `python3 scripts/localize.py extract` to update the translation source catalog.
 4. Translate every new or changed unit in each of the seven `content/i18n/<language>.json` catalogs. Preserve all inline tags, attributes, links, and runtime placeholders. A unit ID is derived from its normalized English text. Unused old IDs may remain safely until a deliberate cleanup.
@@ -79,3 +79,24 @@ Technical checks do not establish search rankings, indexing, rich-result eligibi
 ## Focus article update — December 11, 2026
 
 The new Focus & attention collection adds three researched articles in all eight languages. Current totals are 47 blog articles, 464 HTML pages, 440 sitemap URLs, and 2,423 active translation units per catalog, including the labels for nine explanatory graphics. Full technical validation passes; the existing owner-confirmation hold remains. Research, intent boundaries, and current validation details are in `focus-research.md`.
+
+
+## Full-library graphics — December 12, 2026
+
+Reviewed the complete 47-article library for visual coverage and consistency between diagrams and prose. Before this pass, 36 posts had no visuals, eight had genuine screenshots but no explanatory diagrams, and the three focus articles already had three diagrams each. Added two diagrams to each text-only post and one complementary diagram to each screenshot-based post: 80 additions, 89 diagrams overall. The per-article inventory is in `library-visual-audit.json`.
+
+The diagrams summarize each article’s existing examples and distinctions: app-selection and migration checks, capture and integration flows, task-review notes, and practical applications of attention and memory articles. They are editorial illustrations, not product screenshots, measured results, clinical interventions, or fresh competitor tests. No new statistics, product capabilities, or medical claims were introduced. Original screenshot files remain unchanged. This pass did not reverify every external source or exercise app integrations again.
+
+The review also clarified the Microsoft To Do comparison’s opening so it cannot imply direct Blurts delivery to To Do. Seven older guide CTAs now specify review and supported connected destinations. The older forgetting-tasks guide no longer presents automatic extraction as removing the need to check results, guarantees a single explanation for forgetting, or implies delivery to any app.
+
+Graphics use semantic figures with visible accessible titles and real, translated HTML labels. Decorative SVG icons and connectors are hidden from assistive technology. Diagrams reflow on mobile without animation or a client-side rendering dependency. The same small stylesheet now serves every article; branch labels have more room for longer text. The legacy-page builder replaces marked diagram blocks and rejects missing heading anchors to avoid silently losing or duplicating graphics.
+
+
+Validation for this update:
+
+- All seven catalogs cover 3,128/3,128 active units. Each adds 717 units and preserves every one of its 2,452 previous entries. Markup, attributes, placeholders and numeric facts are preserved; Korean/Japanese numeric month formats and Korean digit forms of spelled-out quantities were checked separately.
+- Full localization check: 464 pages, 35,681 internal links/assets, 440 sitemap URLs, zero technical errors. Editorial check: 52 pages, 3,799 links/assets, zero errors. The existing privacy/account confirmation warning remains unchanged.
+- All 712 figure instances across 376 article pages have visible accessible names and decorative SVG attributes. Every article has a graphic. All eight screenshot hashes still match their recorded originals.
+- Browser checks cover all 376 article routes at 320px, 390px and 1280px: 1,128 page checks and 2,136 diagram checks, with no page or diagram overflow, missing figures, missing accessible titles, hidden figures, or graphic text below 14px. Representative English layouts and Portuguese, German, Russian, Korean and Japanese layouts were visually inspected. No browser console errors were observed in the final pass.
+- The English builder, source extraction and full localization rebuild leave all 467 generated HTML/manifest/sitemap files unchanged. `git diff --check` passes.
+- The preview remains available at `http://127.0.0.1:8934/blog/`. Review screenshots and the complete browser-layout results are retained in this task’s local artifacts. This update remains on the draft review branch; no merge or production publication was performed.

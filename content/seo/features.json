@@ -72,7 +72,32 @@
         "caption": "Genuine iPhone simulator capture. The recording indicator is shown; live words are unavailable in this simulator.",
         "afterSection": 1
       }
-    ]
+    ],
+    "visuals": [
+      {
+        "id": "feature-capture-next-step",
+        "type": "decision",
+        "afterSection": 3,
+        "title": "Choose the next step after capture",
+        "caption": "Check what was saved before repeating a recording.",
+        "question": "What needs attention?",
+        "items": [
+          {
+            "label": "No task found",
+            "text": "Inspect the list and recording or connection error before retrying."
+          },
+          {
+            "label": "Task needs correction",
+            "text": "Use Edit in the task list."
+          },
+          {
+            "label": "Destination failed",
+            "text": "Check the integration; a saved task is a separate result."
+          }
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-12"
   },
   {
     "slug": "multilingual-task-capture",
@@ -139,7 +164,57 @@
     "sources": [],
     "evidenceIds": [
       "multilingual-task-capture"
-    ]
+    ],
+    "visuals": [
+      {
+        "id": "feature-language-layers",
+        "type": "matrix",
+        "afterSection": 0,
+        "title": "Language has three separate layers",
+        "caption": "Review the layer that matters for your task.",
+        "items": [
+          {
+            "icon": "chat",
+            "label": "Speech",
+            "text": "Transcription detects the language of your recording."
+          },
+          {
+            "icon": "note",
+            "label": "Task wording",
+            "text": "Extraction is instructed to preserve the input language; check the meaning."
+          },
+          {
+            "icon": "phone",
+            "label": "Interface",
+            "text": "Field labels keep their existing language, independently of your task."
+          }
+        ]
+      },
+      {
+        "id": "feature-mixed-language-review",
+        "type": "note",
+        "afterSection": 2,
+        "kicker": "Example review",
+        "title": "Review a mixed-language capture",
+        "caption": "Use familiar actions and inspect the details that could change the commitment.",
+        "label": "Family errand and work document",
+        "items": [
+          {
+            "label": "Action",
+            "text": "Did the recording become the intended separate tasks?"
+          },
+          {
+            "label": "Names",
+            "text": "Did the English document title survive intact?"
+          },
+          {
+            "label": "Condition",
+            "text": "Did “ask whether” remain a question, not an instruction to act?"
+          }
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-12"
   },
   {
     "slug": "live-transcription",
@@ -206,7 +281,60 @@
     "sources": [],
     "evidenceIds": [
       "live-transcription"
-    ]
+    ],
+    "visuals": [
+      {
+        "id": "feature-live-final-text",
+        "type": "routes",
+        "afterSection": 0,
+        "title": "One recording, two different kinds of text",
+        "caption": "Live words provide feedback; final tasks come from separate processing.",
+        "items": [
+          {
+            "icon": "chat",
+            "label": "Live preview",
+            "response": {
+              "label": "During recording",
+              "text": "Device speech support supplies optional on-screen words."
+            }
+          },
+          {
+            "icon": "note",
+            "label": "Final extraction",
+            "response": {
+              "label": "After stopping",
+              "text": "Recorded audio is processed online into tasks to inspect."
+            }
+          }
+        ],
+        "result": "Review the saved task, not just the preview"
+      },
+      {
+        "id": "feature-blank-preview-checks",
+        "type": "brief",
+        "afterSection": 3,
+        "title": "Three checks for a blank preview",
+        "caption": "Start with audio state before treating absent words as a failed capture.",
+        "items": [
+          {
+            "icon": "clock",
+            "label": "Recording state",
+            "text": "Inspect the indicator and timer; audio can continue without preview words."
+          },
+          {
+            "icon": "phone",
+            "label": "Device support",
+            "text": "Review speech permissions on a physical device; iOS simulator preview is disabled."
+          },
+          {
+            "icon": "note",
+            "label": "Final result",
+            "text": "Stop normally and inspect the processed tasks; extraction still needs internet."
+          }
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-12"
   },
   {
     "slug": "natural-language-due-dates",
@@ -281,7 +409,39 @@
         "caption": "Genuine simulator screenshot of the task editor. The demo task is undated; a date is required before adding a time.",
         "afterSection": 1
       }
-    ]
+    ],
+    "visuals": [
+      {
+        "id": "feature-timing-context",
+        "type": "matrix",
+        "afterSection": 2,
+        "title": "Read a timing phrase in context",
+        "caption": "These interpretation rules still need a check against your intended date.",
+        "items": [
+          {
+            "icon": "note",
+            "label": "No date",
+            "text": "No deadline should be added."
+          },
+          {
+            "icon": "clock",
+            "label": "Tomorrow",
+            "text": "Uses the next local day."
+          },
+          {
+            "icon": "clock",
+            "label": "Next week",
+            "text": "Uses next week’s first day, following your week-start preference."
+          },
+          {
+            "icon": "clock",
+            "label": "Time only",
+            "text": "Today, or tomorrow if that time has passed."
+          }
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-12"
   },
   {
     "slug": "automatic-task-organization",
@@ -364,7 +524,44 @@
         "caption": "Genuine simulator screenshot using the demo tasks added for this walkthrough. Grouping changes with the tasks in the list.",
         "afterSection": 1
       }
-    ]
+    ],
+    "visuals": [
+      {
+        "id": "feature-types-describe-work",
+        "type": "routes",
+        "afterSection": 4,
+        "title": "A task type describes the work",
+        "caption": "Classification helps shape the list; it does not carry out the action.",
+        "items": [
+          {
+            "icon": "clock",
+            "label": "Routine",
+            "response": {
+              "label": "Repeated pattern",
+              "text": "Does not schedule new recurring tasks."
+            }
+          },
+          {
+            "icon": "clock",
+            "label": "Appointment",
+            "response": {
+              "label": "Scheduled activity",
+              "text": "Does not create a calendar event."
+            }
+          },
+          {
+            "icon": "pause",
+            "label": "Waiting On",
+            "response": {
+              "label": "Depends on someone",
+              "text": "Does not send that person a message."
+            }
+          }
+        ],
+        "result": "Edit a type when it misrepresents your commitment."
+      }
+    ],
+    "updatedAt": "2026-12-12"
   },
   {
     "slug": "lens-task-filters",
@@ -447,7 +644,32 @@
         "caption": "Genuine simulator screenshot of Lens on a populated list. Area choices depend on the areas represented in your tasks.",
         "afterSection": 1
       }
-    ]
+    ],
+    "visuals": [
+      {
+        "id": "feature-lens-find-task",
+        "type": "decision",
+        "afterSection": 4,
+        "title": "Find the task behind the view",
+        "caption": "Lens changes presentation, not the task’s stored details.",
+        "question": "What looks wrong?",
+        "items": [
+          {
+            "label": "Too few tasks",
+            "text": "Choose Everything or Reset, then check date groups and folds."
+          },
+          {
+            "label": "Wrong area",
+            "text": "Edit the task’s Area field; filtering cannot correct its classification."
+          },
+          {
+            "label": "Yesterday’s view vanished",
+            "text": "Lens resets on a fresh start or after the day changes."
+          }
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-12"
   },
   {
     "slug": "edit-complete-tasks",
@@ -530,7 +752,32 @@
         "caption": "Genuine simulator screenshot of an editable demo task. No task changes were saved while capturing this image.",
         "afterSection": 1
       }
-    ]
+    ],
+    "visuals": [
+      {
+        "id": "feature-task-control-choice",
+        "type": "decision",
+        "afterSection": 2,
+        "title": "Match the control to your intention",
+        "caption": "Completing a task records your decision; it does not perform the work.",
+        "question": "What actually changed?",
+        "items": [
+          {
+            "label": "Details changed",
+            "text": "Use the task menu and Edit."
+          },
+          {
+            "label": "Work finished",
+            "text": "Toggle completion; use the brief Undo if accidental."
+          },
+          {
+            "label": "Task unwanted",
+            "text": "Use Delete and confirm. Completion Undo is not deletion recovery."
+          }
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-12"
   },
   {
     "slug": "daily-task-reminder",
@@ -605,7 +852,57 @@
     "sources": [],
     "evidenceIds": [
       "daily-task-reminder"
-    ]
+    ],
+    "visuals": [
+      {
+        "id": "feature-reminder-permission",
+        "type": "steps",
+        "afterSection": 1,
+        "title": "Permission comes before the daily prompt",
+        "caption": "The operating system controls whether notifications can be shown.",
+        "items": [
+          {
+            "icon": "chat",
+            "label": "Choose",
+            "text": "Accept the reminder offer after a successful save."
+          },
+          {
+            "icon": "bell",
+            "label": "Allow",
+            "text": "Grant system notification permission for Blurts."
+          },
+          {
+            "icon": "note",
+            "label": "Review",
+            "text": "Open the app to inspect the current task list."
+          }
+        ],
+        "note": "Scheduled for 9:30am local time; not an exact-time task alarm."
+      },
+      {
+        "id": "feature-reminder-snapshot",
+        "type": "note",
+        "afterSection": 2,
+        "title": "Why a reminder count can be stale",
+        "caption": "Notification text reflects the task state used when scheduling.",
+        "label": "Snapshot, then review",
+        "items": [
+          {
+            "label": "When prepared",
+            "text": "The app reads its local task information."
+          },
+          {
+            "label": "When displayed",
+            "text": "The text is not recalculated from the server."
+          },
+          {
+            "label": "When you open Blurts",
+            "text": "Inspect the current list, including folds and the archive."
+          }
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-12"
   },
   {
     "slug": "home-screen-widgets",
@@ -680,7 +977,65 @@
     "sources": [],
     "evidenceIds": [
       "home-screen-widgets"
-    ]
+    ],
+    "visuals": [
+      {
+        "id": "feature-widget-entrances",
+        "type": "routes",
+        "afterSection": 1,
+        "title": "Choose the entrance you need",
+        "caption": "Both widget routes lead into Blurts for the actual work.",
+        "items": [
+          {
+            "icon": "chat",
+            "label": "Record widget",
+            "response": {
+              "label": "Open capture",
+              "text": "Use the normal recording flow and microphone permission."
+            }
+          },
+          {
+            "icon": "note",
+            "label": "Task-list widget",
+            "response": {
+              "label": "Open the list",
+              "text": "Review, edit, or complete tasks inside the app."
+            }
+          }
+        ],
+        "result": "Verify saved tasks in Blurts; extraction remains online."
+      },
+      {
+        "id": "feature-widget-snapshot-limits",
+        "type": "matrix",
+        "afterSection": 2,
+        "title": "What the small snapshot leaves out",
+        "caption": "Up to four eligible pending tasks can appear; open the app for a full review.",
+        "items": [
+          {
+            "icon": "clock",
+            "label": "Overdue",
+            "text": "Dates before today are excluded."
+          },
+          {
+            "icon": "note",
+            "label": "Archived",
+            "text": "Older archived tasks are excluded."
+          },
+          {
+            "icon": "check",
+            "label": "Completed",
+            "text": "Only pending tasks are eligible."
+          },
+          {
+            "icon": "search",
+            "label": "Other pending work",
+            "text": "An eligible task can fall outside the four-item snapshot."
+          }
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-12"
   },
   {
     "slug": "task-archive",
@@ -755,7 +1110,58 @@
     "sources": [],
     "evidenceIds": [
       "task-archive"
-    ]
+    ],
+    "visuals": [
+      {
+        "id": "feature-archive-capture-age",
+        "type": "steps",
+        "afterSection": 0,
+        "title": "How capture age can change the list",
+        "caption": "Archiving uses age, not whether the work was done.",
+        "items": [
+          {
+            "icon": "note",
+            "label": "Captured",
+            "text": "A pending task enters your list."
+          },
+          {
+            "icon": "clock",
+            "label": "Older than seven days",
+            "text": "The task can qualify even with a future due date."
+          },
+          {
+            "icon": "search",
+            "label": "List refresh",
+            "text": "Automatic archiving can move it into the archive."
+          }
+        ],
+        "note": "Archived does not mean completed or deleted."
+      },
+      {
+        "id": "feature-archive-future-deadline",
+        "type": "note",
+        "afterSection": 2,
+        "kicker": "Example review",
+        "title": "A future deadline can outlive the active view",
+        "caption": "Illustrative case: review older captures when checking commitments made in advance.",
+        "label": "Workshop equipment",
+        "items": [
+          {
+            "label": "Captured intention",
+            "text": "Confirm the equipment in three weeks."
+          },
+          {
+            "label": "Still pending",
+            "text": "Capture age passes the seven-day threshold."
+          },
+          {
+            "label": "Review action",
+            "text": "Look in the archive even while the due date is ahead."
+          }
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-12"
   },
   {
     "slug": "notion-integration",
@@ -846,7 +1252,39 @@
         "caption": "Tasks delivered from Blurts appear in Notion with Captured status. This genuine destination screenshot was supplied by the product owner after the capture.",
         "afterSection": 3
       }
-    ]
+    ],
+    "visuals": [
+      {
+        "id": "feature-notion-property-check",
+        "type": "brief",
+        "afterSection": 2,
+        "title": "Check the property before trusting the view",
+        "caption": "A matching label alone is not enough; the property type must also fit.",
+        "items": [
+          {
+            "icon": "note",
+            "label": "Title",
+            "text": "Inspect the actual task page."
+          },
+          {
+            "icon": "target",
+            "label": "Select fields",
+            "text": "Type, Area, Priority, and Status use compatible select properties."
+          },
+          {
+            "icon": "clock",
+            "label": "Date and text",
+            "text": "Due Date uses date; Description uses text."
+          },
+          {
+            "icon": "search",
+            "label": "Custom view",
+            "text": "Relations or owner filters may hide a page that exists."
+          }
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-12"
   },
   {
     "slug": "google-tasks-integration",
@@ -921,7 +1359,59 @@
     "sources": [],
     "evidenceIds": [
       "google-tasks-integration"
-    ]
+    ],
+    "visuals": [
+      {
+        "id": "feature-google-account-list",
+        "type": "steps",
+        "afterSection": 1,
+        "title": "Verify both the account and the list",
+        "caption": "A connection setting is a starting point for a small delivery test.",
+        "items": [
+          {
+            "icon": "phone",
+            "label": "Sign in",
+            "text": "Use the Google account intended for these tasks."
+          },
+          {
+            "icon": "target",
+            "label": "Select",
+            "text": "Check Task List, or use Change List."
+          },
+          {
+            "icon": "search",
+            "label": "Inspect",
+            "text": "Record a small test and look in the selected Google Tasks list."
+          }
+        ],
+        "note": "Saved in Blurts and delivered to Google are separate outcomes."
+      },
+      {
+        "id": "feature-google-linked-copies",
+        "type": "matrix",
+        "afterSection": 4,
+        "title": "Changing the connection does not settle every copy",
+        "caption": "Inspect existing linked items separately when you change where future captures go.",
+        "items": [
+          {
+            "icon": "target",
+            "label": "New destination",
+            "text": "Changing lists is not a migration of older tasks."
+          },
+          {
+            "icon": "pause",
+            "label": "Disconnect",
+            "text": "Local Blurts tasks remain; previous Google items are not automatically removed."
+          },
+          {
+            "icon": "note",
+            "label": "Google edits",
+            "text": "Do not assume changes return to Blurts."
+          }
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-12"
   },
   {
     "slug": "microsoft-planner-integration",
@@ -1010,7 +1500,32 @@
         "caption": "The same simulator session requested reconnection when opening the destination picker. No successful delivery is claimed from this session.",
         "afterSection": 4
       }
-    ]
+    ],
+    "visuals": [
+      {
+        "id": "feature-planner-assignment",
+        "type": "note",
+        "afterSection": 2,
+        "title": "An assignment needs more than a name",
+        "caption": "Check the actual Planner owner when responsibility matters.",
+        "label": "Requested assignee",
+        "items": [
+          {
+            "label": "Explicit intent",
+            "text": "Say who should be assigned; mentioning someone alone is insufficient."
+          },
+          {
+            "label": "Unique exact match",
+            "text": "Available member identity details must identify one person."
+          },
+          {
+            "label": "No unique match",
+            "text": "The request remains description context instead of selecting a different person."
+          }
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-12"
   },
   {
     "slug": "sign-in-with-apple",
@@ -1088,7 +1603,36 @@
         "caption": "Genuine simulator screenshot: Apple appears under Sign In. This shows the entry point, not a completed Apple authorization or a Reminders connection.",
         "afterSection": 1
       }
-    ]
+    ],
+    "visuals": [
+      {
+        "id": "feature-apple-identity-destination",
+        "type": "routes",
+        "afterSection": 3,
+        "title": "Identity and destination answer different questions",
+        "caption": "Read the state of each connection rather than inferring behavior from its logo.",
+        "items": [
+          {
+            "icon": "phone",
+            "label": "Apple sign-in",
+            "response": {
+              "label": "Which account?",
+              "text": "Links an authenticated identity to Blurts."
+            }
+          },
+          {
+            "icon": "target",
+            "label": "Task integration",
+            "response": {
+              "label": "Where should tasks go?",
+              "text": "Uses its own destination, such as a Notion database."
+            }
+          }
+        ],
+        "result": "Apple sign-in alone does not connect Reminders or Calendar."
+      }
+    ],
+    "updatedAt": "2026-12-12"
   },
   {
     "slug": "shared-grocery-list",
@@ -1102,7 +1646,7 @@
     "publish": true,
     "verifiedAt": "2026-12-05",
     "publishedAt": "2026-12-06",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-12",
     "sections": [
       {
         "heading": "One shopping trip, one list you can both use",
@@ -1191,6 +1735,62 @@
       ],
       "screenshotStatus": "Simulator accessibility timed out twice; no grocery screenshot captured.",
       "verificationScope": "Owner requested this feature guide; walkthrough verified in current mobile/backend source. Two-person delivery, recording, and 24-hour rollover were not exercised in a live account."
-    }
+    },
+    "visuals": [
+      {
+        "id": "feature-grocery-join-trip",
+        "type": "steps",
+        "afterSection": 2,
+        "title": "Join the same shopping trip",
+        "caption": "An invite allows collaboration on the active list, not a read-only preview.",
+        "items": [
+          {
+            "icon": "chat",
+            "label": "Owner",
+            "text": "Choose Copy invite link and share with intended shoppers."
+          },
+          {
+            "icon": "phone",
+            "label": "Recipient",
+            "text": "Open the link in Blurts and confirm Join list."
+          },
+          {
+            "icon": "search",
+            "label": "Together",
+            "text": "Check the selected list and try one ordinary product."
+          }
+        ],
+        "note": "Up to 20 shoppers; shared updates need an internet connection."
+      },
+      {
+        "id": "feature-grocery-next-trip",
+        "type": "matrix",
+        "afterSection": 4,
+        "title": "How a trip becomes the next trip",
+        "caption": "The window starts with the first checked item; later checks do not extend it.",
+        "items": [
+          {
+            "icon": "clock",
+            "label": "24-hour window",
+            "text": "Undo every check before it ends to cancel the timer."
+          },
+          {
+            "icon": "note",
+            "label": "Archive",
+            "text": "Archived trips remain available as read-only history."
+          },
+          {
+            "icon": "target",
+            "label": "Carry forward",
+            "text": "Unchecked items move to the owner’s fresh list."
+          },
+          {
+            "icon": "chat",
+            "label": "Invite again",
+            "text": "Share the new link; previous collaborators must join again."
+          }
+        ]
+      }
+    ]
   }
 ]

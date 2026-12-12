@@ -24,9 +24,10 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-9QP1NHP4F2">
 </script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-9QP1NHP4F2');</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Send spoken tasks from Blurts to a Notion database", "description": "Connect Blurts to Notion, choose a task database, understand supported properties, and troubleshoot delivery without assuming two-way synchronization.", "datePublished": "2026-11-09T12:00:00-05:00", "dateModified": "2026-11-09T12:00:00-05:00", "mainEntityOfPage": "https://blurts.app/blog/notion-integration.html", "author": {"@type": "Organization", "name": "Blurts team", "url": "https://blurts.app/"}, "publisher": {"@type": "Organization", "name": "Blurts", "url": "https://blurts.app/"}, "inLanguage": "en", "articleSection": "Integration"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Send spoken tasks from Blurts to a Notion database", "description": "Connect Blurts to Notion, choose a task database, understand supported properties, and troubleshoot delivery without assuming two-way synchronization.", "datePublished": "2026-11-09T12:00:00-05:00", "dateModified": "2026-12-12T12:00:00-05:00", "mainEntityOfPage": "https://blurts.app/blog/notion-integration.html", "author": {"@type": "Organization", "name": "Blurts team", "url": "https://blurts.app/"}, "publisher": {"@type": "Organization", "name": "Blurts", "url": "https://blurts.app/"}, "inLanguage": "en", "articleSection": "Integration"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://blurts.app/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://blurts.app/blog/"}, {"@type": "ListItem", "position": 3, "name": "Send spoken tasks from Blurts to a Notion database", "item": "https://blurts.app/blog/notion-integration.html"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I use an existing Notion database?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, when it is accessible and its properties are compatible. Inspect the field mapping with a small test task."}}, {"@type": "Question", "name": "Why is a task missing from my usual Notion view?", "acceptedAnswer": {"@type": "Answer", "text": "Check the underlying database and the view’s filters. A newly created task may lack a custom relation, owner, or other property required by your view."}}, {"@type": "Question", "name": "Does a connected badge prove tasks were delivered?", "acceptedAnswer": {"@type": "Answer", "text": "No. It indicates connection state. Verify the actual task page and handle any delivery error separately."}}]}</script>
+<link rel="stylesheet" href="/css/article-visuals.css?v=d455ce8e04">
 <!-- i18n-head:start --><link rel="alternate" hreflang="en" href="https://blurts.app/blog/notion-integration.html"><link rel="alternate" hreflang="es" href="https://blurts.app/es/blog/notion-integration.html"><link rel="alternate" hreflang="de" href="https://blurts.app/de/blog/notion-integration.html"><link rel="alternate" hreflang="ko" href="https://blurts.app/ko/blog/notion-integration.html"><link rel="alternate" hreflang="ja" href="https://blurts.app/ja/blog/notion-integration.html"><link rel="alternate" hreflang="ru" href="https://blurts.app/ru/blog/notion-integration.html"><link rel="alternate" hreflang="fr" href="https://blurts.app/fr/blog/notion-integration.html"><link rel="alternate" hreflang="pt-BR" href="https://blurts.app/pt-BR/blog/notion-integration.html"><link rel="alternate" hreflang="x-default" href="https://blurts.app/blog/notion-integration.html"><meta property="og:locale" content="en_US"><link rel="stylesheet" href="/css/i18n.css?v=84b7d42a3a"><script>window.BLURTS_LANGUAGE="en";window.BLURTS_STRINGS={"Get Blurts for {platform}": "Get Blurts for {platform}", "Also on {platform}.": "Also on {platform}.", "Session ID: {id}": "Session ID: {id}", "Authorization Failed": "Authorization Failed", "Something went wrong during authorization.": "Something went wrong during authorization.", "Need help?": "Need help?", "Please close this page and try signing in to Blurts again.": "Please close this page and try signing in to Blurts again.", "Missing Authorization Code": "Missing Authorization Code", "We didn't receive an authorization code from Notion.": "We didn't receive an authorization code from Notion.", "What to do:": "What to do:", "Close this page and try signing in to Blurts again. If the problem persists, please restart the Blurts app.": "Close this page and try signing in to Blurts again. If the problem persists, please restart the Blurts app.", "Authorization Successful!": "Authorization Successful!", "Opening Blurts app...": "Opening Blurts app...", "App didn't open?": "App didn't open?", "If the Blurts app didn't open automatically, please open it manually. You can close this page now.": "If the Blurts app didn't open automatically, please open it manually. You can close this page now.", "Network error. Please try again or email us directly at support@blurts.app": "Network error. Please try again or email us directly at support@blurts.app", "Language": "Language", "Choose your language": "Choose your language", "App screenshots are shown in their original language.": "App screenshots are shown in their original language."};
 function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.keys(values||{}).forEach(function(k){text=text.split('{'+k+'}').join(values[k]);});return text;}
 </script><script defer src="/js/i18n.js?v=a052dee056"></script><!-- i18n-head:end --></head>
@@ -115,6 +116,47 @@ function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.key
 <p>Blurts sends a task title and can map Type, Priority, Area or Category, Due Date, Status, and Description to compatible properties. Mapping depends on recognized property names and types. The current behavior is not an arbitrary schema mapper: a property with the same purpose but an incompatible type may not receive the value you expect.</p>
 <p>For example, a newly created Blurts task database uses select fields for type, area, priority, and status, a date field for due date, and a text field for description. An existing Notion project database may use different conventions. Inspect a small test task before relying on a filtered view that requires additional relations, owners, or custom fields.</p>
 </section>
+<figure class="editorial-visual visual-kind-brief" aria-labelledby="feature-notion-property-check-title">
+<figcaption>
+<span class="visual-kicker">Visual guide</span>
+<h3 id="feature-notion-property-check-title">Check the property before trusting the view</h3>
+<p>A matching label alone is not enough; the property type must also fit.</p>
+</figcaption>
+<div class="visual-grid">
+<div class="visual-tile">
+<svg class="visual-icon" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M8 4h12l5 5v19H8V4ZM20 4v6h5M12 15h9M12 20h7"/>
+</svg>
+<strong>Title</strong>
+<p>Inspect the actual task page.</p>
+</div>
+<div class="visual-tile">
+<svg class="visual-icon" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="16" cy="16" r="11"/>
+<circle cx="16" cy="16" r="6"/>
+<circle cx="16" cy="16" r="1"/>
+</svg>
+<strong>Select fields</strong>
+<p>Type, Area, Priority, and Status use compatible select properties.</p>
+</div>
+<div class="visual-tile">
+<svg class="visual-icon" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="16" cy="16" r="11"/>
+<path d="M16 9v8l5 3"/>
+</svg>
+<strong>Date and text</strong>
+<p>Due Date uses date; Description uses text.</p>
+</div>
+<div class="visual-tile">
+<svg class="visual-icon" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="14" cy="14" r="8"/>
+<path d="m20 20 7 7"/>
+</svg>
+<strong>Custom view</strong>
+<p>Relations or owner filters may hide a page that exists.</p>
+</div>
+</div>
+</figure>
 <section aria-labelledby="a-useful-first-test">
 <h2 id="a-useful-first-test">A useful first test</h2>
 <p>Record a simple action such as “Check the draft with Sam tomorrow.” Once Blurts shows the saved task, open the selected Notion database and inspect the new page. Check its title, due date, status, and any mapped details. Then check the exact view where you normally review tasks; a page can exist in the database while being hidden by that view’s filters.</p>

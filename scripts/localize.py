@@ -252,7 +252,7 @@ def build(languages=None):
             if lang!='en':
                 mod=copy.find('{'+ns+'}lastmod')
                 if mod is None: mod=ET.SubElement(copy,'{'+ns+'}lastmod')
-                mod.text='2026-12-11'
+                mod.text='2026-12-12'
             root.append(copy)
     tree=ET.ElementTree(root); ET.indent(tree,space='  '); tree.write(ROOT/'sitemap.xml',encoding='utf-8',xml_declaration=True)
     (DATA/'pages.json').write_text(json.dumps(sorted(paths),indent=2)+'\n')

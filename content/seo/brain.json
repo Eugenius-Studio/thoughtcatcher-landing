@@ -5,7 +5,7 @@
     "description": "Why clearing small tasks can feel more appealing than starting important work, what experiments actually show, and a practical way to test a different order.",
     "category": "Brain & behavior",
     "publishedAt": "2026-12-06",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-12",
     "cta": false,
     "sourceNote": "Research checked December 5, 2026. Laboratory choices illuminate possible mechanisms; the everyday examples and experiments below are practical applications, not findings from those studies.",
     "sections": [
@@ -74,6 +74,54 @@
         "label": "Rosenbaum et al. (2014): Pre-crastination experiments",
         "url": "https://journals.sagepub.com/doi/10.1177/0956797614532657"
       }
+    ],
+    "visuals": [
+      {
+        "id": "easy-tasks-value-and-entry",
+        "type": "matrix",
+        "afterSection": 1,
+        "kicker": "Example comparison",
+        "title": "Value and starting effort are different",
+        "caption": "Compare both before choosing what to do in your next work period.",
+        "items": [
+          {
+            "icon": "chat",
+            "label": "Short reply",
+            "text": "May have little value, but needs almost no preparation."
+          },
+          {
+            "icon": "note",
+            "label": "Important proposal",
+            "text": "May need sources, a structure, and decisions before writing begins."
+          }
+        ]
+      },
+      {
+        "id": "easy-tasks-proposal-entrance",
+        "type": "steps",
+        "afterSection": 3,
+        "kicker": "Practical guide",
+        "title": "Give the proposal a visible entrance",
+        "caption": "Choose a first action that produces material the project needs.",
+        "items": [
+          {
+            "icon": "note",
+            "label": "Open",
+            "text": "Find the previous proposal."
+          },
+          {
+            "icon": "target",
+            "label": "Write",
+            "text": "Draft three headings for this client."
+          },
+          {
+            "icon": "check",
+            "label": "Review",
+            "text": "Notice what the important work gained."
+          }
+        ],
+        "note": "Try a short work period before clearing small tasks."
+      }
     ]
   },
   {
@@ -82,7 +130,7 @@
     "description": "An evening burst of motivation can involve body-clock timing, fewer interruptions, or both. Learn how to distinguish them without sacrificing sleep.",
     "category": "Brain & behavior",
     "publishedAt": "2026-12-06",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-12",
     "cta": false,
     "sourceNote": "Research checked December 5, 2026. Chronotype and interruption studies test different questions; neither establishes that late-night work is best for everyone.",
     "sections": [
@@ -151,6 +199,51 @@
         "label": "Mark et al. (2008): The cost of interrupted work",
         "url": "https://www.ics.uci.edu/~gmark/chi08-mark.pdf"
       }
+    ],
+    "visuals": [
+      {
+        "id": "night-tasks-conditions",
+        "type": "matrix",
+        "afterSection": 2,
+        "kicker": "Example comparison",
+        "title": "Compare the conditions alongside the clock",
+        "caption": "Time and surroundings can change together; the clock alone cannot explain the difference.",
+        "items": [
+          {
+            "icon": "bell",
+            "label": "Afternoon example",
+            "text": "Writing while watching messages and expecting a delivery."
+          },
+          {
+            "icon": "pause",
+            "label": "Evening example",
+            "text": "One task, a quiet house, and permission to ignore other demands."
+          }
+        ]
+      },
+      {
+        "id": "night-tasks-evening-note",
+        "type": "note",
+        "afterSection": 4,
+        "kicker": "Example evening note",
+        "title": "Keep the idea without extending the workday",
+        "caption": "A possibility does not become a commitment just because it feels appealing tonight.",
+        "label": "Possible approach",
+        "items": [
+          {
+            "label": "Idea",
+            "text": "Compare the two onboarding paths using support tickets."
+          },
+          {
+            "label": "Status",
+            "text": "Consider this approach; not yet committed."
+          },
+          {
+            "label": "Review",
+            "text": "Tomorrow, decide whether it still deserves time."
+          }
+        ]
+      }
     ]
   },
   {
@@ -159,7 +252,7 @@
     "description": "What sleep-onset creativity studies actually found, why a promising bedtime thought still needs checking, and how to capture it without turning sleep into work.",
     "category": "Brain & behavior",
     "publishedAt": "2026-12-06",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-12",
     "cta": false,
     "sourceNote": "Research checked December 5, 2026. Sleep-onset findings concern specific laboratory tasks and measured sleep states; they are not instructions to interrupt or restrict sleep.",
     "sections": [
@@ -228,6 +321,54 @@
         "label": "Haar Horowitz et al. (2023): Targeted dream incubation and creative performance",
         "url": "https://www.nature.com/articles/s41598-023-31361-w"
       }
+    ],
+    "visuals": [
+      {
+        "id": "sleep-ideas-bedtime-note",
+        "type": "note",
+        "afterSection": 3,
+        "kicker": "Example bedtime note",
+        "title": "Save the clue, then return to rest",
+        "caption": "A naturally occurring idea can wait for evaluation.",
+        "label": "Subscription explanation",
+        "items": [
+          {
+            "label": "Connection",
+            "text": "A library card: access continues while membership does."
+          },
+          {
+            "label": "Use",
+            "text": "Try it as an explanation of the subscription."
+          },
+          {
+            "label": "Check later",
+            "text": "Where does the comparison fail?"
+          }
+        ]
+      },
+      {
+        "id": "sleep-ideas-daylight-review",
+        "type": "decision",
+        "afterSection": 4,
+        "kicker": "Practical review",
+        "title": "Evaluate the idea after resting",
+        "caption": "A feeling of insight is not a finished or verified result.",
+        "question": "What survives tomorrow’s review?",
+        "items": [
+          {
+            "label": "Useful connection",
+            "text": "Turn it into a sentence, alternative, or question."
+          },
+          {
+            "label": "Unclear note",
+            "text": "Check whether you can reconstruct the idea."
+          },
+          {
+            "label": "Missed constraint",
+            "text": "Revise it or set it aside."
+          }
+        ]
+      }
     ]
   },
   {
@@ -236,7 +377,7 @@
     "description": "Unfinished work can intrude on your thoughts, but the famous Zeigarnik explanation needs qualification. Try giving the next step a believable place.",
     "category": "Brain & behavior",
     "publishedAt": "2026-12-06",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-12",
     "cta": false,
     "sourceNote": "Research checked December 5, 2026. This article distinguishes recall, intrusive thoughts, and task resumption rather than treating them as a single universal Zeigarnik effect.",
     "sections": [
@@ -306,6 +447,54 @@
         "label": "Masicampo and Baumeister (2011): Plans and unfulfilled goals",
         "url": "https://pubmed.ncbi.nlm.nih.gov/21688924/"
       }
+    ],
+    "visuals": [
+      {
+        "id": "unfinished-tasks-email-plan",
+        "type": "note",
+        "afterSection": 2,
+        "kicker": "Example next-step note",
+        "title": "Give the unfinished email a place to resume",
+        "caption": "A plan describes the work; it does not complete the obligation.",
+        "label": "Reply awaiting information",
+        "items": [
+          {
+            "label": "When",
+            "text": "Tomorrow, after the team call."
+          },
+          {
+            "label": "Ask",
+            "text": "Ask Priya for the missing delivery date."
+          },
+          {
+            "label": "Then",
+            "text": "Use the answer to draft the reply."
+          }
+        ]
+      },
+      {
+        "id": "unfinished-tasks-next-decision",
+        "type": "decision",
+        "afterSection": 4,
+        "kicker": "Practical review",
+        "title": "Choose what the commitment needs",
+        "caption": "Not every open concern calls for completing the original task.",
+        "question": "What remains unresolved?",
+        "items": [
+          {
+            "label": "Ready to act",
+            "text": "Give your next action a realistic review point."
+          },
+          {
+            "label": "Waiting on someone",
+            "text": "Record the question or response you need."
+          },
+          {
+            "label": "No longer fits",
+            "text": "Reduce, renegotiate, or deliberately release the commitment."
+          }
+        ]
+      }
     ]
   },
   {
@@ -314,7 +503,7 @@
     "description": "What doorway experiments reveal about memory and event boundaries, why later findings are mixed, and how to carry a useful cue into the next room.",
     "category": "Brain & behavior",
     "publishedAt": "2026-12-06",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-12",
     "cta": false,
     "sourceNote": "Research checked December 5, 2026. Doorway studies measure particular memory tasks; the everyday examples and cue experiments below are applications, not a diagnosis or a universal doorway effect.",
     "sections": [
@@ -383,6 +572,61 @@
         "label": "McFadyen et al. (2021): Four tests of doorway-related forgetting",
         "url": "https://link.springer.com/article/10.1186/s40359-021-00536-3"
       }
+    ],
+    "visuals": [
+      {
+        "id": "doorway-room-cues",
+        "type": "routes",
+        "afterSection": 1,
+        "kicker": "Everyday example",
+        "title": "Compare the cues in each room",
+        "caption": "Different objects can suggest different actions.",
+        "items": [
+          {
+            "icon": "note",
+            "label": "At the desk",
+            "response": {
+              "label": "Unopened paper package",
+              "text": "Makes the need for scissors obvious."
+            }
+          },
+          {
+            "icon": "search",
+            "label": "In the kitchen",
+            "response": {
+              "label": "Mug and towel",
+              "text": "Bring other possible actions into view."
+            }
+          }
+        ],
+        "result": "One lapse does not identify which change mattered."
+      },
+      {
+        "id": "doorway-carry-purpose",
+        "type": "steps",
+        "afterSection": 3,
+        "kicker": "Practical cue experiment",
+        "title": "Take the purpose with you",
+        "caption": "Make the intention available where the action happens.",
+        "items": [
+          {
+            "icon": "target",
+            "label": "Name",
+            "text": "Scissors to open the printer-paper package."
+          },
+          {
+            "icon": "note",
+            "label": "Carry",
+            "text": "Keep a short cue where you will see it."
+          },
+          {
+            "icon": "search",
+            "label": "Recover",
+            "text": "If you forget, reconstruct the previous activity."
+          }
+        ],
+        "note": "A cue is not a guaranteed memory fix."
+      }
     ]
   },
   {
@@ -391,7 +635,7 @@
     "description": "How avoiding a task can offer short-term emotional relief, what procrastination studies do and do not show, and a small experiment for finding the real obstacle.",
     "category": "Brain & behavior",
     "publishedAt": "2026-12-06",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-12",
     "cta": false,
     "sourceNote": "Research checked December 5, 2026. These studies address emotion regulation and procrastination in particular samples. The practical exercise is an everyday planning experiment, not a tested treatment or an explanation for every delay.",
     "sections": [
@@ -460,6 +704,66 @@
         "label": "Eckert et al. (2016): Emotion-regulation training and procrastination",
         "url": "https://doi.org/10.1016/j.lindif.2016.10.001"
       }
+    ],
+    "visuals": [
+      {
+        "id": "overwhelming-tasks-match-obstacle",
+        "type": "routes",
+        "afterSection": 3,
+        "kicker": "Practical experiment",
+        "title": "Match the action to the obstacle",
+        "caption": "Start with one avoided task and name what blocks it.",
+        "items": [
+          {
+            "icon": "question",
+            "label": "Unclear requirement",
+            "response": {
+              "label": "Ask",
+              "text": "Request an example."
+            }
+          },
+          {
+            "icon": "note",
+            "label": "Blank page",
+            "response": {
+              "label": "Draft",
+              "text": "Write three unpolished sentences."
+            }
+          },
+          {
+            "icon": "search",
+            "label": "Missing document",
+            "response": {
+              "label": "Request",
+              "text": "Get the information needed to proceed."
+            }
+          }
+        ],
+        "result": "Notice what changed, even if discomfort remains."
+      },
+      {
+        "id": "overwhelming-tasks-commitment-check",
+        "type": "decision",
+        "afterSection": 4,
+        "kicker": "Practical review",
+        "title": "Check the arrangement, too",
+        "caption": "Small steps cannot supply missing resources or capacity.",
+        "question": "What makes the task unworkable?",
+        "items": [
+          {
+            "label": "Unclear outcome",
+            "text": "Ask someone to clarify the requested standard."
+          },
+          {
+            "label": "Too much work",
+            "text": "Explore sharing the work or reducing its scope."
+          },
+          {
+            "label": "Deadline does not fit",
+            "text": "Discuss a realistic change to the commitment."
+          }
+        ]
+      }
     ]
   },
   {
@@ -468,7 +772,7 @@
     "description": "Why a short deadline can attract attention even when the payoff is smaller, what recent replication adds, and how to compare urgency with real consequences.",
     "category": "Brain & behavior",
     "publishedAt": "2026-12-06",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-12",
     "cta": false,
     "sourceNote": "Research checked December 5, 2026, including the September 2026 independent urgency-effect replication. Controlled payoff choices and voluntary survey responses do not establish an ideal deadline policy for every workplace.",
     "sections": [
@@ -541,6 +845,61 @@
         "label": "Knowles et al. (2021 manuscript): Deadlines in a charitable-task field experiment",
         "url": "https://mpra.ub.uni-muenchen.de/109501/1/MPRA_paper_109501.pdf"
       }
+    ],
+    "visuals": [
+      {
+        "id": "urgent-tasks-date-meanings",
+        "type": "steps",
+        "afterSection": 2,
+        "kicker": "Example proposal plan",
+        "title": "Three dates, three different meanings",
+        "caption": "Preparation and feedback need space before the final cutoff.",
+        "items": [
+          {
+            "icon": "note",
+            "label": "Begin",
+            "text": "Make a first draft Tuesday."
+          },
+          {
+            "icon": "search",
+            "label": "Review",
+            "text": "Choose a checkpoint that leaves room for feedback."
+          },
+          {
+            "icon": "clock",
+            "label": "Deadline",
+            "text": "Final proposal due Friday."
+          }
+        ],
+        "note": "Not every date is an external deadline."
+      },
+      {
+        "id": "urgent-tasks-consequences",
+        "type": "routes",
+        "afterSection": 3,
+        "kicker": "Example comparison",
+        "title": "Ask what waiting would change",
+        "caption": "Compare consequences before letting a short clock set the order.",
+        "items": [
+          {
+            "icon": "question",
+            "label": "Address unconfirmed",
+            "response": {
+              "label": "Shipment blocked",
+              "text": "Confirm the address so the supplier can ship."
+            }
+          },
+          {
+            "icon": "clock",
+            "label": "Message feels old",
+            "response": {
+              "label": "Consequence unclear",
+              "text": "Ask when the result will actually be used."
+            }
+          }
+        ],
+        "result": "Include preparation and other people’s dependencies."
+      }
     ]
   },
   {
@@ -549,7 +908,7 @@
     "description": "What walking and creative-incubation experiments suggest about fresh ideas, why mind wandering is not a guaranteed solution, and how to test a useful break.",
     "category": "Brain & behavior",
     "publishedAt": "2026-12-06",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-12",
     "cta": false,
     "sourceNote": "Research checked December 5, 2026. Walking experiments and video-based incubation studies address specific creative tasks. The shower example is an everyday scene, not a claim that the cited experiments tested showering.",
     "sections": [
@@ -618,6 +977,54 @@
         "label": "Irving et al. (2022): Creative incubation during moderately engaging activities",
         "url": "https://doi.org/10.1037/aca0000516"
       }
+    ],
+    "visuals": [
+      {
+        "id": "walking-ideas-generate-and-check",
+        "type": "matrix",
+        "afterSection": 1,
+        "kicker": "Practical distinction",
+        "title": "An idea still needs checking",
+        "caption": "Different questions call for different work. A vivid story does not verify its numbers.",
+        "items": [
+          {
+            "icon": "chat",
+            "label": "Generate possibilities",
+            "text": "What are several ways to explain this project?"
+          },
+          {
+            "icon": "check",
+            "label": "Check correctness",
+            "text": "Which calculation is right? Inspect the constraints and evidence."
+          }
+        ]
+      },
+      {
+        "id": "walking-ideas-break-experiment",
+        "type": "steps",
+        "afterSection": 3,
+        "kicker": "Practical experiment",
+        "title": "Give the break a question",
+        "caption": "Try an ordinary activity that fits your circumstances.",
+        "items": [
+          {
+            "icon": "question",
+            "label": "Before",
+            "text": "Write the question and one useful constraint."
+          },
+          {
+            "icon": "pause",
+            "label": "During",
+            "text": "Take the break; save an idea if convenient."
+          },
+          {
+            "icon": "check",
+            "label": "After",
+            "text": "Evaluate any idea against the original question."
+          }
+        ],
+        "note": "If no idea appears, let the break remain a break."
+      }
     ]
   },
   {
@@ -626,7 +1033,7 @@
     "description": "How attention residue differs from rebuilding your place in a task, what interruption studies measured, and a practical way to leave yourself a useful restart note.",
     "category": "Brain & behavior",
     "publishedAt": "2026-12-06",
-    "updatedAt": "2026-12-11",
+    "updatedAt": "2026-12-12",
     "cta": false,
     "sourceNote": "Research checked December 5, 2026. Studies distinguish performance on the interrupting task from later resumption of the original task. The suggested restart note is a practical adaptation, not a guaranteed recovery time.",
     "sections": [
@@ -703,6 +1110,51 @@
     "related": [
       "how-to-stay-focused-with-ai-and-notifications",
       "why-writing-tasks-down-helps-your-brain"
+    ],
+    "visuals": [
+      {
+        "id": "interruptions-two-experiences",
+        "type": "matrix",
+        "afterSection": 1,
+        "kicker": "Practical distinction",
+        "title": "Carrying attention and rebuilding your place",
+        "caption": "These experiences can overlap, but they are different.",
+        "items": [
+          {
+            "icon": "chat",
+            "label": "During the call",
+            "text": "Your attention may still be on the unfinished comparison."
+          },
+          {
+            "icon": "search",
+            "label": "After the call",
+            "text": "You may need to recover the next step in the document."
+          }
+        ]
+      },
+      {
+        "id": "interruptions-restart-example",
+        "type": "note",
+        "afterSection": 3,
+        "kicker": "Example restart note",
+        "title": "Preserve the part you would have to reconstruct",
+        "caption": "Keep the note beside the work so you can find it on return.",
+        "label": "Supplier comparison",
+        "items": [
+          {
+            "label": "Position",
+            "text": "Compared delivery costs through row 18."
+          },
+          {
+            "label": "Question",
+            "text": "Does option B include returns?"
+          },
+          {
+            "label": "Next",
+            "text": "Open the supplier’s terms."
+          }
+        ]
+      }
     ]
   },
   {
@@ -711,7 +1163,7 @@
     "description": "How external reminders support future intentions, what a bedtime list study really found, and how to make a note useful when it is time to act.",
     "category": "Brain & behavior",
     "publishedAt": "2026-12-06",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-12",
     "cta": false,
     "sourceNote": "Research checked December 5, 2026. Reminder experiments and a single-night writing study address different outcomes. The workflow below is a practical application, not a claim that any particular app or writing method was tested.",
     "sections": [
@@ -779,6 +1231,65 @@
       {
         "label": "Scullin et al. (2018): Future-task and completed-activity writing before sleep",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5758411/"
+      }
+    ],
+    "visuals": [
+      {
+        "id": "writing-tasks-cue-opportunity",
+        "type": "routes",
+        "afterSection": 1,
+        "kicker": "Everyday examples",
+        "title": "Match a reminder to an opportunity",
+        "caption": "A written intention still needs a useful moment to reappear.",
+        "items": [
+          {
+            "icon": "note",
+            "label": "Library book",
+            "response": {
+              "label": "Place a cue",
+              "text": "Put the book by the bag you will take."
+            }
+          },
+          {
+            "icon": "clock",
+            "label": "Send a document",
+            "response": {
+              "label": "Choose the moment",
+              "text": "Have the file and enough time to send it."
+            }
+          }
+        ],
+        "result": "Arrange the reminder where you can act."
+      },
+      {
+        "id": "writing-tasks-reminder-review",
+        "type": "matrix",
+        "afterSection": 4,
+        "kicker": "Practical review",
+        "title": "Find where the reminder failed",
+        "caption": "Different failures call for different adjustments.",
+        "items": [
+          {
+            "icon": "note",
+            "label": "Never captured",
+            "text": "Record the action and necessary context."
+          },
+          {
+            "icon": "search",
+            "label": "Never seen",
+            "text": "Choose a review point you actually visit."
+          },
+          {
+            "icon": "clock",
+            "label": "Wrong moment",
+            "text": "Account for the file or time you need."
+          },
+          {
+            "icon": "question",
+            "label": "No longer relevant",
+            "text": "Review whether the commitment still belongs."
+          }
+        ]
       }
     ]
   }

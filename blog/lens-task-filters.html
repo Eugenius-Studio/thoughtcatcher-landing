@@ -24,9 +24,10 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-9QP1NHP4F2">
 </script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-9QP1NHP4F2');</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Use Lens to focus your Blurts task list", "description": "Filter Blurts tasks by area, switch between priority and time order, and bring waiting items into view without moving the underlying tasks.", "datePublished": "2026-11-09T12:00:00-05:00", "dateModified": "2026-11-09T12:00:00-05:00", "mainEntityOfPage": "https://blurts.app/blog/lens-task-filters.html", "author": {"@type": "Organization", "name": "Blurts team", "url": "https://blurts.app/"}, "publisher": {"@type": "Organization", "name": "Blurts", "url": "https://blurts.app/"}, "inLanguage": "en", "articleSection": "Feature guide"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Use Lens to focus your Blurts task list", "description": "Filter Blurts tasks by area, switch between priority and time order, and bring waiting items into view without moving the underlying tasks.", "datePublished": "2026-11-09T12:00:00-05:00", "dateModified": "2026-12-12T12:00:00-05:00", "mainEntityOfPage": "https://blurts.app/blog/lens-task-filters.html", "author": {"@type": "Organization", "name": "Blurts team", "url": "https://blurts.app/"}, "publisher": {"@type": "Organization", "name": "Blurts", "url": "https://blurts.app/"}, "inLanguage": "en", "articleSection": "Feature guide"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://blurts.app/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://blurts.app/blog/"}, {"@type": "ListItem", "position": 3, "name": "Use Lens to focus your Blurts task list", "item": "https://blurts.app/blog/lens-task-filters.html"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does Lens move tasks between lists?", "acceptedAnswer": {"@type": "Answer", "text": "No. It changes the presentation of the same tasks. Editing a task’s fields is a separate action."}}, {"@type": "Question", "name": "Can I save a permanent Lens view?", "acceptedAnswer": {"@type": "Answer", "text": "The current Lens is session-based and resets across a fresh start or day change. It is not a library of saved filters."}}, {"@type": "Question", "name": "Why is one area missing from the choices?", "acceptedAnswer": {"@type": "Answer", "text": "The sheet shows the areas represented in the current task counts. Check the task’s Area field if you expected it to appear under another area."}}]}</script>
+<link rel="stylesheet" href="/css/article-visuals.css?v=d455ce8e04">
 <!-- i18n-head:start --><link rel="alternate" hreflang="en" href="https://blurts.app/blog/lens-task-filters.html"><link rel="alternate" hreflang="es" href="https://blurts.app/es/blog/lens-task-filters.html"><link rel="alternate" hreflang="de" href="https://blurts.app/de/blog/lens-task-filters.html"><link rel="alternate" hreflang="ko" href="https://blurts.app/ko/blog/lens-task-filters.html"><link rel="alternate" hreflang="ja" href="https://blurts.app/ja/blog/lens-task-filters.html"><link rel="alternate" hreflang="ru" href="https://blurts.app/ru/blog/lens-task-filters.html"><link rel="alternate" hreflang="fr" href="https://blurts.app/fr/blog/lens-task-filters.html"><link rel="alternate" hreflang="pt-BR" href="https://blurts.app/pt-BR/blog/lens-task-filters.html"><link rel="alternate" hreflang="x-default" href="https://blurts.app/blog/lens-task-filters.html"><meta property="og:locale" content="en_US"><link rel="stylesheet" href="/css/i18n.css?v=84b7d42a3a"><script>window.BLURTS_LANGUAGE="en";window.BLURTS_STRINGS={"Get Blurts for {platform}": "Get Blurts for {platform}", "Also on {platform}.": "Also on {platform}.", "Session ID: {id}": "Session ID: {id}", "Authorization Failed": "Authorization Failed", "Something went wrong during authorization.": "Something went wrong during authorization.", "Need help?": "Need help?", "Please close this page and try signing in to Blurts again.": "Please close this page and try signing in to Blurts again.", "Missing Authorization Code": "Missing Authorization Code", "We didn't receive an authorization code from Notion.": "We didn't receive an authorization code from Notion.", "What to do:": "What to do:", "Close this page and try signing in to Blurts again. If the problem persists, please restart the Blurts app.": "Close this page and try signing in to Blurts again. If the problem persists, please restart the Blurts app.", "Authorization Successful!": "Authorization Successful!", "Opening Blurts app...": "Opening Blurts app...", "App didn't open?": "App didn't open?", "If the Blurts app didn't open automatically, please open it manually. You can close this page now.": "If the Blurts app didn't open automatically, please open it manually. You can close this page now.", "Network error. Please try again or email us directly at support@blurts.app": "Network error. Please try again or email us directly at support@blurts.app", "Language": "Language", "Choose your language": "Choose your language", "App screenshots are shown in their original language.": "App screenshots are shown in their original language."};
 function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.keys(values||{}).forEach(function(k){text=text.split('{'+k+'}').join(values[k]);});return text;}
 </script><script defer src="/js/i18n.js?v=a052dee056"></script><!-- i18n-head:end --></head>
@@ -125,6 +126,43 @@ function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.key
 <p>Lens is a temporary view. Its state is not stored as a permanent preference or synchronized as a shared view. It resets on a fresh app start and when the app checks it after the local day changes. This helps prevent yesterday’s narrow view from hiding today’s commitments without you noticing.</p>
 <p>If you think a task has vanished, return to Everything or use Reset, then check the date groups and folded sections. A filter does not delete tasks. If the control is absent on an empty list, capture a task first; Lens is useful once there is something to narrow or reorder.</p>
 </section>
+<figure class="editorial-visual visual-kind-decision" aria-labelledby="feature-lens-find-task-title">
+<figcaption>
+<span class="visual-kicker">Visual guide</span>
+<h3 id="feature-lens-find-task-title">Find the task behind the view</h3>
+<p>Lens changes presentation, not the task’s stored details.</p>
+</figcaption>
+<div class="visual-question">
+<svg class="visual-icon" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="16" cy="16" r="11"/>
+<path d="M12 12a4 4 0 0 1 8 0c0 4-4 3-4 6M16 22v.1"/>
+</svg>
+<strong>What looks wrong?</strong>
+</div>
+<ul class="visual-branches">
+<li>
+<span class="visual-branch-label">Too few tasks</span>
+<svg class="visual-arrow" viewBox="0 0 32 24" width="32" height="24" aria-hidden="true" focusable="false">
+<path d="M2 12h26m-8-7 8 7-8 7" fill="none" stroke="currentColor" stroke-width="1.5"/>
+</svg>
+<p>Choose Everything or Reset, then check date groups and folds.</p>
+</li>
+<li>
+<span class="visual-branch-label">Wrong area</span>
+<svg class="visual-arrow" viewBox="0 0 32 24" width="32" height="24" aria-hidden="true" focusable="false">
+<path d="M2 12h26m-8-7 8 7-8 7" fill="none" stroke="currentColor" stroke-width="1.5"/>
+</svg>
+<p>Edit the task’s Area field; filtering cannot correct its classification.</p>
+</li>
+<li>
+<span class="visual-branch-label">Yesterday’s view vanished</span>
+<svg class="visual-arrow" viewBox="0 0 32 24" width="32" height="24" aria-hidden="true" focusable="false">
+<path d="M2 12h26m-8-7 8 7-8 7" fill="none" stroke="currentColor" stroke-width="1.5"/>
+</svg>
+<p>Lens resets on a fresh start or after the day changes.</p>
+</li>
+</ul>
+</figure>
 <section class="faq" aria-labelledby="questions">
 <h2 id="questions">Common questions</h2>
 <h3>Does Lens move tasks between lists?</h3>

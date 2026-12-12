@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'content/seo'
 ORIGIN = 'https://blurts.app'
 DATE = '2026-11-09'
-REVIEW_DATE = '2026-12-11'
+REVIEW_DATE = '2026-12-12'
 CSS_VERSION = hashlib.sha256((ROOT/'css/content.css').read_bytes()).hexdigest()[:10]
 E = html.escape
 
@@ -30,6 +30,7 @@ features = [p for p in all_features if p.get('status', 'current') not in ('previ
 alternatives = [p for p in load('alternatives.json') if p.get('publish', True)]
 brain = [p for p in load('brain.json') if p.get('publish', True)]
 focus = [p for p in load('focus.json') if p.get('publish', True)]
+legacy_visuals = {p['slug']:p['visuals'] for p in load('legacy-visuals.json')}
 articles = comparisons + features + alternatives + brain + focus
 for p in comparisons:
     p['category'] = 'Comparison'
@@ -209,6 +210,22 @@ def article(p):
 
 def shared_existing(file, home=False):
     t = file.read_text()
+    if not home and file.stem in legacy_visuals:
+        # Replace generated blocks before anchoring to the original prose headings.
+        t = re.sub(r'<!-- editorial-visual:start -->.*?<!-- editorial-visual:end -->\s*', '', t, flags=re.S)
+        additions = legacy_visuals[file.stem]
+        used = []
+        def insert_visual(match):
+            heading = html.unescape(re.sub(r'<[^>]+>', '', match.group(0))).strip()
+            selected = [v for v in additions if v['beforeHeading']==heading]
+            used.extend(v['id'] for v in selected)
+            return ''.join('<!-- editorial-visual:start --><div class="article-body">'+graphic(v)+'</div><!-- editorial-visual:end -->\n' for v in selected)+match.group(0)
+        t = re.sub(r'<h2\b[^>]*>.*?</h2>', insert_visual, t, flags=re.S)
+        if sorted(used)!=sorted(v['id'] for v in additions):
+            raise ValueError('Missing or duplicate graphic anchor in '+file.name)
+        t = re.sub(r'<link[^>]+href="/css/article-visuals\.css[^"]*"[^>]*>\s*', '', t)
+        version = hashlib.sha256((ROOT/'css/article-visuals.css').read_bytes()).hexdigest()[:10]
+        t = t.replace('</head>', f'<link rel="stylesheet" href="/css/article-visuals.css?v={version}"></head>')
     # Shared elements are marked, so rebuilding never duplicates navigation.
     nav = '<!-- discovery-header:start -->'+header()+'<!-- discovery-header:end -->'
     foot = '<!-- discovery-footer:start -->'+footer()+'<!-- discovery-footer:end -->'
@@ -277,7 +294,7 @@ def main():
     ET.register_namespace('',ns)
     tree = ET.parse(ROOT/'sitemap.xml')
     urls = {el.find('{'+ns+'}loc').text:el for el in tree.getroot()}
-    for path in ['/','/blog/','/features/','/compare/','/use-cases/']+[href(p) for p in articles]:
+    for path in ['/','/blog/','/features/','/compare/','/use-cases/']+[href(p) for p in articles]+[href(p) for p in GUIDES if p['slug'] in legacy_visuals]:
         url = ORIGIN+path
         el = urls.get(url)
         if el is None:

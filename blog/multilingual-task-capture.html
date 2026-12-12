@@ -24,9 +24,10 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-9QP1NHP4F2">
 </script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-9QP1NHP4F2');</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Capture tasks in the language you think in", "description": "Use Blurts for multilingual task capture, understand language preservation, and review names, dates, and mixed-language recordings carefully.", "datePublished": "2026-11-09T12:00:00-05:00", "dateModified": "2026-11-09T12:00:00-05:00", "mainEntityOfPage": "https://blurts.app/blog/multilingual-task-capture.html", "author": {"@type": "Organization", "name": "Blurts team", "url": "https://blurts.app/"}, "publisher": {"@type": "Organization", "name": "Blurts", "url": "https://blurts.app/"}, "inLanguage": "en", "articleSection": "Feature guide"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Capture tasks in the language you think in", "description": "Use Blurts for multilingual task capture, understand language preservation, and review names, dates, and mixed-language recordings carefully.", "datePublished": "2026-11-09T12:00:00-05:00", "dateModified": "2026-12-12T12:00:00-05:00", "mainEntityOfPage": "https://blurts.app/blog/multilingual-task-capture.html", "author": {"@type": "Organization", "name": "Blurts team", "url": "https://blurts.app/"}, "publisher": {"@type": "Organization", "name": "Blurts", "url": "https://blurts.app/"}, "inLanguage": "en", "articleSection": "Feature guide"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://blurts.app/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://blurts.app/blog/"}, {"@type": "ListItem", "position": 3, "name": "Capture tasks in the language you think in", "item": "https://blurts.app/blog/multilingual-task-capture.html"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need to select a language first?", "acceptedAnswer": {"@type": "Answer", "text": "The reviewed recording flow uses automatic language detection and has no required language-selection step."}}, {"@type": "Question", "name": "Will Blurts translate all my tasks into English?", "acceptedAnswer": {"@type": "Answer", "text": "The extraction instructions ask for titles and descriptions in the input language. Review the result, especially with mixed-language speech."}}, {"@type": "Question", "name": "Is there a verified number of supported languages?", "acceptedAnswer": {"@type": "Answer", "text": "This guide does not claim a tested language count. Try your own language, accent, and common task vocabulary, and check the output before depending on it."}}]}</script>
+<link rel="stylesheet" href="/css/article-visuals.css?v=d455ce8e04">
 <!-- i18n-head:start --><link rel="alternate" hreflang="en" href="https://blurts.app/blog/multilingual-task-capture.html"><link rel="alternate" hreflang="es" href="https://blurts.app/es/blog/multilingual-task-capture.html"><link rel="alternate" hreflang="de" href="https://blurts.app/de/blog/multilingual-task-capture.html"><link rel="alternate" hreflang="ko" href="https://blurts.app/ko/blog/multilingual-task-capture.html"><link rel="alternate" hreflang="ja" href="https://blurts.app/ja/blog/multilingual-task-capture.html"><link rel="alternate" hreflang="ru" href="https://blurts.app/ru/blog/multilingual-task-capture.html"><link rel="alternate" hreflang="fr" href="https://blurts.app/fr/blog/multilingual-task-capture.html"><link rel="alternate" hreflang="pt-BR" href="https://blurts.app/pt-BR/blog/multilingual-task-capture.html"><link rel="alternate" hreflang="x-default" href="https://blurts.app/blog/multilingual-task-capture.html"><meta property="og:locale" content="en_US"><link rel="stylesheet" href="/css/i18n.css?v=84b7d42a3a"><script>window.BLURTS_LANGUAGE="en";window.BLURTS_STRINGS={"Get Blurts for {platform}": "Get Blurts for {platform}", "Also on {platform}.": "Also on {platform}.", "Session ID: {id}": "Session ID: {id}", "Authorization Failed": "Authorization Failed", "Something went wrong during authorization.": "Something went wrong during authorization.", "Need help?": "Need help?", "Please close this page and try signing in to Blurts again.": "Please close this page and try signing in to Blurts again.", "Missing Authorization Code": "Missing Authorization Code", "We didn't receive an authorization code from Notion.": "We didn't receive an authorization code from Notion.", "What to do:": "What to do:", "Close this page and try signing in to Blurts again. If the problem persists, please restart the Blurts app.": "Close this page and try signing in to Blurts again. If the problem persists, please restart the Blurts app.", "Authorization Successful!": "Authorization Successful!", "Opening Blurts app...": "Opening Blurts app...", "App didn't open?": "App didn't open?", "If the Blurts app didn't open automatically, please open it manually. You can close this page now.": "If the Blurts app didn't open automatically, please open it manually. You can close this page now.", "Network error. Please try again or email us directly at support@blurts.app": "Network error. Please try again or email us directly at support@blurts.app", "Language": "Language", "Choose your language": "Choose your language", "App screenshots are shown in their original language.": "App screenshots are shown in their original language."};
 function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.keys(values||{}).forEach(function(k){text=text.split('{'+k+'}').join(values[k]);});return text;}
 </script><script defer src="/js/i18n.js?v=a052dee056"></script><!-- i18n-head:end --></head>
@@ -94,6 +95,38 @@ function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.key
 <p>Translating a fleeting thought before recording it adds another step at the moment you are trying to remember it. Blurts uses automatic language detection during transcription and asks its task extraction system to preserve the language of the input. The intended result is a useful task in the language you spoke, rather than a compulsory English rewrite.</p>
 <p>That is a product behavior, not a promise that every accent, phrase, or language combination will be recognized perfectly. Speech recognition, task interpretation, and the interface language are separate matters. A task title can remain in Spanish, for example, while the app’s field labels continue to display their existing interface text.</p>
 </section>
+<figure class="editorial-visual visual-kind-matrix" aria-labelledby="feature-language-layers-title">
+<figcaption>
+<span class="visual-kicker">Visual guide</span>
+<h3 id="feature-language-layers-title">Language has three separate layers</h3>
+<p>Review the layer that matters for your task.</p>
+</figcaption>
+<div class="visual-grid">
+<div class="visual-tile">
+<svg class="visual-icon" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 6h20v15H15l-6 5v-5H6V6Z"/>
+<path d="M11 11h10M11 16h6"/>
+</svg>
+<strong>Speech</strong>
+<p>Transcription detects the language of your recording.</p>
+</div>
+<div class="visual-tile">
+<svg class="visual-icon" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M8 4h12l5 5v19H8V4ZM20 4v6h5M12 15h9M12 20h7"/>
+</svg>
+<strong>Task wording</strong>
+<p>Extraction is instructed to preserve the input language; check the meaning.</p>
+</div>
+<div class="visual-tile">
+<svg class="visual-icon" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="9" y="3" width="14" height="26" rx="3"/>
+<path d="M14 7h4M15 25h2"/>
+</svg>
+<strong>Interface</strong>
+<p>Field labels keep their existing language, independently of your task.</p>
+</div>
+</div>
+</figure>
 <section aria-labelledby="how-to-start">
 <h2 id="how-to-start">How to start</h2>
 <p>Open the recording control and speak a short set of actions in the language you normally use for those tasks. The capture flow does not require a language picker before recording. Stop the recording, allow online processing to finish, and inspect the task titles and descriptions. Correct any name or instruction whose spelling or meaning is important.</p>
@@ -109,6 +142,35 @@ function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.key
 <p>Many people switch languages within a sentence or use English project terms while speaking another language. You can try that natural style, but the feature does not establish a guarantee of perfect code-switching or word-for-word preservation of every language boundary. Treat a mixed-language recording as something to verify with your own examples.</p>
 <p>For example, you might describe a family errand in Spanish and then refer to a work document by its English title. Inspect whether those became the correct separate tasks and whether the document name survived intact. If the combined recording repeatedly produces an incorrect title, a shorter recording or a quick title edit may be the more reliable workflow.</p>
 </section>
+<figure class="editorial-visual visual-kind-note" aria-labelledby="feature-mixed-language-review-title">
+<figcaption>
+<span class="visual-kicker">Example review</span>
+<h3 id="feature-mixed-language-review-title">Review a mixed-language capture</h3>
+<p>Use familiar actions and inspect the details that could change the commitment.</p>
+</figcaption>
+<div class="visual-paper">
+<div class="visual-paper-top">
+<svg class="visual-icon" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M8 4h12l5 5v19H8V4ZM20 4v6h5M12 15h9M12 20h7"/>
+</svg>
+<strong>Family errand and work document</strong>
+</div>
+<dl>
+<div>
+<dt>Action</dt>
+<dd>Did the recording become the intended separate tasks?</dd>
+</div>
+<div>
+<dt>Names</dt>
+<dd>Did the English document title survive intact?</dd>
+</div>
+<div>
+<dt>Condition</dt>
+<dd>Did “ask whether” remain a question, not an instruction to act?</dd>
+</div>
+</dl>
+</div>
+</figure>
 <section aria-labelledby="understand-the-limits-of-the-result">
 <h2 id="understand-the-limits-of-the-result">Understand the limits of the result</h2>
 <p>The task output is a concise interpretation, not a certified translation or a verbatim transcript. A fluent-looking sentence can still omit an important condition. Check phrases such as “after they confirm” or “ask whether,” because changing them can change the commitment. Do not infer that a natural-language feature understands every cultural or regional date convention without review.</p>
