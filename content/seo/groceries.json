@@ -1,0 +1,1171 @@
+[
+  {
+    "title": "Getting started",
+    "palette": 0,
+    "icon": "phone",
+    "posts": [
+      {
+        "slug": "how-to-create-a-grocery-list-by-voice",
+        "title": "How to create a grocery list by voice",
+        "description": "Say several items in one recording, check the quantities and get the list onto the phone that’s going to the store.",
+        "opening": "You’re holding an empty milk carton when you remember the apples and the bread. This is a good moment to make the list. Open the grocery list you’ll actually shop from, tap the microphone and say the products together, with a quantity beside each one. Keep the carton handy until you can check the size.",
+        "publishedAt": "2026-12-15",
+        "sections": [
+          {
+            "heading": "Start on the right list",
+            "paragraphs": [
+              "In Blurts, open Groceries. If you’ve joined a household trip, use Switch list to select it before you record. A product on your personal list can look perfectly correct while remaining invisible to the person at the store. Tap “Say what you need to buy” and allow microphone access if prompted. Try saying “One carton of whole milk, four green apples and a loaf of rye bread.”"
+            ]
+          },
+          {
+            "heading": "Read the result like the shopper would",
+            "paragraphs": [
+              "Stop the recording and wait for the products to appear. Read across the supermarket sections. Finding milk under dairy and bread under bakery is expected, even though you said them together. Count the separate products, then look at the quantities. “Four apples” and “a four-pack of apples” might send someone to different shelves. If a detail is missing, clarify it with your shopper before they leave."
+            ]
+          },
+          {
+            "heading": "Add the last thing you forgot",
+            "paragraphs": [
+              "If you remember lemons later, record just the lemons on the same trip. Repeating the whole list makes it harder to spot what’s new. If an upload stalls, reconnect and refresh before recording again. Use the retry option for that recording if it appears.",
+              "For a first shared run, ask the other person to read back the bread variety. That one question checks both the wording and whether you’re looking at the same list."
+            ]
+          }
+        ],
+        "art": [
+          "milk",
+          "apple",
+          "bread"
+        ],
+        "basket": [
+          "What to listen for in one sentence",
+          "Whole milk · 1 carton",
+          "Green apples · 4",
+          "Rye bread · 1 loaf"
+        ],
+        "slip": [
+          "A quick read-back",
+          "Are all three products there?",
+          "Does four belong to the apples?",
+          "Would the shopper know which bread?"
+        ],
+        "faqs": [
+          {
+            "q": "Do I need a separate recording for each product?",
+            "a": "No. You can say several products together. Blurts stops a grocery recording at two minutes. For a long pantry check, pause between shelves to review each batch while the packages are still in front of you."
+          }
+        ],
+        "related": [
+          "shared-grocery-list-iphone-android",
+          "move-family-grocery-list-out-of-text-messages"
+        ]
+      },
+      {
+        "slug": "best-shared-grocery-list-apps-for-couples",
+        "title": "The best shared grocery list apps for couples",
+        "description": "Compare AnyList, OurGroceries, Google Keep and Blurts by trying the part of shopping that usually goes wrong for the two of you.",
+        "opening": "One partner writes “pesto.” The other stands in front of twelve jars wondering which one. A shared checkbox would tell you that pesto is still needed. A photo might answer the harder question. Choose an app around the last shopping mistake you both remember.",
+        "publishedAt": "2026-12-15",
+        "sections": [
+          {
+            "heading": "When a picture or a recipe would help",
+            "paragraphs": [
+              "For a couple that repeatedly buys the wrong package, I’d start with OurGroceries. Its lists support photos, quantities, notes and barcodes. Try a photo of the usual jar beside its name. If you cook from the same recipes and keep copying ingredients into a list, try AnyList first. You can select ingredients from saved recipes and add them to a shopping list. Check its plan comparison if you also want calendar meal planning."
+            ]
+          },
+          {
+            "heading": "When the trouble is getting an item onto the list",
+            "paragraphs": [
+              "If both of you already use Google Keep, share one checklist with the other person as a collaborator. That might be the entire fix. If you tend to remember three things while cooking and lose two before you type, try speaking them together in Blurts. Its shared trips require internet access and a fresh invitation after the trip is archived. Decide whether that extra step suits your routine."
+            ]
+          },
+          {
+            "heading": "Give both partners a vote",
+            "paragraphs": [
+              "Ask the person at home which item was hardest to add. Ask the shopper what they still had to text about. If the photo solved the problem but nobody will take another one, the trial has told you something a feature table can’t.",
+              "We make Blurts. These picks are based on documented features and the situations above. We haven’t run a speed test or scored the apps."
+            ]
+          }
+        ],
+        "art": [
+          "pasta",
+          "pesto",
+          "milk"
+        ],
+        "basket": [
+          "One dinner, three different details",
+          "Pasta · which shape?",
+          "Pesto · which jar?",
+          "Milk · how much?"
+        ],
+        "slip": [
+          "Try this on two phones",
+          "One person adds the dinner ingredients",
+          "The other identifies the right jar",
+          "Swap roles for the next shop"
+        ],
+        "faqs": [
+          {
+            "q": "What if only one of us wants a new app?",
+            "a": "Keep the existing system for one trip and change the troublesome detail. Add a package photo or write the exact size. If that resolves the mix-up, you have a reason to stay put."
+          }
+        ],
+        "sources": [
+          {
+            "label": "AnyList",
+            "url": "https://www.anylist.com/"
+          },
+          {
+            "label": "OurGroceries",
+            "url": "https://www.ourgroceries.com/overview"
+          },
+          {
+            "label": "Google Keep",
+            "url": "https://support.google.com/keep/answer/6101196"
+          }
+        ],
+        "related": [
+          "shared-grocery-list-iphone-android",
+          "grocery-pickup-and-in-store-list"
+        ],
+        "steps": true
+      },
+      {
+        "slug": "shared-grocery-list-iphone-android",
+        "title": "How to share a grocery list between iPhone and Android",
+        "description": "Set up one family shopping trip across two kinds of phone and check that additions travel both ways before anyone leaves.",
+        "opening": "Two people can each have a list called “Groceries” and still be shopping from different lists. The quickest way to find out is to add a product on one phone and have the other person add something back. Use groceries you actually need so there’s nothing to clean up afterward.",
+        "publishedAt": "2026-12-15",
+        "sections": [
+          {
+            "heading": "Choose what both phones will open",
+            "paragraphs": [
+              "OurGroceries supports iPhone and Android if you want a dedicated shopping app with item photos. Google Keep works for a family that already shares editable notes. In Keep, add the other person as a collaborator. A picture of a list sent through a chat stays frozen even when the original changes."
+            ]
+          },
+          {
+            "heading": "Join a voice list in Blurts",
+            "paragraphs": [
+              "With Blurts installed on both phones, one person opens Groceries, selects the active list and uses the share control to copy the invite link. Send it directly to the other shopper. They open it in Blurts and confirm “Join list.” Anyone with that active link can join and change the list, so choose the recipients carefully."
+            ]
+          },
+          {
+            "heading": "Test the return journey",
+            "paragraphs": [
+              "Speak the lemons on the iPhone. Wait for them to show up on Android, then add the eggs there. Check the iPhone again. If only one product appears, check the selected list and connection on both phones and refresh. Don’t add the same product again until you know it’s missing.",
+              "Save the first checkmark for a purchase. In Blurts it starts the trip’s 24-hour window, so checking a test item on Monday can change what your family sees on Saturday."
+            ]
+          }
+        ],
+        "art": [
+          "phone",
+          "lemon",
+          "egg"
+        ],
+        "basket": [
+          "A two-phone test before leaving home",
+          "Both phones · same trip",
+          "iPhone adds 2 lemons",
+          "Android adds 6 eggs"
+        ],
+        "slip": [
+          "What each person should see",
+          "On the iPhone · 6 eggs",
+          "On Android · 2 lemons",
+          "On both · quantities agree"
+        ],
+        "faqs": [
+          {
+            "q": "Can we use the family chat link again next week?",
+            "a": "After a Blurts trip is archived, the owner needs to send the fresh list’s link. The old trip is still available in shopping history. Replace any pinned invitation so nobody starts with the expired one."
+          }
+        ],
+        "sources": [
+          {
+            "label": "OurGroceries",
+            "url": "https://www.ourgroceries.com/overview"
+          },
+          {
+            "label": "Google Keep",
+            "url": "https://support.google.com/keep/answer/6101196"
+          }
+        ],
+        "related": [
+          "how-to-create-a-grocery-list-by-voice",
+          "shared-grocery-list-not-updating"
+        ]
+      },
+      {
+        "slug": "move-family-grocery-list-out-of-text-messages",
+        "title": "How to stop managing your family’s grocery list in text messages",
+        "description": "Move the open requests from your family chat into one shopping list without rereading a week of messages every time you shop.",
+        "opening": "“Can you get milk?” Three messages later someone says “Got it.” Does that mean they saw the message or bought the milk? Start the switch by agreeing on one meaning for a checkmark. In this family it means the product has been bought. A reply in chat can mean anything else.",
+        "publishedAt": "2026-12-15",
+        "sections": [
+          {
+            "heading": "Move only the requests that are still open",
+            "paragraphs": [
+              "Pick the last grocery run as your starting point. Scan the conversation from there and put each request into one of three groups. The loaf is already on the counter. The apples are still needed. The milk request has two different quantities. Transfer the apples now, leave the bread out and ask one question about the milk."
+            ]
+          },
+          {
+            "heading": "Give the conversation a smaller job",
+            "paragraphs": [
+              "Post the link to the editable list in the family chat. Ask someone else to add the confirmed milk quantity so you know they can contribute. Keep the conversation for questions like “Would oat milk work?” Once the answer arrives, the person who asked makes sure the purchase is clear on the list. The shopper shouldn’t have to reconstruct the discussion."
+            ]
+          },
+          {
+            "heading": "Allow a late request without losing it",
+            "paragraphs": [
+              "If a request comes in while the shopper is at checkout, ask whether they can still get it. A silent update may arrive too late. If they’ve already left, keep it open for the next trip. At home, compare the remaining list with what actually came through the door.",
+              "After two shops, look for the last item that still required a search through messages. Change the rule for that case alone."
+            ]
+          }
+        ],
+        "art": [
+          "bread",
+          "apple",
+          "milk"
+        ],
+        "basket": [
+          "Three messages worth sorting",
+          "Bread · already home",
+          "Apples · buy 6",
+          "Milk · one carton or two?"
+        ],
+        "slip": [
+          "A message you can send tonight",
+          "Please put purchases on this list",
+          "Use this chat for questions",
+          "Check things off once you’ve bought them"
+        ],
+        "faqs": [
+          {
+            "q": "What if someone keeps texting me groceries?",
+            "a": "For the first trip, add the item and reply with the list link. On the next one, ask them to put it there and confirm you can see it. Keep an agreed exception for anyone who can’t use the app."
+          }
+        ],
+        "related": [
+          "avoid-duplicate-grocery-purchases",
+          "how-to-create-a-grocery-list-by-voice"
+        ],
+        "message": true
+      },
+      {
+        "slug": "shared-grocery-list-not-updating",
+        "title": "Why your shared grocery list isn’t updating",
+        "description": "Check whether you’re looking at an old trip, a different list or a delayed update before you repeat a grocery recording.",
+        "opening": "Your partner can see carrots and you can’t. Before either of you records them again, ask what else is on their screen. If their list starts with breakfast and yours starts with ingredients for soup, you might be looking at two different trips. Start with the list itself.",
+        "publishedAt": "2026-12-15",
+        "sections": [
+          {
+            "heading": "Compare the trip on both phones",
+            "paragraphs": [
+              "In Blurts, open Groceries and check Switch list if you have several choices. Look for the same active trip and compare a distinctive item you added earlier. A dated entry in Shopping history is a record of a past trip. You can read it, but new products won’t appear there. Ask the owner for the current invitation and confirm “Join list.”"
+            ]
+          },
+          {
+            "heading": "Check the connection before repeating anything",
+            "paragraphs": [
+              "Keep Groceries open on both phones with internet access. Pull down to refresh. Shared changes can take a moment to appear. If the sender sees a recording error, ask them to inspect the saved list first. When a retry is offered for the failed upload, use it instead of immediately making a second recording."
+            ]
+          },
+          {
+            "heading": "Decide who will buy the missing item",
+            "paragraphs": [
+              "If someone is already at the store, agree by phone who will get the carrots. When the connection returns, reconcile the list against the purchase. If the problem repeats, note which phone made the change, roughly when it happened and the exact error. Leave the private invitation link out of any public screenshot.",
+              "One useful distinction is whether the sender can see the saved item. If neither phone shows it, look at the recording result before investigating sharing."
+            ]
+          }
+        ],
+        "art": [
+          "phone",
+          "carrot",
+          "bread"
+        ],
+        "basket": [
+          "What each clue tells you",
+          "Dated trip · check the invitation",
+          "Carrots missing · compare lists",
+          "Bread visible on both · check the latest change"
+        ],
+        "slip": [
+          "A useful report for the other shopper",
+          "I’m on the active trip",
+          "I can see the bread",
+          "The carrots are still missing after refresh"
+        ],
+        "faqs": [
+          {
+            "q": "Why did yesterday’s invite stop working?",
+            "a": "The first checked product starts a 24-hour window. Once the trip is archived, unchecked products move to the owner’s fresh list. Previous shoppers need a new invitation even if they can still open the old trip."
+          }
+        ],
+        "related": [
+          "shared-grocery-list-iphone-android",
+          "avoid-duplicate-grocery-purchases"
+        ],
+        "message": true
+      }
+    ]
+  },
+  {
+    "title": "In the kitchen",
+    "palette": 1,
+    "icon": "tomato",
+    "posts": [
+      {
+        "slug": "weekly-grocery-list-from-meal-plan",
+        "title": "How to turn a weekly meal plan into a grocery list",
+        "description": "Build a shopping list for three dinners with one tray of vegetables, a second use for the leftovers and a plan for a late night.",
+        "opening": "A meal plan might say “tacos, rice bowls, pasta.” Copy the ingredients from three recipes and you could end up buying the same vegetables twice. Start by marking which meals share a batch of cooking. Then write down the amount you need to make that batch once.",
+        "publishedAt": "2026-12-15",
+        "sections": [
+          {
+            "heading": "Give each dinner a job",
+            "paragraphs": [
+              "Two people are home on Monday. They’ll roast four peppers and two onions, eat half with bean tacos and set the rest aside for Tuesday’s rice bowls. Wednesday is the late shift, so pasta with tomato sauce needs to work even if Tuesday’s plans change. That gives you one batch to count, one meal that depends on it and one that stands alone."
+            ]
+          },
+          {
+            "heading": "Check the cupboard against the menu",
+            "paragraphs": [
+              "There’s an onion in the drawer and enough rice for Tuesday. The tortillas are gone. Cross off the rice, reduce the onions by one and add tortillas. Check Wednesday separately. If a shopping partner sees “tomatoes” on the list, will they know you meant a jar of pasta sauce?"
+            ]
+          },
+          {
+            "heading": "Leave yourself a way to change plans",
+            "paragraphs": [
+              "Suppose a friend joins Monday’s dinner and the whole tray disappears. Before anyone heads back to the store, look for something that can fill Tuesday’s bowl. Frozen peas and an egg might do it. If neither is available, move the pasta forward and plan one replacement dinner.",
+              "Keep the dinner names beside the plan. Give the shopper only the products still missing."
+            ]
+          }
+        ],
+        "art": [
+          "pepper",
+          "onion",
+          "tin"
+        ],
+        "basket": [
+          "What goes into Monday’s tacos and Tuesday’s bowls",
+          "4 peppers to roast",
+          "2 onions for the tray",
+          "1 can of beans for tacos"
+        ],
+        "slip": [
+          "The list after checking the kitchen",
+          "Produce · 4 peppers, 1 onion",
+          "Tacos · tortillas, 1 can of beans",
+          "Late dinner · pasta, 1 jar of tomato sauce"
+        ],
+        "faqs": [
+          {
+            "q": "Do I need to plan every night of the week?",
+            "a": "Start with the evenings you can predict. Leave a flexible meal for the night you’re most likely to change plans, then check those ingredients too."
+          }
+        ],
+        "related": [
+          "combine-recipe-ingredients-shopping-list",
+          "pantry-inventory-before-grocery-shopping"
+        ]
+      },
+      {
+        "slug": "combine-recipe-ingredients-shopping-list",
+        "title": "How to combine ingredients from several recipes into one shopping list",
+        "description": "Add matching quantities, subtract what you have and round up to the packages on the shelf only at the end.",
+        "opening": "Two recipes call for tomatoes. One says “half a kilo” and the other says “250 g.” If each cook buys a pack, neither has checked the bowl on the counter. Do the arithmetic before splitting the shopping between people.",
+        "publishedAt": "2026-12-15",
+        "sections": [
+          {
+            "heading": "Match the ingredient and its form",
+            "paragraphs": [
+              "Lay the recipes side by side. Both dishes can use the same fresh tomatoes, so convert half a kilo to 500 g and add 250 g. That makes 750 g. Count onions by the piece if both recipes mean similar sizes. Keep cooked rice and dry rice on separate lines until you know how each recipe measures it."
+            ]
+          },
+          {
+            "heading": "Deduct what is actually available",
+            "paragraphs": [
+              "You weigh 150 g of tomatoes at home, find one onion and have plenty of dry rice. The tomato shortfall is 750 − 150 = 600 g. You also need two onions. If one of those tomatoes is already promised to someone’s lunch, take it out of the home total before subtracting."
+            ]
+          },
+          {
+            "heading": "Round once, in the store",
+            "paragraphs": [
+              "If tomatoes are sold loose, weigh out about 600 g. If the only choice is a 400 g pack, two packs bring home 800 g. Write down a use for the extra 200 g or look for a smaller pack elsewhere. Rounding each recipe up separately hides that difference.",
+              "Share the final amounts. Save the calculation alongside the recipes so you can adjust it if the guest count changes."
+            ]
+          }
+        ],
+        "art": [
+          "tomato",
+          "onion",
+          "rice"
+        ],
+        "basket": [
+          "Three lines in the working notes",
+          "Fresh tomatoes · 500 g + 250 g",
+          "Onions · 1 + 2",
+          "Dry rice · 300 g"
+        ],
+        "slip": [
+          "What the shopper needs to know",
+          "Fresh tomatoes · 600 g still needed",
+          "Onions · buy 2",
+          "Dry rice · already covered"
+        ],
+        "faqs": [
+          {
+            "q": "Can I combine a can of tomatoes with fresh tomatoes?",
+            "a": "Only if the recipes allow that substitution. Otherwise keep two entries, each with its own form and quantity."
+          }
+        ],
+        "related": [
+          "weekly-grocery-list-from-meal-plan",
+          "grocery-list-on-a-budget"
+        ]
+      },
+      {
+        "slug": "pantry-inventory-before-grocery-shopping",
+        "title": "A quick pantry inventory before you buy groceries",
+        "description": "Count the staples you actually run out of and set a refill point for each. Try it on beans, rice and a jar of coffee.",
+        "opening": "Finding three open bags of rice can tell you surprisingly little about dinner. Together they might hold enough for one pot. For a useful pantry check, pick a unit you can picture using, then decide how low a staple can get before you buy more.",
+        "publishedAt": "2026-12-15",
+        "sections": [
+          {
+            "heading": "Count what you can use",
+            "paragraphs": [
+              "Choose one shelf and bring matching items together. Count unopened cans individually. For rice, estimate how many of your usual scoops remain across the bags. For coffee, a rough fraction of a jar may be enough. Keep using the same unit next time so a change in the count means something."
+            ]
+          },
+          {
+            "heading": "Set a refill point and a target",
+            "paragraphs": [
+              "This household likes to have three cans of beans after shopping. At one can or less, they refill. Rice goes on the list at two scoops or less, coffee at a quarter jar. These are household choices. Saturday’s count triggers just one purchase. Subtract the one can on hand from the target of three."
+            ]
+          },
+          {
+            "heading": "Adjust the rule when it fails",
+            "paragraphs": [
+              "If the coffee runs out before the next trip, move its refill point up to half a jar. If another bag of rice keeps arriving while the previous one is full, lower the threshold or check whether two people are counting the same shelf independently.",
+              "Put the count and date on a note by the shelf. Copy only the purchases to the shared list."
+            ]
+          }
+        ],
+        "art": [
+          "tin",
+          "rice",
+          "coffee"
+        ],
+        "basket": [
+          "A Saturday shelf check",
+          "Beans · 1 can",
+          "Rice · 5 scoops",
+          "Coffee · half a jar"
+        ],
+        "slip": [
+          "What makes the cut this week",
+          "Beans · buy 2 cans",
+          "Rice · check again next week",
+          "Coffee · leave it off"
+        ],
+        "faqs": [
+          {
+            "q": "What if I have a big meal coming up?",
+            "a": "Set aside the amount for that meal first. Compare the remainder with your usual refill point so you can see whether the event changes this trip."
+          }
+        ],
+        "related": [
+          "reusable-master-grocery-list",
+          "weekly-grocery-list-from-meal-plan"
+        ]
+      },
+      {
+        "slug": "grocery-list-on-a-budget",
+        "title": "How to make a grocery list that fits a budget",
+        "description": "Work through a sample $30 shopping trip, including a price change at the shelf and a swap that keeps breakfast on the list.",
+        "opening": "You have $30 to spend and one shopper is already at the store. What should they put back if prices are higher than expected? Make that decision together while the kitchen is still in view. These example prices are invented for the exercise.",
+        "publishedAt": "2026-12-15",
+        "sections": [
+          {
+            "heading": "Price the items you want to protect",
+            "paragraphs": [
+              "Start with the food you’ve already counted on. In this example, bread, eggs and apples cover the breakfasts you planned. Use the price of the whole package you’ll pay for, even if the recipe uses only half. The three breakfast purchases add up to $12."
+            ]
+          },
+          {
+            "heading": "Add a little room for surprises",
+            "paragraphs": [
+              "Dinner ingredients cost an estimated $12 and a bag of coffee costs $4. The planned total is $12 + $12 + $4 = $28. That leaves $2 under the limit. Agree that coffee can wait because there’s still some at home. Tell the shopper before they leave."
+            ]
+          },
+          {
+            "heading": "Recalculate at the shelf",
+            "paragraphs": [
+              "The eggs are $8 today. That adds $3, putting the basket at $31. Leaving the $4 coffee behind brings it to $27. If coffee is essential, a $2 bag of apples instead of the $4 bag makes the total $29 with coffee. Check that the smaller bag still covers breakfast.",
+              "Allow for taxes, deposits or fees where they apply. Check the amount due before paying."
+            ]
+          }
+        ],
+        "art": [
+          "bread",
+          "egg",
+          "apple"
+        ],
+        "basket": [
+          "Breakfast for this trip",
+          "Bread · $3",
+          "Eggs · $5",
+          "Apples · $4"
+        ],
+        "slip": [
+          "The plan on a $30 limit",
+          "Breakfast and dinner · $24",
+          "Coffee · $4 if it fits",
+          "Room left · $2"
+        ],
+        "faqs": [
+          {
+            "q": "What if two people are shopping separately?",
+            "a": "Give each person a spending limit and agree who holds the spare amount. Compare actual totals before either shopper uses that money."
+          }
+        ],
+        "related": [
+          "split-grocery-shopping-between-two-stores",
+          "pantry-inventory-before-grocery-shopping"
+        ],
+        "shares": [
+          24,
+          4,
+          2
+        ]
+      },
+      {
+        "slug": "reusable-master-grocery-list",
+        "title": "How to build a master grocery list you can reuse",
+        "description": "Keep a short checklist of household staples and turn it into a fresh shopping list without rebuying everything you bought last week.",
+        "opening": "Every Saturday someone asks whether to get milk. Every Saturday someone else has to open the fridge. A master list makes that check easier to remember. Keep it somewhere permanent, such as a note on the fridge, and let the answers change with each trip.",
+        "publishedAt": "2026-12-15",
+        "sections": [
+          {
+            "heading": "Write prompts that settle a decision",
+            "paragraphs": [
+              "Look at your last few receipts. Pick the products you buy often enough to check regularly. Replace each bare product name with a question that would change your order. For a household that makes smoothies, the answers might depend on how many mornings everyone will be home."
+            ]
+          },
+          {
+            "heading": "Make a separate list for today",
+            "paragraphs": [
+              "This week there’s enough milk, a single frozen banana and an unopened jar of peanut butter. The household needs four bananas altogether. Put three bananas on the shopping list. Add birthday candles for a party on Sunday, but keep them off the permanent checklist."
+            ]
+          },
+          {
+            "heading": "Reset after you unpack",
+            "paragraphs": [
+              "Check purchases off on the trip list. Leave the questions on the master copy intact. If the store was out of candles, decide whether to try another shop before Sunday. A reminder that reappears next Saturday would be too late.",
+              "When a question stops changing what you buy, remove it. Add a new one when you catch yourself making a repeat trip for the same forgotten item."
+            ]
+          }
+        ],
+        "art": [
+          "milk",
+          "banana",
+          "jar"
+        ],
+        "basket": [
+          "The permanent checklist",
+          "Milk · enough through Friday?",
+          "Bananas · any in the freezer?",
+          "Peanut butter · a jar in reserve?"
+        ],
+        "slip": [
+          "This Saturday’s shopping note",
+          "Buy · 3 bananas",
+          "One time · birthday candles",
+          "Already covered · milk and peanut butter"
+        ],
+        "faqs": [
+          {
+            "q": "Can last week’s shopping history be my template?",
+            "a": "Use it to find candidates. A receipt records what you bought on one occasion. It can leave out a staple you already had and include items for a party you won’t repeat."
+          }
+        ],
+        "related": [
+          "pantry-inventory-before-grocery-shopping",
+          "move-family-grocery-list-out-of-text-messages"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "At the store",
+    "palette": 2,
+    "icon": "bread",
+    "posts": [
+      {
+        "slug": "organize-grocery-list-by-aisle",
+        "title": "How to organize your grocery list by aisle at the store you actually use",
+        "description": "Make a shopping route from three landmarks, give awkward items a home, and find out which detours are worth fixing next time.",
+        "opening": "You pass the bread on the way in and remember it at the milk case. Moving bread to the top of the list would fix that trip. A better fix lasts through next week’s menu. Write down the order in which you pass the departments at your usual store.",
+        "publishedAt": "2026-12-15",
+        "sections": [
+          {
+            "heading": "Walk the route once",
+            "paragraphs": [
+              "Start with the entrance you actually use. Suppose the bakery is on your right, produce fills the middle and dairy runs along the back wall. Write those three stops in order on a small card. On your next visit, look at the relevant group on your shopping list as you reach each stop. Leave aisle numbers off until you have seen the signs yourself."
+            ]
+          },
+          {
+            "heading": "Give the odd items a landmark",
+            "paragraphs": [
+              "Where would you look for tortillas? One branch keeps them by the bread and another stacks them beside the salsa. On your route card, put a short exception beside the place you actually found them. A temporary display by the till makes a poor landmark. Ask where the regular shelf is."
+            ]
+          },
+          {
+            "heading": "Fix the return trip",
+            "paragraphs": [
+              "At checkout, recall the last thing you walked back for. If you missed it because the list put it in a different section, add one exception to the card. If someone requested it after you passed the shelf, leave the route alone.",
+              "Blurts groups groceries by supermarket section. Keep the directions for your branch separately and use them to decide which group to look at first."
+            ]
+          }
+        ],
+        "art": [
+          "bread",
+          "tomato",
+          "milk"
+        ],
+        "basket": [
+          "From the door to the back wall",
+          "Bakery · 1 loaf",
+          "Produce · 4 tomatoes",
+          "Dairy · 1 carton of milk"
+        ],
+        "slip": [
+          "A route card for this branch",
+          "Entrance · turn right for bread",
+          "Middle · tortillas by the salsa",
+          "Back wall · milk opposite the eggs"
+        ],
+        "faqs": [
+          {
+            "q": "What if I shop at two branches of the same chain?",
+            "a": "Put the street name on each card. Copy only the stops that match, then add the exceptions you encounter at each branch."
+          }
+        ],
+        "related": [
+          "split-grocery-shopping-between-two-stores",
+          "avoid-duplicate-grocery-purchases"
+        ],
+        "steps": true
+      },
+      {
+        "slug": "split-grocery-shopping-between-two-stores",
+        "title": "How to split a grocery list between two stores",
+        "description": "Give each purchase a first stop, decide when to switch stores, and make one handoff before the second shopper leaves.",
+        "opening": "You want apples from the market and rice from the supermarket. Both sell cheese. Put cheese on both shopping lists and two blocks may come home. Give it to one store first and agree what would send it to the other.",
+        "publishedAt": "2026-12-15",
+        "sections": [
+          {
+            "heading": "Choose the less flexible stop first",
+            "paragraphs": [
+              "Start with the item worth making a special trip for. In this example, the market sells the apple variety you want and closes before the supermarket. Buy apples there. Put the heavy bag of rice on the supermarket run, where you have the car. Pick a first choice for each item either shop could supply."
+            ]
+          },
+          {
+            "heading": "Give the second shopper a clear signal",
+            "paragraphs": [
+              "Agree on a message before splitting up. At the market exit, send either “Got the cheese” or “Please buy one block of cheese.” An unchecked box could mean the first shopper is still in line. Decide in advance what silence means. Here, the supermarket shopper skips cheese unless the request arrives."
+            ]
+          },
+          {
+            "heading": "When a package is too small",
+            "paragraphs": [
+              "Say you needed 400 g of cheese and the market had only one 250 g piece. Tell the second shopper to look for the remaining 150 g. If the smallest pack is 300 g, decide whether you can use the extra before buying it.",
+              "With a shared Blurts list, check off the cheese when the agreed quantity is covered. Keep the store assignments and partial quantities in your handoff message."
+            ]
+          }
+        ],
+        "art": [
+          "apple",
+          "rice",
+          "cheese"
+        ],
+        "basket": [
+          "Saturday’s first choices",
+          "Market · 6 apples",
+          "Supermarket · 1 bag of rice",
+          "Market · 1 block of cheese"
+        ],
+        "slip": [
+          "The message after the market",
+          "Apples bought",
+          "Cheese sold out",
+          "Please buy 1 block with the rice"
+        ],
+        "faqs": [
+          {
+            "q": "Should I make a second trip for one missing item?",
+            "a": "Ask what changes if you wait. A missing ingredient for tonight may justify the stop. An unopened backup at home can buy you another week."
+          }
+        ],
+        "related": [
+          "organize-grocery-list-by-aisle",
+          "grocery-pickup-and-in-store-list"
+        ],
+        "message": true
+      },
+      {
+        "slug": "grocery-substitutions-when-out-of-stock",
+        "title": "What to put on a grocery list when your first choice is out of stock",
+        "description": "Write substitution instructions another shopper can use, including acceptable alternatives, quantity limits and a clear fallback if you miss their call.",
+        "opening": "“Any tomatoes will do” sounds generous until a shopper brings tomato paste for a chunky sauce. If someone else is shopping, tell them what the ingredient needs to do. That gives them a way to judge an unfamiliar option on the shelf.",
+        "publishedAt": "2026-12-15",
+        "sections": [
+          {
+            "heading": "Name the part that matters",
+            "paragraphs": [
+              "For the sauce, you want pieces of tomato and their juice. For the pasta, any short shape works. For the pesto, you want the particular jar someone asked for. Write the constraint beside each request in a message. Save the brand name for the choice where it matters."
+            ]
+          },
+          {
+            "heading": "Choose how much freedom to give",
+            "paragraphs": [
+              "An easy swap needs only a boundary. Penne can replace fusilli in this dinner. A more involved swap needs permission. Whole canned tomatoes will work if the cook has time to chop them. If you would rather skip pesto than try a different one, say that before the shopper leaves."
+            ]
+          },
+          {
+            "heading": "Set a limit on pack sizes",
+            "paragraphs": [
+              "Two 200 g cans cover the same weight as one 400 g can. Check their combined price against what you agreed to spend. A bigger jar can also change the decision if you have no plan for the extra.",
+              "Agree what happens if nobody answers. For this dinner, the shopper can take the pasta swap, leave the tomatoes pending and skip the pesto. The cook can then decide whether to change the sauce."
+            ]
+          }
+        ],
+        "art": [
+          "tomato-tin",
+          "pasta",
+          "pesto"
+        ],
+        "basket": [
+          "Three requests for pasta night",
+          "Diced tomatoes · 400 g",
+          "Short pasta · 500 g",
+          "Usual pesto · 1 jar"
+        ],
+        "slip": [
+          "A message the shopper can use",
+          "Pasta · any short shape is fine",
+          "Whole tomatoes · ask me first",
+          "Our pesto sold out · skip it"
+        ],
+        "faqs": [
+          {
+            "q": "Where should I put the instructions if we use Blurts?",
+            "a": "Use the shared list for the products and send the exceptions separately. Confirm any swap with the person cooking before checking off the original request."
+          }
+        ],
+        "related": [
+          "shopping-for-someone-else-grocery-list",
+          "split-grocery-shopping-between-two-stores"
+        ],
+        "message": true
+      },
+      {
+        "slug": "avoid-duplicate-grocery-purchases",
+        "title": "How two shoppers can avoid buying the same groceries",
+        "description": "Divide the work before you enter the store and use a quick basket check to catch doubles before either shopper pays.",
+        "opening": "Two people see milk unchecked. Both head for the refrigerator. A faster list refresh might show a purchase sooner, but it cannot tell either person what the other is about to do. Settle who will pick up the milk while you are still together.",
+        "publishedAt": "2026-12-15",
+        "sections": [
+          {
+            "heading": "Split by section and name the exceptions",
+            "paragraphs": [
+              "Imagine Sam is covering produce and Lee is taking dairy and eggs. Sam passes the milk on a shortcut. The carton stays on the shelf because Lee has that section. If either person spots an item outside both areas, agree who will take it before splitting up."
+            ]
+          },
+          {
+            "heading": "Keep the checkbox for purchases",
+            "paragraphs": [
+              "Say “I’ll get the milk” when you take responsibility. Check it off once bought. If you share a checkout, meet before paying and compare both baskets with the list. In Blurts the first checked item starts the 24-hour trip window, so a checkmark used as a reservation can start that clock early."
+            ]
+          },
+          {
+            "heading": "Handle a change of plan out loud",
+            "paragraphs": [
+              "Lee has to leave early. “Can you get the eggs?” needs a reply. Sam answers “Yes, I’ll take the eggs.” If Lee already has a carton, it goes straight into Sam’s basket. Without an answer, Lee still has the job.",
+              "When phone reception drops, stick to the original split and meet by the tills. After reconnecting, refresh the shared list before deciding what still needs buying."
+            ]
+          }
+        ],
+        "art": [
+          "banana",
+          "egg",
+          "milk"
+        ],
+        "basket": [
+          "Who picks up what?",
+          "Sam · 6 bananas",
+          "Lee · 12 eggs",
+          "Lee · 1 carton of milk"
+        ],
+        "slip": [
+          "What the other shopper needs to know",
+          "I’ll get the milk",
+          "It’s in my basket",
+          "Paid for · checked off"
+        ],
+        "faqs": [
+          {
+            "q": "What if two milk entries appear on the list?",
+            "a": "Ask whether both requests refer to the same carton. If one is for a neighbor, keep both and agree on the total before you shop."
+          }
+        ],
+        "related": [
+          "split-grocery-shopping-between-two-stores",
+          "move-family-grocery-list-out-of-text-messages"
+        ],
+        "steps": true
+      },
+      {
+        "slug": "grocery-pickup-and-in-store-list",
+        "title": "How to combine grocery pickup with an in-store shopping list",
+        "description": "Match the bags to your grocery order, spot missing quantities and make a short in-store list for the gaps.",
+        "opening": "You ordered two bags of flour for a baking day. The pickup includes one. A line on the order confirmation can look reassuring even when half the quantity is missing. Start with the groceries you need, then subtract what you actually received.",
+        "publishedAt": "2026-12-15",
+        "sections": [
+          {
+            "heading": "Separate the order from the errands",
+            "paragraphs": [
+              "On your order confirmation, identify what you expect to collect. Keep a short list of items you deliberately left out because you want to choose them yourself. In this example you ordered flour and cucumbers, but you want to pick out the lemons for their zest."
+            ]
+          },
+          {
+            "heading": "Count before someone goes inside",
+            "paragraphs": [
+              "At pickup, compare the final receipt with the bags. You find one bag of flour and all three cucumbers. Tell the shopper going inside to buy one more bag of flour and the two lemons. If the receipt shows both bags were supplied, ask the pickup desk to check before you buy another."
+            ]
+          },
+          {
+            "heading": "Watch for a late replacement",
+            "paragraphs": [
+              "The desk finds the second bag while your partner is in the store. Call them before they pay. Wait for confirmation that the extra bag is back on the shelf. Then close the flour request on the household list.",
+              "Blurts can hold the shared shopping list. Compare it with the store’s receipt yourself and check off only the quantities you have accounted for."
+            ]
+          }
+        ],
+        "art": [
+          "bag",
+          "cucumber",
+          "lemon"
+        ],
+        "basket": [
+          "What the kitchen needs",
+          "Flour · 2 bags",
+          "Cucumbers · 3",
+          "Lemons · 2 to choose in person"
+        ],
+        "slip": [
+          "The list after pickup",
+          "Flour · 1 bag still needed",
+          "Cucumbers · all 3 received",
+          "Lemons · buy 2 inside"
+        ],
+        "faqs": [
+          {
+            "q": "What if the shopper must go inside before pickup?",
+            "a": "Give them only the items left out of the order, such as the lemons. Agree where to meet before checkout so any missing pickup items can be added once."
+          }
+        ],
+        "related": [
+          "grocery-substitutions-when-out-of-stock",
+          "avoid-duplicate-grocery-purchases"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Shopping for others",
+    "palette": 3,
+    "icon": "apple",
+    "posts": [
+      {
+        "slug": "roommate-grocery-list",
+        "title": "A roommate grocery list that makes the receipt easy to split",
+        "description": "Decide which groceries everyone shares, which belong to a pair and which are personal. See how three roommates divide one $27 receipt.",
+        "opening": "Ana comes home with rice, bread and coffee. All three roommates eat the rice. Only Ana and Ben eat the bread, and the coffee is hers. Splitting the bill three ways would make Jo pay for two things Jo never uses. Agree on the split before shopping.",
+        "publishedAt": "2026-12-15",
+        "sections": [
+          {
+            "heading": "Give every purchase a group",
+            "paragraphs": [
+              "Start with the kitchen shelf. Ask each person which products they would happily pay to replace today. Put unanimous choices on the house list. For something shared by just two people, write both names beside the item in a separate note. Keep personal requests off the house list even when one shopper will pick up everything."
+            ]
+          },
+          {
+            "heading": "Read the receipt one line at a time",
+            "paragraphs": [
+              "Suppose Ana pays the full $27. Divide the $12 rice by three, so each person owes $4. The $6 bread adds $3 each for Ana and Ben. The coffee adds $9 to Ana’s share. Before requesting money, add the three shares back together. If they do not equal the receipt, check for a discount or a missing line."
+            ]
+          },
+          {
+            "heading": "Make the next refill a separate decision",
+            "paragraphs": [
+              "Suppose Jo starts baking and uses most of the house flour for a weekend project. Agree that Jo will replace that bag before the next grocery run. Otherwise someone might buy another bag with shared money while Jo is already carrying one home.",
+              "Keep the cost note until everyone has settled up. A check mark on the shopping list only tells you the item was picked up."
+            ]
+          }
+        ],
+        "art": [
+          "rice",
+          "bread",
+          "coffee"
+        ],
+        "basket": [
+          "One basket, three agreements",
+          "Rice · everyone · $12",
+          "Bread · Ana and Ben · $6",
+          "Coffee · Ana · $9"
+        ],
+        "slip": [
+          "Who pays what",
+          "Ana’s share is $16",
+          "Ben sends Ana $7",
+          "Jo sends Ana $4"
+        ],
+        "faqs": [
+          {
+            "q": "What if a roommate is away for a month?",
+            "a": "Before they leave, agree which long-lasting supplies they still want to share. For the weekly bread and fruit, split each purchase among the people who asked for it that week."
+          }
+        ],
+        "related": [
+          "grocery-list-on-a-budget",
+          "reusable-master-grocery-list"
+        ],
+        "shares": [
+          16,
+          7,
+          4
+        ]
+      },
+      {
+        "slug": "shared-vacation-grocery-list",
+        "title": "A shared vacation grocery list for staggered arrivals",
+        "description": "Plan the first breakfast, count guests by meal and leave room for a smaller second shop. Try this worked example for six people sharing a rental.",
+        "opening": "Six friends rent a cabin, but only four arrive on Friday. The other two turn up after breakfast on Saturday. One person shopping for six all weekend will buy a different amount from someone shopping for the meals everyone will actually eat together.",
+        "publishedAt": "2026-12-15",
+        "sections": [
+          {
+            "heading": "Check what will be open when you arrive",
+            "paragraphs": [
+              "Ask the host what the kitchen has and check the store’s closing time against your arrival. If the first car reaches the cabin after closing, buy breakfast on the way. Assign it to that car and tell the second driver what is covered. Choose something you can serve even if the promised toaster is missing."
+            ]
+          },
+          {
+            "heading": "Count a seat each time someone eats",
+            "paragraphs": [
+              "For this example, everyone wants a roll, a banana and a 200 ml glass of juice. Four people on Saturday and six on Sunday make ten breakfasts. That means ten rolls, ten bananas and 2 liters of juice. If the first group pours exactly four glasses, 200 ml remains for Sunday. Check the carton before buying the second round."
+            ]
+          },
+          {
+            "heading": "Shop backward from checkout",
+            "paragraphs": [
+              "On the last evening, put the remaining food together and ask who will take it home. Check whether the early car needs breakfast to go. A person leaving at dawn may want a roll in a bag instead of a seat at the table.",
+              "If the group decides to have brunch out, cross the Sunday purchases off the plan before the first person heads to the bakery."
+            ]
+          }
+        ],
+        "art": [
+          "bread",
+          "banana",
+          "carton"
+        ],
+        "basket": [
+          "Saturday breakfast for four",
+          "4 bread rolls",
+          "4 bananas",
+          "1 liter of juice"
+        ],
+        "slip": [
+          "Sunday top-up if the first breakfast went as planned",
+          "6 more rolls",
+          "6 more bananas",
+          "1 more liter of juice"
+        ],
+        "faqs": [
+          {
+            "q": "Should every guest bring basics from home?",
+            "a": "Send one short packing request with names attached. One person brings coffee, another brings filters after checking the machine. Leave unclaimed supplies on the shopping list so everyone can see what is still missing."
+          }
+        ],
+        "related": [
+          "potluck-grocery-list",
+          "weekly-grocery-list-from-meal-plan"
+        ]
+      },
+      {
+        "slug": "shopping-for-someone-else-grocery-list",
+        "title": "How to write a grocery list when someone else is shopping",
+        "description": "Turn a familiar order into clear package sizes, spending limits and backup choices that a friend or neighbor can use in the aisle.",
+        "opening": "Your neighbor asks for “the usual bread.” You know the bakery but have never seen the loaf. Ask what matters. The slices might need to fit a small toaster. That detail helps more than the color of last week’s wrapper.",
+        "publishedAt": "2026-12-15",
+        "sections": [
+          {
+            "heading": "Get one useful detail for each item",
+            "paragraphs": [
+              "Read the list back before leaving. For milk, check the type and total volume. For bread, ask about the loaf and how it should be cut. For jam, confirm the flavor and whether a different brand is fine. A photo of the current jar can settle a naming question. Keep the written description in case the packaging changes."
+            ]
+          },
+          {
+            "heading": "Set a limit on the whole replacement",
+            "paragraphs": [
+              "The store only has half-liter cartons. Two will give your neighbor the requested amount. If the agreed limit is $4 for all the milk, two cartons at $1.90 each fit. At $2.20 each, the pair costs $4.40. Ask first, even though each individual carton is below the limit."
+            ]
+          },
+          {
+            "heading": "Agree on a handoff before you pay",
+            "paragraphs": [
+              "Ask when to arrive, where to meet and how to handle payment. If you are buying your own food too, request separate receipts. At the door, mention the two small cartons and point out anything you left behind. Give the receipt to the person paying.",
+              "Keep the missing item visible until they decide whether to try another store. An unanswered message leaves that decision open."
+            ]
+          }
+        ],
+        "art": [
+          "milk",
+          "bread",
+          "jam"
+        ],
+        "basket": [
+          "Three requests ready for the store",
+          "Whole milk · 1 liter",
+          "Rye bread · 1 small sliced loaf",
+          "Apricot jam · 1 jar · 250 g"
+        ],
+        "slip": [
+          "What to do if the shelf is empty",
+          "Milk · two smaller cartons up to $4 total",
+          "Bread · send a photo and wait",
+          "Jam · skip if apricot is gone"
+        ],
+        "faqs": [
+          {
+            "q": "What if I cannot reach them from the store?",
+            "a": "Use the fallback you agreed on. If there is no fallback, leave the item out and say so at handoff. The next list can include a standing preference for that product."
+          }
+        ],
+        "related": [
+          "grocery-substitutions-when-out-of-stock",
+          "shared-grocery-list-not-updating"
+        ]
+      },
+      {
+        "slug": "potluck-grocery-list",
+        "title": "How to turn potluck sign-ups into a grocery list",
+        "description": "Turn promised dishes into a count of portions, find missing ingredients and supplies, and give each remaining purchase a clear owner.",
+        "opening": "The sign-up sheet says “tacos,” “salsa” and “dessert.” Twelve people are coming. Does the person making tacos bring the tortillas, or only the filling? Ask each cook what will arrive ready to serve. The grocery list starts with the gaps between those answers.",
+        "publishedAt": "2026-12-15",
+        "sections": [
+          {
+            "heading": "Check how much each promise covers",
+            "paragraphs": [
+              "For this dinner, the group plans on two tacos per person. That makes 24 tortillas. One guest is bringing 16 with the filling. The host needs another eight. A second guest has agreed to make a fresh topping at the venue and already has an onion, but needs tomatoes and peppers."
+            ]
+          },
+          {
+            "heading": "Walk through the first plate",
+            "paragraphs": [
+              "Imagine the first guest standing at the table. They need a plate, a way to scoop the filling and somewhere to put the salsa. The venue has plates. The cook can bring a serving spoon from home. The host has a bowl. Writing down who brings these things keeps three perfectly good items out of the shopping cart."
+            ]
+          },
+          {
+            "heading": "Revise the order when a guest cancels",
+            "paragraphs": [
+              "If the guest bringing 16 tortillas cancels, remove their food contribution as well as their seat. Eleven people now need 22 tortillas. With packs of eight, the host needs three packs in total. Check who will cover the filling before buying them.",
+              "Send one update to the shoppers with the revised total. A message saying “get two more packs” only works if everyone remembers the original order."
+            ]
+          }
+        ],
+        "art": [
+          "tortillas",
+          "tomato",
+          "pepper"
+        ],
+        "basket": [
+          "What the host still needs to buy",
+          "1 pack of 8 tortillas",
+          "3 tomatoes",
+          "2 peppers"
+        ],
+        "slip": [
+          "Bring from home or confirm on site",
+          "Serving spoon · cook",
+          "Salsa bowl · host",
+          "12 plates · venue confirmed"
+        ],
+        "faqs": [
+          {
+            "q": "Should every cook see the shopping list?",
+            "a": "Share the menu with everyone. Give the purchase list to the people buying the remaining supplies. Ask cooks to tell the organizer directly when their contribution changes so the totals stay consistent."
+          }
+        ],
+        "related": [
+          "combine-recipe-ingredients-shopping-list",
+          "shared-vacation-grocery-list"
+        ]
+      },
+      {
+        "slug": "first-apartment-grocery-list",
+        "title": "Your first apartment grocery list, from dinner to tomorrow’s lunch",
+        "description": "Build a small first grocery basket around the kitchen you can actually use on moving day. Then decide which pantry staples can wait.",
+        "opening": "The moving boxes say “kitchen,” but nobody knows which one holds the saucepan. You have a working fridge, a plate, a cutting board and a knife. Start by choosing dinner, breakfast and a lunch you can pack. If a meal needs a tool you cannot find, change the meal before you shop.",
+        "publishedAt": "2026-12-15",
+        "sections": [
+          {
+            "heading": "Build the first basket around one dinner",
+            "paragraphs": [
+              "For a solo move, try cheese and cucumber rolls tonight, a roll with jam tomorrow morning and a packed sandwich at noon. Count two rolls for dinner and one for each later meal. Adjust the quantities to your appetite."
+            ]
+          },
+          {
+            "heading": "Catch the small things the menu misses",
+            "paragraphs": [
+              "Jam appears only once on this plan. Check whether an open jar came with you before buying another. If you would rather have fruit, swap the jam for an apple. For lunch, find a reusable container or add sandwich bags. At the sink, check that you have a way to wash the knife and plate."
+            ]
+          },
+          {
+            "heading": "Give the pantry its own shopping day",
+            "paragraphs": [
+              "Once you unpack, pick the first hot meal you want to cook. Pasta with tomato sauce might call for a pot, a way to drain the pasta and a can opener if the tomatoes have no pull tab. Check the tools before choosing a family-size pack.",
+              "Give each staple a job in a meal you expect to make. A large spice set can wait until you know which jars you actually reach for."
+            ]
+          }
+        ],
+        "art": [
+          "bread",
+          "cucumber",
+          "cheese"
+        ],
+        "basket": [
+          "The sandwich ingredients",
+          "4 individual rolls",
+          "1 cucumber",
+          "1 pack of sliced cheese · 200 g"
+        ],
+        "slip": [
+          "One last look before checkout",
+          "Breakfast · jam or an apple",
+          "Lunch · container or sandwich bags",
+          "Washing up · dish soap and sponge"
+        ],
+        "faqs": [
+          {
+            "q": "What if a friend offers to shop while I unpack?",
+            "a": "Send the small basket and the missing supplies together. Tell them how many people are staying for dinner and ask them to check before bringing bulky extras like a second pack of paper towels."
+          }
+        ],
+        "related": [
+          "reusable-master-grocery-list",
+          "weekly-grocery-list-from-meal-plan"
+        ]
+      }
+    ]
+  }
+]

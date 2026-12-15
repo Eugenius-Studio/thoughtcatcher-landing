@@ -1637,7 +1637,7 @@
   {
     "slug": "shared-grocery-list",
     "title": "Shared grocery list: add by voice and shop together in Blurts",
-    "seoTitle": "Shared Grocery List with Voice Capture",
+    "seoTitle": "Shared Voice Grocery List App for iPhone and Android",
     "description": "Speak your groceries, share a shopping trip, and check items off together. Learn how Blurts groups products, carries unfinished items forward, and handles new invites.",
     "feature": "Shared grocery list",
     "navTitle": "Shared grocery list",
@@ -1646,7 +1646,7 @@
     "publish": true,
     "verifiedAt": "2026-12-05",
     "publishedAt": "2026-12-06",
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-15",
     "sections": [
       {
         "heading": "One shopping trip, one list you can both use",
@@ -1791,6 +1791,10 @@
           }
         ]
       }
+    ],
+    "related": [
+      "how-to-create-a-grocery-list-by-voice",
+      "shared-grocery-list-iphone-android"
     ]
   }
 ]

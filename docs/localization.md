@@ -1,12 +1,12 @@
 # Website localization and editorial expansion
 
-Initially prepared December 6, 2026, on `codex/site-localization`, based on `bd8e347`. Updated December 12 on `codex/ai-attention-articles`, based on `f93806b` (the merged localization rollout). The existing static HTML architecture and GitHub Pages hosting are retained.
+Initially prepared December 6, 2026. The December 15 grocery collection builds on the merged December 12 library at `8560b08`. The existing static HTML architecture and GitHub Pages hosting are retained.
 
 ## Scope
 
-English plus Spanish (`es`), German (`de`), Korean (`ko`), Japanese (`ja`), Russian (`ru`), French (`fr`), and Brazilian Portuguese (`pt-BR`). Each of the 58 English pages has an equivalent localized route: 464 HTML pages, including 24 non-indexable OAuth/payment utility pages. The sitemap contains the remaining 440 URLs.
+English plus Spanish (`es`), German (`de`), Korean (`ko`), Japanese (`ja`), Russian (`ru`), French (`fr`), and Brazilian Portuguese (`pt-BR`). The 78 pages in each language produce 624 HTML files. The sitemap covers 600 URLs and excludes 24 OAuth and payment utility pages.
 
-The blog contains 47 English articles, each available in all eight languages:
+The blog contains 67 articles in each language.
 
 - Seven Blurts competitor comparisons.
 - Fifteen feature/account guides, including the new shared grocery list guide.
@@ -14,6 +14,7 @@ The blog contains 47 English articles, each available in all eight languages:
 - Five independent alternatives guides: Apple Notes, Google Keep, Todoist, Microsoft To Do, and Things 3.
 - Ten articles on everyday attention, memory, task selection, creativity, and sleep timing.
 - Three articles on staying focused around AI and notifications.
+- Twenty [illustrated grocery guides](grocery-guides.md) linked to the shared grocery list feature.
 
 The alternatives guides compare three or four close substitutes, explain tradeoffs, disclose Blurts authorship, and do not insert an unrelated Blurts recommendation. No similarity percentages or comparative performance measurements are invented. The research articles distinguish laboratory findings from everyday applications and retain sample sizes and study limitations. See `alternatives-research.md` and `brain-research.md` for sources and review notes.
 
@@ -23,7 +24,7 @@ Insights and task breakdown remain unpublished, as requested. Shared grocery beh
 
 Use Python 3.9 or newer; all build and validation scripts use the standard library.
 
-1. Edit English content. Generated articles live in `content/seo/{comparisons,features,alternatives,brain,focus}.json`; legacy prose is edited in its HTML source, while the seven legacy guides’ diagrams live in `content/seo/legacy-visuals.json`.
+1. Edit English content. Generated articles live in `content/seo/{comparisons,features,alternatives,brain,focus,groceries}.json`. Edit legacy prose in its HTML source and the seven legacy guides’ diagrams in `content/seo/legacy-visuals.json`.
 2. Run `python3 scripts/build-content.py` to regenerate English article and index pages.
 3. Run `python3 scripts/localize.py extract` to update the translation source catalog.
 4. Translate every new or changed unit in each of the seven `content/i18n/<language>.json` catalogs. Preserve all inline tags, attributes, links, and runtime placeholders. A unit ID is derived from its normalized English text. Unused old IDs may remain safely until a deliberate cleanup.
