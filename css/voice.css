@@ -1,0 +1,75 @@
+/* Voice practice sheets keep the same light paper in both themes. */
+.voice-peach{--sheet:#ffdfbf;--edge:#ea7641}
+.voice-blue{--sheet:#d9e7fa;--edge:#5687c1}
+.voice-lilac{--sheet:#e7dff9;--edge:#9376c2}
+.voice-lime{--sheet:#e1edc3;--edge:#719452}
+.voice-index{scroll-margin-top:22px;padding-top:30px}
+.voice-banner,.voice-figure{position:relative;isolation:isolate;border-radius:20px;color:#253348;overflow-wrap:anywhere}
+.voice-banner{background:#ffdeb8;display:grid;grid-template-columns:1.5fr 1fr;align-items:center;padding:36px;gap:30px}
+.voice-banner h2{margin:0;max-width:24ch;font:650 clamp(1.7rem,3.6vw,2.6rem)/1.1 var(--wide)}
+.voice-banner p{max-width:50ch;line-height:1.55;margin:14px 0 18px}
+.voice-banner a{color:inherit;font-weight:650}
+.voice-banner-art{display:flex;align-items:center}
+.voice-banner-art>svg{width:37%;height:auto}
+.voice-banner-art .voice-wave{width:31%;color:#ab492e}
+.voice-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 42px;margin:32px 0 15px}
+.voice-section h3{display:flex;align-items:center;gap:14px;font-size:1.4rem;margin:0 0 16px}
+.voice-section h3 svg{width:58px;height:auto;flex:none;background:var(--sheet);border-radius:18px;padding:5px}
+.voice-section ul{margin:0;padding:0;list-style:none}
+.voice-section li{border-top:1px solid var(--hair)}
+.voice-section a{display:block;text-decoration:none;color:var(--ink);padding:13px 2px;font-size:1rem;font-weight:530;line-height:1.5;overflow-wrap:anywhere}
+.voice-section a:is(:hover,:focus-visible){text-decoration:underline}
+.voice-figure{margin:30px 0 45px;background:var(--sheet);padding:30px 34px 32px}
+.voice-figure figcaption{color:inherit;font:650 clamp(1.3rem,3vw,1.74rem)/1.22 var(--wide);letter-spacing:-.02em;text-wrap:balance}
+.voice-prompt{display:grid;grid-template-columns:1fr 24%;gap:12px 23px;align-items:center;background-image:radial-gradient(#25334816 1px,transparent 1.2px);background-size:12px 12px}
+.voice-prompt figcaption{grid-column:1;grid-row:1}
+.voice-prompt .voice-wave{grid-row:1;grid-column:2;justify-self:center;color:#253348;width:78%;height:auto}
+.voice-sketch{grid-row:2;grid-column:2;align-self:center}
+.voice-sketch svg{display:block;width:100%;max-width:156px;height:auto;margin:auto}
+.voice-bubble{position:relative;padding:22px 25px;background:#fffdf6;border:2px solid #253348;border-radius:22px 22px 22px 6px;box-shadow:0 5px 0 #253348}
+.article-body .voice-bubble p{margin:0;font-size:clamp(1.12rem,2vw,1.32rem);font-weight:540;line-height:1.46;letter-spacing:-.01em}
+.voice-practice{border-top:7px solid var(--edge)}
+.voice-practice ul{margin:20px 0 0;padding:0;list-style:none;background:#fffdf6;border-radius:12px;box-shadow:0 5px #25334818}
+.article-body .voice-practice li{margin:0}
+.voice-practice li+li{border-top:1px dashed #adb2b7}
+.voice-practice label{display:grid;align-items:center;grid-template-columns:36px 1fr 26px;padding:12px 20px;gap:16px;font-size:1.06rem;line-height:1.45;cursor:pointer}
+.voice-practice svg{width:36px;height:auto;color:#253348;grid-row:1;grid-column:1}
+.voice-practice span{grid-row:1;grid-column:2}
+.voice-practice input{grid-column:3;grid-row:1;margin:0;width:23px;height:23px;accent-color:#215a45;cursor:pointer}
+.voice-practice label:has(input:checked){background:#cee8cc70}
+.voice-practice input:checked~span{text-decoration:line-through}
+.voice-practice label:focus-within{outline:2px solid #253348;outline-offset:1px}
+.voice-more{display:flex;gap:14px 25px;flex-wrap:wrap;padding:22px 0;margin:34px 0 0;border-block:1px solid var(--hair);line-height:1.45}
+.voice-more a{font-size:1rem;font-weight:600}
+.voice-page .article-head h1{max-width:24ch}
+.voice-page .article-body .voice-intro{font-size:1.18rem}
+@media(max-width:740px){
+ .voice-banner{display:flex;flex-direction:column-reverse;align-items:flex-start;padding:24px;gap:15px}
+ .voice-banner-art{width:min(100%,250px)}
+ .voice-groups{grid-template-columns:1fr;gap:28px}
+ .voice-figure{padding:22px 20px 25px}
+ .voice-prompt{grid-template-columns:1fr 88px;gap:15px}
+ .voice-sketch{grid-row:1;grid-column:2}
+ .voice-bubble{grid-row:2;grid-column:1/-1;padding:17px}
+ .voice-prompt .voice-wave{grid-column:1/-1;grid-row:3;width:95px;justify-self:start;margin-top:3px}
+ .voice-practice label{padding:13px 12px;gap:10px;grid-template-columns:28px 1fr 22px;font-size:1rem}
+ .voice-practice svg{width:28px}
+ .voice-practice input{width:21px;height:21px}
+}
+.app-trial{padding:22px clamp(16px,3vw,28px);margin:28px 0 38px;background:var(--surface);border:1px solid var(--hair);border-radius:16px;overflow-wrap:anywhere}
+.app-trial h3{margin:0 0 12px;font-size:1.5rem}
+.trial-head,.trial-row{display:grid;grid-template-columns:1.25fr repeat(3,minmax(0,1fr));align-items:center;gap:12px;line-height:1.35}
+.trial-head{padding-bottom:10px;font-size:.92rem;color:var(--muted);text-align:center}
+.trial-head span:first-child{grid-column:2}
+.trial-row{padding:14px 0;border-top:1px solid var(--hair)}
+.trial-row label{display:block;text-align:center;min-width:0}
+.trial-row label span{display:none}
+.trial-row input{box-sizing:border-box;width:100%;max-width:86px;height:44px;border:1px solid var(--muted);border-radius:8px;font:inherit;text-align:center;color:var(--ink);background:var(--paper)}
+.trial-row input:invalid{outline:2px solid var(--orange-text)}
+.article-body .app-trial p:last-child{margin:8px 0 0;color:var(--muted);font-size:.95rem}
+@media(max-width:660px){
+ .trial-head{display:none}
+ .trial-row{grid-template-columns:minmax(0,1fr)}
+ .trial-row label{display:grid;grid-template-columns:minmax(0,1fr) 70px;gap:14px;text-align:left;align-items:center}
+ .trial-row label span{display:block;font-size:1rem}
+}

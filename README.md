@@ -12,7 +12,7 @@ Open `http://127.0.0.1:8934/`. Use the language menu to read the equivalent page
 
 ## Content and localization
 
-- `content/seo/` holds the English comparison, feature, alternatives, brain, focus and [grocery guide](docs/grocery-guides.md) sources.
+- `content/seo/` holds the English comparison, feature, alternatives, brain, focus, [grocery](docs/grocery-guides.md) and [voice capture](docs/voice-capture-guides.md) sources.
 - `content/i18n/`: source catalog, seven translation catalogs, page manifest, and pending release review.
 - `scripts/build-content.py`: English article/index builder and shared navigation updates.
 - `scripts/localize.py`: translation extraction and static locale-page generation.

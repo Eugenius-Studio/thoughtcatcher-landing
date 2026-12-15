@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es" data-generated="blurts-content">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cómo añadir tareas por voz a Google Tasks con Gemini en Android | Blurts</title>
+<meta name="description" content="Pídele una tarea a Gemini, comprueba que aparezca en tu cuenta de Google y averigua qué revisar si el recordatorio llega a otra aplicación.">
+<link rel="canonical" href="https://blurts.app/es/blog/add-google-tasks-by-voice-android-gemini.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Blurts">
+<meta property="og:title" content="Cómo añadir tareas por voz a Google Tasks con Gemini en Android | Blurts">
+<meta property="og:description" content="Pídele una tarea a Gemini, comprueba que aparezca en tu cuenta de Google y averigua qué revisar si el recordatorio llega a otra aplicación.">
+<meta property="og:url" content="https://blurts.app/es/blog/add-google-tasks-by-voice-android-gemini.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Cómo añadir tareas por voz a Google Tasks con Gemini en Android | Blurts">
+<meta name="twitter:description" content="Pídele una tarea a Gemini, comprueba que aparezca en tu cuenta de Google y averigua qué revisar si el recordatorio llega a otra aplicación.">
+<link rel="icon" type="image/svg+xml" href="/assets/blurts-mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&amp;family=Instrument+Sans:ital,wght@0,400..700;1,400..700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/tokens.css">
+<link rel="stylesheet" href="/css/content.css?v=daaee5ce32">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9QP1NHP4F2">
+</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-9QP1NHP4F2');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Cómo añadir tareas por voz a Google Tasks con Gemini en Android", "description": "Pídele una tarea a Gemini, comprueba que aparezca en tu cuenta de Google y averigua qué revisar si el recordatorio llega a otra aplicación.", "datePublished": "2026-12-15T12:00:00-05:00", "dateModified": "2026-12-15T12:00:00-05:00", "mainEntityOfPage": "https://blurts.app/es/blog/add-google-tasks-by-voice-android-gemini.html", "author": {"@type": "Organization", "name": "Equipo de Blurts", "url": "https://blurts.app/es/"}, "publisher": {"@type": "Organization", "name": "Blurts", "url": "https://blurts.app/es/"}, "inLanguage": "es", "articleSection": "Guías de captura por voz", "citation": ["https://www.reddit.com/r/GoogleTasks/comments/1r8r35s/android_gemini_app_lost_integration_with_google/", "https://support.google.com/gemini/answer/14554984?co=GENIE.Platform%3DAndroid&hl=en", "https://support.google.com/gemini/answer/15230285?co=GENIE.Platform%3DAndroid&hl=en"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://blurts.app/es/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://blurts.app/es/blog/"}, {"@type": "ListItem", "position": 3, "name": "Cómo añadir tareas por voz a Google Tasks con Gemini en Android", "item": "https://blurts.app/es/blog/add-google-tasks-by-voice-android-gemini.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Puedo hacerlo desde un chat de Gemini en Mensajes de Google?", "acceptedAnswer": {"@type": "Answer", "text": "Según Google, las aplicaciones de tareas y recordatorios conectadas no están disponibles allí. Haz la prueba en la propia aplicación de Gemini."}}]}</script>
+<link rel="stylesheet" href="/css/voice.css?v=b2dba6cae6">
+<!-- i18n-head:start --><link rel="alternate" hreflang="en" href="https://blurts.app/blog/add-google-tasks-by-voice-android-gemini.html"><link rel="alternate" hreflang="es" href="https://blurts.app/es/blog/add-google-tasks-by-voice-android-gemini.html"><link rel="alternate" hreflang="de" href="https://blurts.app/de/blog/add-google-tasks-by-voice-android-gemini.html"><link rel="alternate" hreflang="ko" href="https://blurts.app/ko/blog/add-google-tasks-by-voice-android-gemini.html"><link rel="alternate" hreflang="ja" href="https://blurts.app/ja/blog/add-google-tasks-by-voice-android-gemini.html"><link rel="alternate" hreflang="ru" href="https://blurts.app/ru/blog/add-google-tasks-by-voice-android-gemini.html"><link rel="alternate" hreflang="fr" href="https://blurts.app/fr/blog/add-google-tasks-by-voice-android-gemini.html"><link rel="alternate" hreflang="pt-BR" href="https://blurts.app/pt-BR/blog/add-google-tasks-by-voice-android-gemini.html"><link rel="alternate" hreflang="x-default" href="https://blurts.app/blog/add-google-tasks-by-voice-android-gemini.html"><meta property="og:locale" content="es_ES"><link rel="stylesheet" href="/css/i18n.css?v=84b7d42a3a"><script>window.BLURTS_LANGUAGE="es";window.BLURTS_STRINGS={"Get Blurts for {platform}": "Descarga Blurts para {platform}", "Also on {platform}.": "También en {platform}.", "Session ID: {id}": "ID de sesión: {id}", "Authorization Failed": "Error de autorización", "Something went wrong during authorization.": "Se produjo un error durante la autorización.", "Need help?": "¿Necesitas ayuda?", "Please close this page and try signing in to Blurts again.": "Cierra esta página e intenta iniciar sesión en Blurts de nuevo.", "Missing Authorization Code": "Falta el código de autorización", "We didn't receive an authorization code from Notion.": "No hemos recibido un código de autorización de Notion.", "What to do:": "Qué hacer:", "Close this page and try signing in to Blurts again. If the problem persists, please restart the Blurts app.": "Cierra esta página e intenta iniciar sesión en Blurts de nuevo. Si el problema persiste, reinicia la app de Blurts.", "Authorization Successful!": "¡Autorización completada!", "Opening Blurts app...": "Abriendo la app de Blurts...", "App didn't open?": "¿La app no se abrió?", "If the Blurts app didn't open automatically, please open it manually. You can close this page now.": "Si la app de Blurts no se abrió automáticamente, ábrela manualmente. Ya puedes cerrar esta página.", "Network error. Please try again or email us directly at support@blurts.app": "Error de red. Inténtalo de nuevo o escríbenos directamente a support@blurts.app", "Language": "Idioma", "Choose your language": "Elige tu idioma", "App screenshots are shown in their original language.": "Las capturas de pantalla de la app se muestran en su idioma original."};
+function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.keys(values||{}).forEach(function(k){text=text.split('{'+k+'}').join(values[k]);});return text;}
+</script><script defer src="/js/i18n.js?v=a052dee056"></script><!-- i18n-head:end --></head>
+<body class="editorial"><!-- i18n-bar:start --><div class="locale-bar"><details class="language-menu"><summary aria-label="Elige tu idioma"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg><span>Español</span><svg class="language-chevron" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="m3 4.5 3 3 3-3"/></svg></summary><div class="language-options" aria-label="Idioma"><a href="/blog/add-google-tasks-by-voice-android-gemini.html" lang="en" hreflang="en">English</a><a href="/es/blog/add-google-tasks-by-voice-android-gemini.html" lang="es" hreflang="es" aria-current="true">Español</a><a href="/de/blog/add-google-tasks-by-voice-android-gemini.html" lang="de" hreflang="de">Deutsch</a><a href="/ko/blog/add-google-tasks-by-voice-android-gemini.html" lang="ko" hreflang="ko">한국어</a><a href="/ja/blog/add-google-tasks-by-voice-android-gemini.html" lang="ja" hreflang="ja">日本語</a><a href="/ru/blog/add-google-tasks-by-voice-android-gemini.html" lang="ru" hreflang="ru">Русский</a><a href="/fr/blog/add-google-tasks-by-voice-android-gemini.html" lang="fr" hreflang="fr">Français</a><a href="/pt-BR/blog/add-google-tasks-by-voice-android-gemini.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></div></details></div><!-- i18n-bar:end -->
+<a class="site-skip" href="#main">Saltar al contenido</a>
+<header class="site-header">
+<nav class="site-nav" aria-label="Principal">
+<a class="site-brand" href="/es/" aria-label="Inicio de Blurts">
+<svg viewbox="0 0 48 48" aria-hidden="true">
+<g fill="var(--orange)">
+<rect x="4.5" y="14.5" width="5" height="19" rx="2.5"></rect>
+<rect x="11.5" y="8.5" width="5" height="31" rx="2.5"></rect>
+<rect x="18.5" y="16.5" width="5" height="15" rx="2.5"></rect>
+</g>
+<g fill="currentColor">
+<rect x="28" y="13.5" width="16" height="5" rx="1.1"></rect>
+<rect x="28" y="21.5" width="14" height="5" rx="1.1"></rect>
+<rect x="28" y="29.5" width="12" height="5" rx="1.1"></rect>
+</g>
+</svg>blurts</a>
+<div class="site-links">
+<a href="/es/features/">Funciones</a>
+<a href="/es/compare/">Comparar</a>
+<a href="/es/blog/">Blog</a>
+<details class="site-menu">
+<summary>Explorar<svg class="menu-caret" width="12" height="12" viewbox="0 0 12 12" aria-hidden="true" focusable="false">
+<path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</summary>
+<div class="menu-links"><a href="/es/use-cases/">Casos de uso</a> <a href="/es/features/#integrations">Integraciones</a> <a href="/es/blog/#voice">Guías de captura por voz</a> <a href="/es/blog/#groceries">Listas de la compra</a> <a href="/es/blog/#focus">Concentración y atención</a> <a href="/es/blog/#alternatives">Alternativas a otras apps</a> <a href="/es/blog/#brain">Cerebro y comportamiento</a> <a href="/es/blog/#guides">Guías prácticas</a> <a href="/es/#how">Cómo funciona</a> <a href="/es/#lang">Idiomas</a> <a href="/es/#price">Precios</a> <a href="/es/#qs">Preguntas</a></div>
+</details>
+</div>
+<a class="site-cta" href="/es/#start" onclick="gtag(&#x27;event&#x27;,&#x27;click&#x27;,{event_category:&#x27;Nav&#x27;,event_label:&#x27;Get Blurts&#x27;});">Descarga Blurts</a>
+</nav>
+</header>
+<main id="main" class="content-wrap voice-page">
+<div class="breadcrumbs"><a href="/es/">Inicio</a> / <a href="/es/blog/">Blog</a> / Guías de captura por voz</div>
+<article>
+<header class="article-head">
+<span class="eyebrow">Guías de captura por voz</span>
+<h1>Cómo añadir tareas por voz a Google Tasks con Gemini en Android</h1>
+<p class="intro">Pídele una tarea a Gemini, comprueba que aparezca en tu cuenta de Google y averigua qué revisar si el recordatorio llega a otra aplicación.</p>
+<div class="article-meta"><span>Por el equipo de Blurts</span> <time datetime="2026-12-15">15 de diciembre de 2026</time> <span>3 min de lectura</span></div>
+</header>
+<div class="article-layout">
+<div class="article-body">
+<p class="voice-intro">Puedes terminar una conversación sobre la devolución de un libro con una respuesta útil y la lista vacía. Pide a Gemini que guarde la acción en Google Tasks. Después abre la aplicación de tareas y busca el libro.</p>
+<section aria-labelledby="check-the-account-before-you-ask">
+<h2 id="check-the-account-before-you-ask">Comprueba la cuenta antes de hablar</h2>
+<p>Abre la aplicación de Gemini en el móvil y compara la cuenta con la que usas en Google Tasks. Las direcciones personal y de trabajo pueden parecerse mucho. Google exige conectar Google Workspace y tener activo el historial de actividad de Gemini para esta función. Revisa las opciones si te lo pide. Si prefieres mantener tus ajustes, puedes añadir la tarea directamente.</p>
+</section>
+<figure class="voice-figure voice-prompt voice-blue" aria-labelledby="add-google-tasks-by-voice-android-gemini-prompt">
+<figcaption id="add-google-tasks-by-voice-android-gemini-prompt">Prueba a decir esto</figcaption>
+<div class="voice-bubble">
+<p>Crea una tarea en Google Tasks para devolver el libro a la biblioteca mañana a las cuatro de la tarde.</p>
+</div>
+<div class="voice-sketch">
+<svg viewbox="0 0 120 112" aria-hidden="true" focusable="false" stroke="#253348" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="60" cy="99" rx="39" ry="6" fill="#253348" opacity=".11" stroke="none"></ellipse>
+<g transform="rotate(-6 60 55)">
+<path d="M20 26L86 10 101 80 35 99Q23 99 23 87Z" fill="#459768" stroke-width="2.8"></path>
+<path d="M30 82 96 67 99 84 35 99Q21 95 30 82Z" fill="#FFF8EB" stroke-width="2.8"></path>
+<path d="M20 26L82 10 96 68 30 84Q21 86 23 92Z" fill="#94C6E2" stroke-width="2.8"></path>
+<path d="M33 35 73 25 77 44 37 53Z" fill="#FFF8EB" stroke-width="2.8"></path>
+<path d="M41 90 85 79" fill="none" stroke-width="2.8"></path>
+</g>
+</svg>
+</div>
+<svg class="voice-wave" viewbox="0 0 136 38" aria-hidden="true" focusable="false" fill="currentColor">
+<rect x="0" y="16.0" width="3.6" height="6" rx="1.8"></rect>
+<rect x="6" y="12.5" width="3.6" height="13" rx="1.8"></rect>
+<rect x="12" y="15.0" width="3.6" height="8" rx="1.8"></rect>
+<rect x="18" y="9.5" width="3.6" height="19" rx="1.8"></rect>
+<rect x="24" y="3.5" width="3.6" height="31" rx="1.8"></rect>
+<rect x="30" y="12.0" width="3.6" height="14" rx="1.8"></rect>
+<rect x="36" y="14.0" width="3.6" height="10" rx="1.8"></rect>
+<rect x="42" y="6.5" width="3.6" height="25" rx="1.8"></rect>
+<rect x="48" y="10.5" width="3.6" height="17" rx="1.8"></rect>
+<rect x="54" y="15.0" width="3.6" height="8" rx="1.8"></rect>
+<rect x="60" y="16.5" width="3.6" height="5" rx="1.8"></rect>
+<rect x="66" y="13.0" width="3.6" height="12" rx="1.8"></rect>
+<rect x="72" y="9.0" width="3.6" height="20" rx="1.8"></rect>
+<rect x="78" y="1.5" width="3.6" height="35" rx="1.8"></rect>
+<rect x="84" y="8.0" width="3.6" height="22" rx="1.8"></rect>
+<rect x="90" y="12.0" width="3.6" height="14" rx="1.8"></rect>
+<rect x="96" y="15.0" width="3.6" height="8" rx="1.8"></rect>
+<rect x="102" y="14.5" width="3.6" height="9" rx="1.8"></rect>
+<rect x="108" y="8.0" width="3.6" height="22" rx="1.8"></rect>
+<rect x="114" y="11.5" width="3.6" height="15" rx="1.8"></rect>
+<rect x="120" y="15.5" width="3.6" height="7" rx="1.8"></rect>
+<rect x="126" y="13.0" width="3.6" height="12" rx="1.8"></rect>
+<rect x="132" y="16.5" width="3.6" height="5" rx="1.8"></rect>
+</svg>
+</figure>
+<section aria-labelledby="compare-the-spoken-request-with-the-saved-entry">
+<h2 id="compare-the-spoken-request-with-the-saved-entry">Compara lo que dijiste con lo que se guardó</h2>
+<p>Toca el micrófono de Gemini y di el ejemplo. Abre la misma cuenta en Google Tasks y comprueba la acción, la fecha y la hora. Si sueles hacer estas peticiones desde el móvil, prueba allí aunque haya funcionado en el navegador del ordenador.</p>
+</section>
+<figure class="voice-figure voice-practice voice-blue" aria-labelledby="add-google-tasks-by-voice-android-gemini-practice">
+<figcaption id="add-google-tasks-by-voice-android-gemini-practice">Tres detalles que revisar en Google Tasks</figcaption>
+<ul>
+<li>
+<label>
+<input type="checkbox">
+<svg class="visual-icon" viewbox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M8 4h12l5 5v19H8V4ZM20 4v6h5M12 15h9M12 20h7"></path>
+</svg>
+<span>Devolver el libro a la biblioteca</span>
+</label>
+</li>
+<li>
+<label>
+<input type="checkbox">
+<svg class="visual-icon" viewbox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="16" cy="16" r="11"></circle>
+<path d="M16 9v8l5 3"></path>
+</svg>
+<span>La fecha de mañana</span>
+</label>
+</li>
+<li>
+<label>
+<input type="checkbox">
+<svg class="visual-icon" viewbox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M8 18h16l-2-4V11a6 6 0 0 0-12 0v3l-2 4ZM13 23a3 3 0 0 0 6 0"></path>
+</svg>
+<span>Las cuatro de la tarde</span>
+</label>
+</li>
+</ul>
+</figure>
+<section aria-labelledby="when-another-app-gets-the-reminder">
+<h2 id="when-another-app-gets-the-reminder">Cuando el recordatorio llega a otra aplicación</h2>
+<p>Si hay varias aplicaciones de recordatorios conectadas, Gemini puede usar la última que utilizó. Escribe @ en el campo de texto y elige Google Tasks para especificar el destino. Antes de repetir la petición, comprueba si ya existe la tarea.</p>
+<p>Si la tarea está bien pero el teléfono no avisó, déjala tal cual y revisa las notificaciones por separado.</p>
+</section>
+<section class="faq" aria-labelledby="questions">
+<h2 id="questions">Preguntas frecuentes</h2>
+<h3>¿Puedo hacerlo desde un chat de Gemini en Mensajes de Google?</h3>
+<p>Según Google, las aplicaciones de tareas y recordatorios conectadas no están disponibles allí. Haz la prueba en la propia aplicación de Gemini.</p>
+</section>
+<section class="sources">
+<h2>Fuentes y lecturas adicionales</h2>
+<p>El hilo de Reddit recoge una experiencia personal. El ejemplo sirve para practicar. Las funciones y los menús pueden variar según el dispositivo y la versión.</p>
+<ul>
+<li>
+<a href="https://www.reddit.com/r/GoogleTasks/comments/1r8r35s/android_gemini_app_lost_integration_with_google/">Reddit · r/GoogleTasks</a>
+</li>
+<li>
+<a href="https://support.google.com/gemini/answer/14554984?co=GENIE.Platform%3DAndroid&amp;hl=en">Google · Gemini</a>
+</li>
+<li>
+<a href="https://support.google.com/gemini/answer/15230285?co=GENIE.Platform%3DAndroid&amp;hl=en">Google · Google Tasks</a>
+</li>
+</ul>
+</section>
+<div class="voice-more"><a href="/es/">Descubre Blurts, la app de tareas por voz</a> <a href="/es/blog/voice-to-tasks.html">Cómo funciona la captura por voz en Blurts</a> <a href="/es/blog/#voice">Ver todas las guías de voz</a></div>
+</div>
+<aside class="article-toc" aria-label="En esta página">
+<strong>En esta página</strong>
+<ol>
+<li><a href="#check-the-account-before-you-ask">Comprueba la cuenta antes de hablar</a></li>
+<li><a href="#compare-the-spoken-request-with-the-saved-entry">Compara lo que dijiste con lo que se guardó</a></li>
+<li><a href="#when-another-app-gets-the-reminder">Cuando el recordatorio llega a otra aplicación</a></li>
+<li><a href="#questions">Preguntas frecuentes</a></li>
+</ol>
+</aside>
+</div>
+</article>
+<section class="related">
+<h2>Sigue explorando</h2>
+<div class="card-grid">
+<article class="editorial-card">
+<span class="card-kicker">Guías de captura por voz</span>
+<h3><a href="/es/blog/dictated-task-date-in-title.html">Por qué «mañana» aparece en el título de la tarea y falta la fecha</a></h3>
+<p>Averigua dónde se perdió la fecha. Compara el teclado y el dictado, abre la tarea guardada y distingue el día de trabajo del plazo de entrega.</p>
+<a class="read-link" href="/es/blog/dictated-task-date-in-title.html" aria-label="Leer Por qué «mañana» aparece en el título de la tarea y falta la fecha">Lee la guía →</a>
+</article>
+<article class="editorial-card">
+<span class="card-kicker">Guías de captura por voz</span>
+<h3><a href="/es/blog/capture-tasks-by-voice-offline.html">Cómo capturar tareas por voz sin conexión y pasarlas luego a una lista</a></h3>
+<p>Prueba una grabadora local antes de perder cobertura, evita confusiones de fecha y lleva cada tarea o producto a su lista al recuperar la conexión.</p>
+<a class="read-link" href="/es/blog/capture-tasks-by-voice-offline.html" aria-label="Leer Cómo capturar tareas por voz sin conexión y pasarlas luego a una lista">Lee la guía →</a>
+</article>
+</div>
+</section>
+</main>
+<footer class="discovery-footer" aria-label="Explora Blurts">
+<div class="footer-columns">
+<div class="footer-column">
+<h2>Comparar</h2>
+<ul>
+<li><a href="/es/blog/blurts-vs-todoist.html">frente a Todoist</a></li>
+<li><a href="/es/blog/blurts-vs-ticktick.html">frente a TickTick</a></li>
+<li><a href="/es/blog/blurts-vs-apple-reminders.html">frente a Recordatorios de Apple</a></li>
+<li><a href="/es/blog/blurts-vs-google-tasks.html">frente a Google Tasks</a></li>
+<li><a href="/es/blog/blurts-vs-microsoft-to-do.html">frente a Microsoft To Do</a></li>
+<li><a href="/es/blog/blurts-vs-notion.html">frente a Notion</a></li>
+<li><a href="/es/blog/blurts-vs-otter.html">frente a Otter</a></li>
+</ul>
+</div>
+<div class="footer-column">
+<h2>Funciones</h2>
+<ul>
+<li><a href="/es/features/">Todas las funciones de Blurts</a></li>
+<li><a href="/es/blog/voice-to-tasks.html">Captura por voz</a></li>
+<li><a href="/es/blog/multilingual-task-capture.html">Captura multilingüe</a></li>
+<li><a href="/es/blog/live-transcription.html">Vista previa de transcripción en directo</a></li>
+<li><a href="/es/blog/natural-language-due-dates.html">Fechas y horas de vencimiento</a></li>
+<li><a href="/es/blog/automatic-task-organization.html">Organización de tareas</a></li>
+<li><a href="/es/blog/lens-task-filters.html">Filtros y orden de Lens</a></li>
+<li><a href="/es/blog/edit-complete-tasks.html">Editar y completar tareas</a></li>
+<li><a href="/es/blog/sign-in-with-apple.html">Inicio de sesión con Apple</a></li>
+</ul>
+</div>
+<div class="footer-column">
+<h2>Integraciones</h2>
+<ul>
+<li><a href="/es/blog/notion-integration.html">Integración con Notion</a></li>
+<li><a href="/es/blog/google-tasks-integration.html">Integración con Google Tasks</a></li>
+<li><a href="/es/blog/microsoft-planner-integration.html">Integración con Microsoft Planner</a></li>
+</ul>
+</div>
+<div class="footer-column">
+<h2>Casos de uso y guías</h2>
+<ul>
+<li><a href="/es/use-cases/">Encuentra tu forma de trabajar</a></li>
+<li><a href="/es/blog/#focus">Concentración y atención</a></li>
+<li><a href="/es/blog/#alternatives">Alternativas a otras apps</a></li>
+<li><a href="/es/blog/#brain">Cerebro y comportamiento</a></li>
+<li><a href="/es/blog/how-to-break-down-tasks-adhd-executive-dysfunction.html">Divide una tarea abrumadora</a></li>
+<li><a href="/es/blog/how-to-build-a-neurodivergent-friendly-productivity-system.html">Crea un sistema de tareas que funcione</a></li>
+<li><a href="/es/blog/how-to-capture-tasks-before-you-forget-them.html">Captura antes de que se te olvide</a></li>
+<li><a href="/es/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html">Termina el último paso</a></li>
+<li><a href="/es/blog/how-to-stay-focused-on-tasks-neurodivergent.html">Vuelve a concentrarte en una tarea</a></li>
+</ul>
+</div>
+</div>
+<div class="footer-base"><span>© 2026 Blurts · Dilo como te salga. Recíbelo ordenado.</span> <span> <a href="/es/privacy.html">Privacidad</a> · <a href="mailto:support@blurts.app">Soporte</a> </span></div>
+</footer>
+</body>
+</html>
