@@ -47,6 +47,7 @@ if '--catalogs' in sys.argv:
 
 paths=json.loads((L.DATA/'pages.json').read_text())
 all_pages={}
+article_citations={}
 for lang in L.LANGUAGES:
     for path in paths:
         route=L.localized(path,lang)
@@ -75,8 +76,46 @@ for lang in L.LANGUAGES:
                 try: schema=json.loads(n.inner())
                 except ValueError: errors.append(f'{route}: invalid structured data'); continue
                 if schema.get('inLanguage') and schema['inLanguage']!=lang: errors.append(f'{route}: wrong schema language')
+                if schema.get('@type')=='BlogPosting': article_citations[route]=schema.get('citation')
         if 'YOUR_SCRIPT_ID' in raw: errors.append(f'{route}: account deletion endpoint is a placeholder')
 
+def check_voice_guides():
+    """Keep the localized exercises, references and collection in sync."""
+    groups=json.loads((L.ROOT/'content/seo/voice.json').read_text())
+    posts=[post for group in groups for post in group['posts']]
+    for lang in L.LANGUAGES:
+        index=L.localized('/blog/',lang)
+        if index not in all_pages:
+            errors.append(f'{index}: missing blog index')
+            continue
+        hub=next((n for n in all_pages[index][1] if n.attrs.get('id')=='voice'),None)
+        if hub is None:
+            errors.append(f'{index}: missing voice collection')
+            continue
+        links={n.attrs.get('href') for n in L.nodes(hub) if n.tag=='a'}
+        for post in posts:
+            route=L.localized('/blog/'+post['slug']+'.html',lang)
+            if route not in links or route not in all_pages:
+                errors.append(f'{index}: missing voice guide or link to {route}')
+                continue
+            ns=all_pages[route][1]
+            article=next((n for n in ns if n.tag=='article'),None)
+            if article is None:
+                errors.append(f'{route}: missing article')
+                continue
+            nodes=list(L.nodes(article))
+            inputs=Counter(n.attrs.get('type') for n in nodes if n.tag=='input')
+            if inputs['checkbox']!=len(post['checklist']['lines']) or inputs['number']!=3*len(post.get('trialApps',[])):
+                errors.append(f'{route}: incomplete checklist or comparison worksheet')
+            sources=[s['url'] for s in post['sources']]
+            anchors={n.attrs.get('href') for n in nodes if n.tag=='a'}
+            expected={*sources,index+'#voice',L.localized('/',lang),L.localized('/blog/'+post['guide']+'.html',lang)}
+            if expected-anchors:
+                errors.append(f'{route}: missing article links {sorted(expected-anchors)}')
+            if article_citations.get(route)!=sources:
+                errors.append(f'{route}: missing or incorrect article citations')
+
+check_voice_guides()
 checked=0
 for route,(tree,ns) in all_pages.items():
     for n in ns:

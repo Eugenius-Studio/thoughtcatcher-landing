@@ -12,6 +12,7 @@ from pathlib import Path
 import xml.etree.ElementTree as ET
 from editorial_visuals import graphic
 from grocery_visuals import art, market_figure
+from voice_visuals import voice_collection, voice_figure, app_trial
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'content/seo'
@@ -38,7 +39,16 @@ for group in grocery_groups:
     for p in group['posts']:
         p['category'] = 'Grocery lists'
         p['palette'] = group['palette']
-articles = comparisons + features + alternatives + brain + focus + groceries
+voice_groups = load('voice.json')
+voices = []
+for group in voice_groups:
+    for p in group['posts']:
+        p['category'] = 'Voice capture guides'
+        p['tone'] = group['tone']
+        p['sourceNote'] = 'The Reddit discussion illustrates one person’s experience. The example above is a practice exercise. Features and menus can vary by device and app version.'
+        voices.append(p)
+VOICE_STYLE = '/css/voice.css?v=' + hashlib.sha256((ROOT/'css/voice.css').read_bytes()).hexdigest()[:10]
+articles = comparisons + features + alternatives + brain + focus + groceries + voices
 GROCERY_HUB = 'shared-grocery-list'
 GROCERY_DATE = '2026-12-15'
 GROCERY_STYLE = '/css/groceries.css?v=' + hashlib.sha256((ROOT/'css/groceries.css').read_bytes()).hexdigest()[:10]
@@ -73,7 +83,7 @@ LOGO = '<svg viewBox="0 0 48 48" aria-hidden="true"><g fill="var(--orange)"><rec
 
 def header(current=''):
     links = ''.join(f'<a href="{url}"' + (' aria-current="page"' if current == url else '') + f'>{label}</a>' for url, label in [('/features/', 'Features'), ('/compare/', 'Compare'), ('/blog/', 'Blog')])
-    return '<header class="site-header"><nav class="site-nav" aria-label="Primary"><a class="site-brand" href="/" aria-label="Blurts home">' + LOGO + 'blurts</a><div class="site-links">' + links + '<details class="site-menu"><summary>Explore<svg class="menu-caret" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="menu-links"><a href="/use-cases/">Use cases</a><a href="/features/#integrations">Integrations</a><a href="/blog/#groceries">Grocery lists</a><a href="/blog/#focus">Focus &amp; attention</a><a href="/blog/#alternatives">App alternatives</a><a href="/blog/#brain">Brain &amp; behavior</a><a href="/blog/#guides">Practical guides</a><a href="/#how">How it works</a><a href="/#lang">Languages</a><a href="/#price">Pricing</a><a href="/#qs">Questions</a></div></details></div><a class="site-cta" href="/#start" onclick="gtag(\'event\',\'click\',{event_category:\'Nav\',event_label:\'Get Blurts\'});">Get Blurts</a></nav></header>'
+    return '<header class="site-header"><nav class="site-nav" aria-label="Primary"><a class="site-brand" href="/" aria-label="Blurts home">' + LOGO + 'blurts</a><div class="site-links">' + links + '<details class="site-menu"><summary>Explore<svg class="menu-caret" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="menu-links"><a href="/use-cases/">Use cases</a><a href="/features/#integrations">Integrations</a><a href="/blog/#voice">Voice capture guides</a><a href="/blog/#groceries">Grocery lists</a><a href="/blog/#focus">Focus &amp; attention</a><a href="/blog/#alternatives">App alternatives</a><a href="/blog/#brain">Brain &amp; behavior</a><a href="/blog/#guides">Practical guides</a><a href="/#how">How it works</a><a href="/#lang">Languages</a><a href="/#price">Pricing</a><a href="/#qs">Questions</a></div></details></div><a class="site-cta" href="/#start" onclick="gtag(\'event\',\'click\',{event_category:\'Nav\',event_label:\'Get Blurts\'});">Get Blurts</a></nav></header>'
 
 def integration(p):
     return any(t in p['slug'] for t in ('notion', 'google-tasks', 'microsoft-planner'))
@@ -152,7 +162,7 @@ def grocery_index():
 def collection(path, title, desc, eyebrow, body, items):
     structured = schema({'@context':'https://schema.org','@type':'CollectionPage','name':title,'description':desc,'url':ORIGIN+path,'mainEntity':{'@type':'ItemList','itemListElement':[{'@type':'ListItem','position':i+1,'name':p['title'],'url':ORIGIN+href(p)} for i,p in enumerate(items)]}})
     if path == '/blog/':
-        structured += f'<link rel="stylesheet" href="{GROCERY_STYLE}">'
+        structured += f'<link rel="stylesheet" href="{GROCERY_STYLE}"><link rel="stylesheet" href="{VOICE_STYLE}">'
     reviewed = GROCERY_DATE if path=='/blog/' else REVIEW_DATE
     output = head(title,desc,path,extra=structured) + f'<main id="main" class="content-wrap"><div class="library-hero"><span class="eyebrow">{E(eyebrow)}</span><h1>{E(title)}</h1><p class="intro">{E(desc)}</p><div class="library-meta"><span>From the Blurts team</span><span>Reviewed {date_label(reviewed)}</span></div></div>' + body + '</main>' + footer() + '</body></html>'
     write(path,output)
@@ -186,14 +196,20 @@ def article(p):
     if p.get('visuals'):
         version = hashlib.sha256((ROOT/'css/article-visuals.css').read_bytes()).hexdigest()[:10]
         visual_css = f'<link rel="stylesheet" href="/css/article-visuals.css?v={version}">'
+    if p.get('voiceExample'):
+        visual_css += f'<link rel="stylesheet" href="{VOICE_STYLE}">'
+        structured[0]['citation'] = [s['url'] for s in p['sources']]
     if p in groceries or p['slug']==GROCERY_HUB:
         visual_css += f'<link rel="stylesheet" href="{GROCERY_STYLE}">'
     output = head(p.get('seoTitle',p['title']),p['description'],path,'article',''.join(map(schema,structured))+visual_css)
-    wrap = 'content-wrap market-guide-page' if p in groceries else 'content-wrap'
+    wrap = 'content-wrap'
+    if p in groceries: wrap += ' market-guide-page'
+    if p.get('voiceExample'): wrap += ' voice-page'
     output += '<main id="main" class="'+wrap+'"><div class="breadcrumbs"><a href="/">Home</a> / <a href="/blog/">Blog</a> / '+E(p['category'])+'</div>'
     output += '<article><header class="article-head"><span class="eyebrow">'+E(p['category'])+'</span><h1>'+E(p['title'])+'</h1><p class="intro">'+E(p['description'])+'</p><div class="article-meta"><span>By the Blurts team</span><time datetime="'+published+'">'+date_label(published)+'</time><span>'+str(max(3,round(wordcount/210)))+' min read</span></div></header><div class="article-layout"><div class="article-body">'
     if p.get('opening'):
-        output += '<p class="market-intro">'+md(p['opening'])+'</p>'
+        intro_class = 'voice-intro' if p.get('voiceExample') else 'market-intro'
+        output += f'<p class="{intro_class}">'+md(p['opening'])+'</p>'
     if p.get('notice'):
         output += '<aside class="availability-note">'+md(p['notice'])+'</aside>'
     if p.get('competitor'):
@@ -204,6 +220,8 @@ def article(p):
         if s.get('bullets'):
             output += '<ul>'+''.join('<li>'+md(t)+'</li>' for t in s['bullets'])+'</ul>'
         output += '</section>'
+        if p.get('voiceExample') and i < 2:
+            output += voice_figure(p, i)
         if p in groceries and i < 2:
             output += market_figure(p, slip=(i==1))
         for img in p.get('images',[]):
@@ -212,13 +230,20 @@ def article(p):
         for visual in p.get('visuals',[]):
             if visual['afterSection']==i:
                 output += graphic(visual)
+    if p.get('trialApps'):
+        output += app_trial(p['trialApps'])
     output += '<section class="faq" aria-labelledby="questions"><h2 id="questions">Common questions</h2>'+''.join('<h3>'+E(f['q'])+'</h3><p>'+md(f['a'])+'</p>' for f in faqs)+'</section>'
     if p.get('sources'):
         source_note=p.get('sourceNote','Reviewed '+date_label(updated)+'. Product plans and availability can change.')
         output += '<section class="sources"><h2>Sources & further reading</h2><p>'+md(source_note)+'</p><ul>'+''.join('<li><a href="'+E(s['url'])+'">'+E(s['label'])+'</a></li>' for s in p['sources'] if s['url'].startswith(('https://','/')))+'</ul></section>'
     if p.get('competitor'):
         output += '<p class="sources">Written by the Blurts team. Competitor details come from the official sources above; the examples are evaluation suggestions, not benchmark results.</p>'
-    if p in groceries:
+    if p.get('voiceExample'):
+        guide_link = ('<a href="/blog/shared-grocery-list.html">Read the shared grocery list guide</a>'
+                      if p['guide'] == GROCERY_HUB else '<a href="/blog/voice-to-tasks.html">How voice capture works in Blurts</a>')
+        output += ('<div class="voice-more"><a href="/">Explore the Blurts voice to-do list app</a>'
+                   +guide_link+'<a href="/blog/#voice">Browse all voice guides</a></div>')
+    elif p in groceries:
         output += ('<div class="market-next"><a href="/blog/shared-grocery-list.html">Read the shared grocery list guide</a>'
                    '<a href="/blog/#groceries">Browse all grocery articles</a></div>')
     elif p['slug']==GROCERY_HUB:
@@ -236,7 +261,7 @@ def article(p):
       'google-tasks-integration':['blurts-vs-google-tasks','natural-language-due-dates'],
       'microsoft-planner-integration':['blurts-vs-microsoft-to-do','edit-complete-tasks'],
       'lens-task-filters':['automatic-task-organization','natural-language-due-dates'],
-      'voice-to-tasks':['edit-complete-tasks','multilingual-task-capture'],
+      'voice-to-tasks':['multiple-tasks-one-voice-note','choose-a-voice-to-do-list-app'],
       'multilingual-task-capture':['voice-to-tasks','live-transcription'],
       'home-screen-widgets':['voice-to-tasks','daily-task-reminder'],
       'task-archive':['home-screen-widgets','lens-task-filters'],
@@ -314,14 +339,15 @@ def main():
     collection('/compare/','Choose the workflow you will use.','Seven detailed Blurts comparisons, with competitor strengths, practical trade-offs, and a way to test each choice in your own day.','Compare task capture',
       '<section class="index-section"><h2>Start with the app you already use.</h2><p class="section-intro">Voice capture is available in several of these products. The useful question is what happens to the task after you speak.</p>'+cards(comparisons)+'</section>',comparisons)
     collection('/blog/','Less to carry in your head.','Practical guides to capturing thoughts, choosing a task workflow, and getting more from Blurts.','The Blurts library',
-      '<div class="jump-links"><a href="#groceries">Grocery lists</a><a href="#focus">Focus &amp; attention</a><a href="#comparisons">Comparisons</a><a href="#alternatives">App alternatives</a><a href="#brain">Brain &amp; behavior</a><a href="#features">Feature guides</a><a href="#guides">Practical guides</a></div>'
+      '<div class="jump-links"><a href="#voice">Voice capture guides</a><a href="#groceries">Grocery lists</a><a href="#focus">Focus &amp; attention</a><a href="#comparisons">Comparisons</a><a href="#alternatives">App alternatives</a><a href="#brain">Brain &amp; behavior</a><a href="#features">Feature guides</a><a href="#guides">Practical guides</a></div>'
+      +voice_collection(voice_groups)
       +grocery_index()
       +section('focus','Stay with the work you chose.','Practical ways to use AI, control interruptions, and return to a task.',focus)
       +section('comparisons','Make an informed choice.','Honest comparisons of capture, planning, and the work of switching.',comparisons)
       +section('alternatives','Find a close replacement.','Alternatives chosen for the job you already do, with practical differences to check before switching.',alternatives)
       +section('brain','Understand the mind behind the list.','Plain-language explanations of attention, memory, motivation, and ideas, grounded in research and its limits.',brain)
       +section('features','Know what happens next.','Detailed walkthroughs of Blurts features and supported integrations.',features)
-      +section('guides','Make room for the next thing.','Ideas for capturing commitments and making tasks easier to return to.',GUIDES), groceries+[p for p in articles if p not in groceries]+GUIDES)
+      +section('guides','Make room for the next thing.','Ideas for capturing commitments and making tasks easier to return to.',GUIDES), voices+groceries+focus+comparisons+alternatives+brain+features+GUIDES)
     cases = [
       ('shopping-together','Remember it once. Shop together.','Speak groceries into a shared list, check items off during the trip, and invite your shoppers to the next one.',[p for p in features if p['slug']=='shared-grocery-list']),
       ('between-meetings','After a conversation, before the next one.','Capture your own follow-ups in a short recording. Review each action, date, and destination before treating the conversation as handled.',[p for p in features if 'voice' in p['slug'] or 'planner' in p['slug']][:3]),
@@ -354,7 +380,7 @@ def main():
     ET.indent(tree,space='  ')
     tree.write(ROOT/'sitemap.xml',encoding='utf-8',xml_declaration=True)
     (DATA/'generated-paths.json').write_text(json.dumps(['/','/blog/','/features/','/compare/','/use-cases/']+[href(p) for p in articles],indent=2)+'\n')
-    print(f'Built {len(comparisons)} comparisons, {len(features)} feature guides, {len(alternatives)} alternatives articles, {len(brain)} brain articles, {len(focus)} focus articles, {len(groceries)} grocery articles, and 4 indexes; updated {len(GUIDES)} existing guides.')
+    print(f'Built {len(comparisons)} comparisons, {len(features)} feature guides, {len(alternatives)} alternatives articles, {len(brain)} brain articles, {len(focus)} focus articles, {len(groceries)} grocery articles, {len(voices)} voice guides, and 4 indexes; updated {len(GUIDES)} existing guides.')
 
 if __name__=='__main__':
     main()
