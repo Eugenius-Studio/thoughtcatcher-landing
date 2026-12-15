@@ -99,49 +99,49 @@
     <loc>https://blurts.app/blog/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://blurts.app/es/blog/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://blurts.app/de/blog/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://blurts.app/ko/blog/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://blurts.app/ja/blog/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://blurts.app/ru/blog/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://blurts.app/fr/blog/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://blurts.app/pt-BR/blog/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://blurts.app/blog/why-completing-tasks-is-hard-for-neurodivergent-people.html</loc>
@@ -1343,35 +1343,35 @@
   </url>
   <url>
     <loc>https://blurts.app/blog/shared-grocery-list.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://blurts.app/es/blog/shared-grocery-list.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://blurts.app/de/blog/shared-grocery-list.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://blurts.app/ko/blog/shared-grocery-list.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://blurts.app/ja/blog/shared-grocery-list.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://blurts.app/ru/blog/shared-grocery-list.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://blurts.app/fr/blog/shared-grocery-list.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://blurts.app/pt-BR/blog/shared-grocery-list.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://blurts.app/blog/alternatives-to-apple-notes.html</loc>
@@ -1948,5 +1948,645 @@
   <url>
     <loc>https://blurts.app/pt-BR/blog/which-notifications-to-keep-on-while-working.html</loc>
     <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/blog/how-to-create-a-grocery-list-by-voice.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/es/blog/how-to-create-a-grocery-list-by-voice.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/de/blog/how-to-create-a-grocery-list-by-voice.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ko/blog/how-to-create-a-grocery-list-by-voice.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ja/blog/how-to-create-a-grocery-list-by-voice.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ru/blog/how-to-create-a-grocery-list-by-voice.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/fr/blog/how-to-create-a-grocery-list-by-voice.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/pt-BR/blog/how-to-create-a-grocery-list-by-voice.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/blog/best-shared-grocery-list-apps-for-couples.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/es/blog/best-shared-grocery-list-apps-for-couples.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/de/blog/best-shared-grocery-list-apps-for-couples.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ko/blog/best-shared-grocery-list-apps-for-couples.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ja/blog/best-shared-grocery-list-apps-for-couples.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ru/blog/best-shared-grocery-list-apps-for-couples.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/fr/blog/best-shared-grocery-list-apps-for-couples.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/pt-BR/blog/best-shared-grocery-list-apps-for-couples.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/blog/shared-grocery-list-iphone-android.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/es/blog/shared-grocery-list-iphone-android.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/de/blog/shared-grocery-list-iphone-android.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ko/blog/shared-grocery-list-iphone-android.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ja/blog/shared-grocery-list-iphone-android.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ru/blog/shared-grocery-list-iphone-android.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/fr/blog/shared-grocery-list-iphone-android.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/pt-BR/blog/shared-grocery-list-iphone-android.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/blog/move-family-grocery-list-out-of-text-messages.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/es/blog/move-family-grocery-list-out-of-text-messages.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/de/blog/move-family-grocery-list-out-of-text-messages.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ko/blog/move-family-grocery-list-out-of-text-messages.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ja/blog/move-family-grocery-list-out-of-text-messages.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ru/blog/move-family-grocery-list-out-of-text-messages.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/fr/blog/move-family-grocery-list-out-of-text-messages.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/pt-BR/blog/move-family-grocery-list-out-of-text-messages.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/blog/shared-grocery-list-not-updating.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/es/blog/shared-grocery-list-not-updating.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/de/blog/shared-grocery-list-not-updating.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ko/blog/shared-grocery-list-not-updating.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ja/blog/shared-grocery-list-not-updating.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ru/blog/shared-grocery-list-not-updating.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/fr/blog/shared-grocery-list-not-updating.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/pt-BR/blog/shared-grocery-list-not-updating.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/blog/weekly-grocery-list-from-meal-plan.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/es/blog/weekly-grocery-list-from-meal-plan.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/de/blog/weekly-grocery-list-from-meal-plan.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ko/blog/weekly-grocery-list-from-meal-plan.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ja/blog/weekly-grocery-list-from-meal-plan.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ru/blog/weekly-grocery-list-from-meal-plan.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/fr/blog/weekly-grocery-list-from-meal-plan.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/pt-BR/blog/weekly-grocery-list-from-meal-plan.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/blog/combine-recipe-ingredients-shopping-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/es/blog/combine-recipe-ingredients-shopping-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/de/blog/combine-recipe-ingredients-shopping-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ko/blog/combine-recipe-ingredients-shopping-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ja/blog/combine-recipe-ingredients-shopping-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ru/blog/combine-recipe-ingredients-shopping-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/fr/blog/combine-recipe-ingredients-shopping-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/pt-BR/blog/combine-recipe-ingredients-shopping-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/blog/pantry-inventory-before-grocery-shopping.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/es/blog/pantry-inventory-before-grocery-shopping.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/de/blog/pantry-inventory-before-grocery-shopping.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ko/blog/pantry-inventory-before-grocery-shopping.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ja/blog/pantry-inventory-before-grocery-shopping.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ru/blog/pantry-inventory-before-grocery-shopping.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/fr/blog/pantry-inventory-before-grocery-shopping.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/pt-BR/blog/pantry-inventory-before-grocery-shopping.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/blog/grocery-list-on-a-budget.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/es/blog/grocery-list-on-a-budget.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/de/blog/grocery-list-on-a-budget.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ko/blog/grocery-list-on-a-budget.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ja/blog/grocery-list-on-a-budget.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ru/blog/grocery-list-on-a-budget.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/fr/blog/grocery-list-on-a-budget.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/pt-BR/blog/grocery-list-on-a-budget.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/blog/reusable-master-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/es/blog/reusable-master-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/de/blog/reusable-master-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ko/blog/reusable-master-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ja/blog/reusable-master-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ru/blog/reusable-master-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/fr/blog/reusable-master-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/pt-BR/blog/reusable-master-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/blog/organize-grocery-list-by-aisle.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/es/blog/organize-grocery-list-by-aisle.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/de/blog/organize-grocery-list-by-aisle.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ko/blog/organize-grocery-list-by-aisle.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ja/blog/organize-grocery-list-by-aisle.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ru/blog/organize-grocery-list-by-aisle.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/fr/blog/organize-grocery-list-by-aisle.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/pt-BR/blog/organize-grocery-list-by-aisle.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/blog/split-grocery-shopping-between-two-stores.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/es/blog/split-grocery-shopping-between-two-stores.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/de/blog/split-grocery-shopping-between-two-stores.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ko/blog/split-grocery-shopping-between-two-stores.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ja/blog/split-grocery-shopping-between-two-stores.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ru/blog/split-grocery-shopping-between-two-stores.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/fr/blog/split-grocery-shopping-between-two-stores.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/pt-BR/blog/split-grocery-shopping-between-two-stores.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/blog/grocery-substitutions-when-out-of-stock.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/es/blog/grocery-substitutions-when-out-of-stock.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/de/blog/grocery-substitutions-when-out-of-stock.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ko/blog/grocery-substitutions-when-out-of-stock.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ja/blog/grocery-substitutions-when-out-of-stock.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ru/blog/grocery-substitutions-when-out-of-stock.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/fr/blog/grocery-substitutions-when-out-of-stock.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/pt-BR/blog/grocery-substitutions-when-out-of-stock.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/blog/avoid-duplicate-grocery-purchases.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/es/blog/avoid-duplicate-grocery-purchases.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/de/blog/avoid-duplicate-grocery-purchases.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ko/blog/avoid-duplicate-grocery-purchases.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ja/blog/avoid-duplicate-grocery-purchases.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ru/blog/avoid-duplicate-grocery-purchases.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/fr/blog/avoid-duplicate-grocery-purchases.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/pt-BR/blog/avoid-duplicate-grocery-purchases.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/blog/grocery-pickup-and-in-store-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/es/blog/grocery-pickup-and-in-store-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/de/blog/grocery-pickup-and-in-store-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ko/blog/grocery-pickup-and-in-store-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ja/blog/grocery-pickup-and-in-store-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ru/blog/grocery-pickup-and-in-store-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/fr/blog/grocery-pickup-and-in-store-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/pt-BR/blog/grocery-pickup-and-in-store-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/blog/roommate-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/es/blog/roommate-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/de/blog/roommate-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ko/blog/roommate-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ja/blog/roommate-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ru/blog/roommate-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/fr/blog/roommate-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/pt-BR/blog/roommate-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/blog/shared-vacation-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/es/blog/shared-vacation-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/de/blog/shared-vacation-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ko/blog/shared-vacation-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ja/blog/shared-vacation-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ru/blog/shared-vacation-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/fr/blog/shared-vacation-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/pt-BR/blog/shared-vacation-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/blog/shopping-for-someone-else-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/es/blog/shopping-for-someone-else-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/de/blog/shopping-for-someone-else-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ko/blog/shopping-for-someone-else-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ja/blog/shopping-for-someone-else-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ru/blog/shopping-for-someone-else-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/fr/blog/shopping-for-someone-else-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/pt-BR/blog/shopping-for-someone-else-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/blog/potluck-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/es/blog/potluck-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/de/blog/potluck-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ko/blog/potluck-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ja/blog/potluck-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ru/blog/potluck-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/fr/blog/potluck-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/pt-BR/blog/potluck-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/blog/first-apartment-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/es/blog/first-apartment-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/de/blog/first-apartment-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ko/blog/first-apartment-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ja/blog/first-apartment-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/ru/blog/first-apartment-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/fr/blog/first-apartment-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blurts.app/pt-BR/blog/first-apartment-grocery-list.html</loc>
+    <lastmod>2026-12-15</lastmod>
   </url>
 </urlset>

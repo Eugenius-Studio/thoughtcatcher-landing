@@ -1,0 +1,73 @@
+/* Illustrated grocery guides. The ink on the printed pieces stays dark in both themes. */
+.market-figure,.market-group,.market-guide {--market-ink:#253348;--tint:#ffdfbd;--accent:#e87746;--paper:#fffdf5}
+.palette-1{--tint:#d8e9dc;--accent:#6f9c79}
+.palette-2{--tint:#dce6f7;--accent:#829dd0}
+.palette-3{--tint:#f6dce0;--accent:#cd7676}
+.market-figure{position:relative;margin:32px 0 46px;padding:32px;border-radius:18px;overflow:hidden;color:var(--market-ink);background:var(--tint);isolation:isolate;overflow-wrap:anywhere}
+.market-figure:before,.market-guide:before{content:"";height:12px;position:absolute;inset:0 0 auto;background:repeating-linear-gradient(90deg,var(--accent) 0 16px,transparent 16px 32px);opacity:.62}
+.market-figure figcaption{font:650 clamp(1.35rem,2.5vw,1.75rem)/1.2 var(--wide);letter-spacing:-.025em;text-wrap:balance;margin:4px 0 22px;color:inherit}
+.article-body .market-figure ul{list-style:none;padding:0;margin:0}
+.article-body .market-figure li{margin:0}
+.market-art{display:block;flex:none;width:100%;height:auto;max-width:145px}
+.shop-basket ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.shop-basket li{font-size:1rem;line-height:1.4;font-weight:600;text-align:center;display:flex;flex-direction:column;align-items:center;gap:13px}
+.shop-basket span{display:block;max-width:100%}
+.shop-slip{background:linear-gradient(90deg,#ffffff0f 50%,#ffffff22 0) 0 0/32px 32px,linear-gradient(0deg,#ffffff0f 50%,#ffffff22 0) 0 0/32px 32px,var(--tint)}
+.shop-slip figcaption{max-width:82%}
+.shop-paper{position:relative;background:var(--paper);margin:0 13% 5px 0;padding:14px 26px 19px;box-shadow:0 9px 0 #25334814;z-index:1;clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}
+.shop-paper:before{content:"";position:absolute;right:0;bottom:0;left:0;height:8px;background:radial-gradient(circle at 50% 100%,var(--tint) 6px,transparent 6.5px) 0 0/18px 9px}
+.article-body .shop-paper li{display:flex;align-items:baseline;gap:13px;border-bottom:1px dashed #bfbab0;padding:13px 0;font-size:1.06rem;line-height:1.5}
+.shop-paper li:last-child{border-bottom:0}
+.shop-paper li:before{content:"";display:block;flex:0 0 8px;height:8px;background:var(--accent);border-radius:50%;align-self:flex-start;margin-top:.57em}
+.market-figure .shop-steps ol{counter-reset:step;margin:0;padding:0}
+.shop-steps li{counter-increment:step}
+.shop-steps li:before{content:counter(step);display:grid;place-items:center;flex-basis:1.65em;height:1.65em;font-weight:650;line-height:1;background:var(--tint);margin:0}
+.shop-message{background:transparent;padding:0;box-shadow:none;clip-path:none}
+.shop-message:before,.shop-message li:before,.shop-chart li:before{display:none}
+.article-body .shop-message li{padding:11px 18px;background:var(--paper);border-radius:20px 20px 20px 3px;border:0;width:fit-content;margin:8px 0}
+.article-body .shop-chart li{display:block;padding:10px 0;border:0}
+.shop-chart li:after{content:"";display:block;margin-top:6px;height:12px;border-radius:6px;background:linear-gradient(to right,var(--market-ink) var(--share),var(--tint) var(--share))}
+.shop-stamp{position:absolute;right:2%;top:43%;width:17%;z-index:2;transform:rotate(7deg);filter:drop-shadow(3px 4px 0 #25334820)}
+.market-index{padding-top:30px;scroll-margin-top:20px}
+.market-guide{position:relative;display:flex;gap:24px;justify-content:space-between;align-items:center;padding:36px 36px 28px;overflow:hidden;border-radius:18px;color:var(--market-ink);background:var(--tint)}
+.market-guide a,.market-guide h2,.market-guide p{color:inherit}
+.market-guide h2{margin:0 0 12px;max-width:23ch;font-size:clamp(1.65rem,4.1vw,2.6rem)}
+.market-guide p{font-size:1.05rem;margin:0 0 15px;line-height:1.5;max-width:51ch}
+.market-guide a{font-weight:650;text-underline-offset:5px}
+.market-pile{display:flex;align-items:flex-end;width:37%;flex:none;padding-right:2%}
+.market-pile svg{width:40%;margin-right:-9%;max-width:175px}
+.market-pile svg:nth-child(2){align-self:flex-start;margin-bottom:12%;z-index:1}
+.market-columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:38px}
+.market-group{padding:30px 0 12px}
+.market-group h3{display:flex;gap:14px;align-items:center;margin:0 0 10px;font-size:1.4rem}
+.market-group h3 .market-art{width:54px;background:var(--tint);padding:5px;border-radius:50%}
+.market-group ul{list-style:none;padding:0;margin:0}
+.market-group li{border-top:1px solid var(--hair)}
+.market-group a{display:block;padding:13px 2px;font-size:1rem;line-height:1.48;text-decoration:none;color:var(--ink);font-weight:530;overflow-wrap:anywhere}
+.market-group a:hover,.market-group a:focus-visible{text-decoration:underline}
+.market-next{display:flex;flex-wrap:wrap;gap:12px 20px;margin:32px 0 0;padding:22px 0;border-block:1px solid var(--hair)}
+.market-next a{font-size:1rem;font-weight:600}
+.market-intro{font-size:1.18rem}
+.market-guide-page .article-head h1{max-width:24ch}
+.market-guide-page .article-body p{line-height:1.65}
+@media(max-width:720px){
+.market-guide{flex-direction:column-reverse;align-items:flex-start;gap:12px;padding:24px}
+.market-pile{width:65%;max-width:220px}
+.market-columns{grid-template-columns:1fr}
+.market-group{padding:22px 0 0}
+.market-figure{padding:23px 20px 24px}
+.shop-slip figcaption{max-width:100%}
+.shop-paper{margin:0 0 5px;padding:8px 18px 20px}
+.shop-message{padding:0}
+.shop-stamp{display:none}
+.shop-basket ul{gap:12px}
+.shop-basket li{font-size:1rem}
+}
+@media(max-width:510px){
+.shop-basket ul{grid-template-columns:1fr;gap:0}
+.shop-basket li{flex-direction:row;gap:16px;text-align:left;padding:8px 0}
+.shop-basket li+li{border-top:1px solid #25334825}
+.shop-basket .market-art{width:29%;max-width:88px}
+.market-figure figcaption{margin-bottom:12px}
+.market-guide-page .article-toc ol{columns:1}
+}
