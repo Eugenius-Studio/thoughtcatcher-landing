@@ -20,11 +20,11 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&amp;family=Instrument+Sans:ital,wght@0,400..700;1,400..700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/tokens.css">
-<link rel="stylesheet" href="/css/content.css?v=daaee5ce32">
+<link rel="stylesheet" href="/css/content.css?v=5286313898">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-9QP1NHP4F2">
 </script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-9QP1NHP4F2');</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Convierte una descarga de ideas hablada en tareas con Blurts", "description": "Captura varias intenciones en una grabación breve y luego revisa tareas claras con detalles útiles en Blurts. Conoce el proceso y sus límites.", "datePublished": "2026-11-09T12:00:00-05:00", "dateModified": "2026-12-12T12:00:00-05:00", "mainEntityOfPage": "https://blurts.app/es/blog/voice-to-tasks.html", "author": {"@type": "Organization", "name": "Equipo de Blurts", "url": "https://blurts.app/es/"}, "publisher": {"@type": "Organization", "name": "Blurts", "url": "https://blurts.app/es/"}, "inLanguage": "es", "articleSection": "Guía de funciones"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Convierte una descarga de ideas hablada en tareas con Blurts", "description": "Captura varias intenciones en una grabación breve y luego revisa tareas claras con detalles útiles en Blurts. Conoce el proceso y sus límites.", "datePublished": "2026-11-09T12:00:00-05:00", "dateModified": "2026-12-15T12:00:00-05:00", "mainEntityOfPage": "https://blurts.app/es/blog/voice-to-tasks.html", "author": {"@type": "Organization", "name": "Equipo de Blurts", "url": "https://blurts.app/es/"}, "publisher": {"@type": "Organization", "name": "Blurts", "url": "https://blurts.app/es/"}, "inLanguage": "es", "articleSection": "Guía de funciones"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://blurts.app/es/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://blurts.app/es/blog/"}, {"@type": "ListItem", "position": 3, "name": "Convierte una descarga de ideas hablada en tareas con Blurts", "item": "https://blurts.app/es/blog/voice-to-tasks.html"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Una grabación crea solo una tarea?", "acceptedAnswer": {"@type": "Answer", "text": "No. El flujo de extracción puede crear varias tareas a partir de una sola grabación si lo que dices contiene varias acciones realizables."}}, {"@type": "Question", "name": "¿Puedo editar antes de guardar?", "acceptedAnswer": {"@type": "Answer", "text": "El flujo actual guarda las tareas extraídas antes de mostrar los resultados. Abre la lista y usa Edit después para corregirlas."}}, {"@type": "Question", "name": "¿La captura por voz funciona completamente sin conexión?", "acceptedAnswer": {"@type": "Answer", "text": "No. El audio se procesa en línea para producir tareas. Las tareas almacenadas previamente en caché pueden seguir visibles, pero eso es distinto de la extracción sin conexión."}}]}</script>
 <link rel="stylesheet" href="/css/article-visuals.css?v=d455ce8e04">
@@ -57,7 +57,7 @@ function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.key
 <path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
 </svg>
 </summary>
-<div class="menu-links"><a href="/es/use-cases/">Casos de uso</a> <a href="/es/features/#integrations">Integraciones</a> <a href="/es/blog/#focus">Concentración y atención</a> <a href="/es/blog/#alternatives">Alternativas a otras apps</a> <a href="/es/blog/#brain">Cerebro y comportamiento</a> <a href="/es/blog/#guides">Guías prácticas</a> <a href="/es/#how">Cómo funciona</a> <a href="/es/#lang">Idiomas</a> <a href="/es/#price">Precios</a> <a href="/es/#qs">Preguntas</a></div>
+<div class="menu-links"><a href="/es/blog/shared-grocery-list.html">Lista de la compra compartida</a> <a href="/es/use-cases/">Casos de uso</a> <a href="/es/features/#integrations">Integraciones</a> <a href="/es/blog/#focus">Concentración y atención</a> <a href="/es/blog/#alternatives">Alternativas a otras apps</a> <a href="/es/blog/#brain">Cerebro y comportamiento</a> <a href="/es/blog/#guides">Guías prácticas</a> <a href="/es/#how">Cómo funciona</a> <a href="/es/#lang">Idiomas</a> <a href="/es/#price">Precios</a> <a href="/es/#qs">Preguntas</a></div>
 </details>
 </div>
 <a class="site-cta" href="/es/#start" onclick="gtag(&#x27;event&#x27;,&#x27;click&#x27;,{event_category:&#x27;Nav&#x27;,event_label:&#x27;Get Blurts&#x27;});">Descarga Blurts</a>
@@ -83,6 +83,7 @@ function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.key
 <h2 id="make-your-first-capture">Haz tu primera captura</h2>
 <p>Abre Blurts y toca el control de grabación. Permite el acceso al micrófono cuando lo pida el teléfono. Di las acciones que quieras recordar y después detente. Una grabación puede durar hasta dos minutos; la app se detiene en ese límite. Dale a una grabación breve tiempo suficiente para contener voz clara, en vez de tocar iniciar y detener inmediatamente.</p>
 <p>Espera al procesamiento y revisa las tareas resultantes. Blurts puede añadir un título conciso, una descripción complementaria, un tipo de tarea, un área, una prioridad y una fecha de vencimiento cuando la mencionas. Son interpretaciones de tus palabras, así que comprueba los detalles que cambian lo que harás. Si conectaste otro destino, distingue las tareas guardadas del resultado independiente del envío.</p>
+<p>¿Haces la compra para tu hogar? También puedes <a href="/es/blog/shared-grocery-list.html">crear una lista de la compra compartida por voz</a> y revisar los productos antes de ir al supermercado.</p>
 <ul>
 <li>Empieza con unas pocas acciones normales en lugar de una reunión larga.</li>
 <li>Nombra la acción de forma explícita: «pedir el presupuesto» es más claro que «el presupuesto».</li>
@@ -174,15 +175,15 @@ function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.key
 <div class="card-grid">
 <article class="editorial-card">
 <span class="card-kicker">Guía de funciones</span>
-<h3><a href="/es/blog/edit-complete-tasks.html">Editar, completar, reabrir y eliminar tareas en Blurts</a></h3>
-<p>Mantén precisas las tareas capturadas con el editor de Blurts, los controles de finalización, la opción de deshacer y un comportamiento claro para los destinos conectados.</p>
-<a class="read-link" href="/es/blog/edit-complete-tasks.html" aria-label="Leer Editar, completar, reabrir y eliminar tareas en Blurts">Lee la guía →</a>
+<h3><a href="/es/blog/shared-grocery-list.html">Una app de lista de la compra compartida por voz para familias y parejas</a></h3>
+<p>Crea una lista de la compra compartida por voz. Añade varios productos a la vez, organízalos automáticamente por categorías y haz la compra con tu familia.</p>
+<a class="read-link" href="/es/blog/shared-grocery-list.html" aria-label="Leer: Una app de lista de la compra compartida por voz para familias y parejas">Lee la guía →</a>
 </article>
 <article class="editorial-card">
 <span class="card-kicker">Guía de funciones</span>
-<h3><a href="/es/blog/multilingual-task-capture.html">Captura tareas en el idioma en el que piensas</a></h3>
-<p>Usa Blurts para capturar tareas en varios idiomas, entiende cómo se conserva el idioma y revisa con atención los nombres, las fechas y las grabaciones que mezclan idiomas.</p>
-<a class="read-link" href="/es/blog/multilingual-task-capture.html" aria-label="Leer Captura tareas en el idioma en el que piensas">Lee la guía →</a>
+<h3><a href="/es/blog/edit-complete-tasks.html">Editar, completar, reabrir y eliminar tareas en Blurts</a></h3>
+<p>Mantén precisas las tareas capturadas con el editor de Blurts, los controles de finalización, la opción de deshacer y un comportamiento claro para los destinos conectados.</p>
+<a class="read-link" href="/es/blog/edit-complete-tasks.html" aria-label="Leer Editar, completar, reabrir y eliminar tareas en Blurts">Lee la guía →</a>
 </article>
 </div>
 </section>
@@ -205,6 +206,7 @@ function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.key
 <h2>Funciones</h2>
 <ul>
 <li><a href="/es/features/">Todas las funciones de Blurts</a></li>
+<li><a href="/es/blog/shared-grocery-list.html">Lista de la compra compartida</a></li>
 <li><a href="/es/blog/voice-to-tasks.html">Captura por voz</a></li>
 <li><a href="/es/blog/multilingual-task-capture.html">Captura multilingüe</a></li>
 <li><a href="/es/blog/live-transcription.html">Vista previa de transcripción en directo</a></li>

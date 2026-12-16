@@ -365,7 +365,8 @@
         "heading": "Make a small trial before moving your lists",
         "paragraphs": [
           "Keep shared groceries, recurring chores, and established reminders where they already work. Try Blurts with a bounded set of new personal tasks. At the end of each day, check whether you can find and act on every captured commitment. This exposes the cost of a second inbox before you move anything important.",
-          "If your intended workflow is to capture in Blurts and review in Apple Reminders, verify that exact integration and its behavior in the current app. Do not infer automatic synchronization from an Apple logo or general integration language. A clear handoff lets you improve capture while preserving a routine that works. An unclear handoff is a reason to keep the simpler setup until you have tested it."
+          "If your intended workflow is to capture in Blurts and review in Apple Reminders, verify that exact integration and its behavior in the current app. Do not infer automatic synchronization from an Apple logo or general integration language. A clear handoff lets you improve capture while preserving a routine that works. An unclear handoff is a reason to keep the simpler setup until you have tested it.",
+          "If groceries are the sticking point, try the [Blurts shared grocery list](/blog/shared-grocery-list.html) with a partner on one shopping trip. Check that both shoppers can join, add items and see updated checkmarks before moving your existing list."
         ],
         "bullets": []
       }
@@ -468,7 +469,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-12"
+    "updatedAt": "2026-12-15",
+    "related": [
+      "shared-grocery-list",
+      "voice-to-tasks"
+    ]
   },
   {
     "slug": "blurts-vs-google-tasks",

@@ -8,6 +8,14 @@
     ]
   },
   {
+    "id": "007f1d79a45f",
+    "kind": "html",
+    "text": "Apples",
+    "pages": [
+      "/"
+    ]
+  },
+  {
     "id": "07070fbf437f",
     "kind": "html",
     "text": "<a href=\"https://apps.apple.com/us/app/blurts-voice-to-any-task-app/id6759391044\">iPhone</a><span class=\"dot2\">&middot;</span><a href=\"https://play.google.com/store/apps/details?id=com.blurts.app\">Android</a><span class=\"dot2\">&middot;</span>Blurts lives on your phone.",
@@ -104,6 +112,30 @@
     ]
   },
   {
+    "id": "156bd2e070e0",
+    "kind": "html",
+    "text": "A shared grocery list you can add to by voice",
+    "pages": [
+      "/"
+    ]
+  },
+  {
+    "id": "19c1aab9b58c",
+    "kind": "html",
+    "text": "“Milk, apples and a loaf of bread.”",
+    "pages": [
+      "/"
+    ]
+  },
+  {
+    "id": "1b3b5631cfa7",
+    "kind": "html",
+    "text": "Example recording",
+    "pages": [
+      "/"
+    ]
+  },
+  {
     "id": "23eb2b8b199a",
     "kind": "html",
     "text": "Tomorrow &middot; 9:00",
@@ -120,9 +152,25 @@
     ]
   },
   {
+    "id": "29b45aa83339",
+    "kind": "html",
+    "text": "Shared grocery list",
+    "pages": [
+      "/"
+    ]
+  },
+  {
     "id": "2bd34e80ab78",
     "kind": "html",
     "text": "<span class=\"dot\"></span>Free to try &middot; one tap to cancel",
+    "pages": [
+      "/"
+    ]
+  },
+  {
+    "id": "2e7e9f435269",
+    "kind": "html",
+    "text": "Illustrative example, not an app screenshot.",
     "pages": [
       "/"
     ]
@@ -272,6 +320,14 @@
     ]
   },
   {
+    "id": "613520d08321",
+    "kind": "html",
+    "text": "Say everything you need to buy in one recording. Blurts turns your groceries into individual items, organizes them by category, and lets you share your shopping list with your family.",
+    "pages": [
+      "/"
+    ]
+  },
+  {
     "id": "65f390281a1a",
     "kind": "html",
     "text": "Speak naturally when a sentence begins in one language and ends in another. Blurts is built around the thought as it arrived — not around forcing your brain into an English-only form.",
@@ -344,6 +400,14 @@
     ]
   },
   {
+    "id": "75ddaf84bb51",
+    "kind": "html",
+    "text": "Bakery",
+    "pages": [
+      "/"
+    ]
+  },
+  {
     "id": "75e3cc0a9729",
     "kind": "html",
     "text": "Capture several to-dos in one recording, then review each task and its date. Keep them in Blurts or send them to a connected task manager, so you can get back to what you were doing.",
@@ -371,6 +435,14 @@
     "id": "7d940f2f93d0",
     "kind": "html",
     "text": "Free while<br>you're deciding.",
+    "pages": [
+      "/"
+    ]
+  },
+  {
+    "id": "8189b8409b18",
+    "kind": "html",
+    "text": "Milk",
     "pages": [
       "/"
     ]
@@ -411,14 +483,6 @@
     "id": "926d3dba5916",
     "kind": "html",
     "text": "<b>3 tasks captured</b><span>From one recording</span>",
-    "pages": [
-      "/"
-    ]
-  },
-  {
-    "id": "98c0d1437c52",
-    "kind": "text",
-    "text": "Turn messy thoughts into organized tasks with Blurts, the voice to-do list app for iPhone and Android. Speak naturally and capture multiple tasks at once.",
     "pages": [
       "/"
     ]
@@ -476,6 +540,14 @@
     "id": "a6b094c8a7fa",
     "kind": "html",
     "text": "02 &middot; Blurts handles it",
+    "pages": [
+      "/"
+    ]
+  },
+  {
+    "id": "a86bb6b05d46",
+    "kind": "html",
+    "text": "Dairy &amp; eggs",
     "pages": [
       "/"
     ]
@@ -577,6 +649,14 @@
     ]
   },
   {
+    "id": "cc531c02619c",
+    "kind": "html",
+    "text": "Invite family members to shop together.",
+    "pages": [
+      "/"
+    ]
+  },
+  {
     "id": "d41568bc3b37",
     "kind": "html",
     "text": "01 &middot; Speak",
@@ -604,6 +684,14 @@
     "id": "da9caf22bc7e",
     "kind": "html",
     "text": "Tuesday &middot; September 9",
+    "pages": [
+      "/"
+    ]
+  },
+  {
+    "id": "dbffb09cbb5e",
+    "kind": "html",
+    "text": "Explore the shared voice grocery list",
     "pages": [
       "/"
     ]
@@ -660,6 +748,14 @@
     "id": "e7a10b93c5a9",
     "kind": "html",
     "text": "<span><b>$9.99</b> a month</span><span><b>$89.99</b> a year</span><span><b>$99.99</b> once, for good</span>",
+    "pages": [
+      "/"
+    ]
+  },
+  {
+    "id": "e882154bb2ef",
+    "kind": "html",
+    "text": "Bread",
     "pages": [
       "/"
     ]
@@ -754,6 +850,14 @@
     ]
   },
   {
+    "id": "f49e38dea4b2",
+    "kind": "text",
+    "text": "Turn speech into organized tasks and shared grocery lists with Blurts. Add multiple items by voice on iPhone and Android, without typing.",
+    "pages": [
+      "/"
+    ]
+  },
+  {
     "id": "f6a7f881ca5b",
     "kind": "html",
     "text": "No monthly cap",
@@ -773,6 +877,14 @@
     "id": "f7958a9e3466",
     "kind": "html",
     "text": "Every language, from the first day",
+    "pages": [
+      "/"
+    ]
+  },
+  {
+    "id": "f94467760bf4",
+    "kind": "html",
+    "text": "Produce",
     "pages": [
       "/"
     ]
@@ -808,6 +920,7 @@
     "text": "<a href=\"/blog/blurts-vs-apple-reminders.html\">Blurts vs Apple Reminders and Siri: when built-in capture is enough</a>",
     "pages": [
       "/blog/",
+      "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/compare/"
     ]
@@ -827,17 +940,6 @@
       "/blog/why-your-brain-keeps-unfinished-tasks-in-mind.html",
       "/blog/why-your-brain-likes-tasks-at-night.html",
       "/blog/why-your-brain-puts-urgent-tasks-before-important-work.html"
-    ]
-  },
-  {
-    "id": "14ed5b519b89",
-    "kind": "html",
-    "text": "Speak your groceries, share a shopping trip, and check items off together. Learn how Blurts groups products, carries unfinished items forward, and handles new invites.",
-    "pages": [
-      "/blog/",
-      "/blog/shared-grocery-list.html",
-      "/features/",
-      "/use-cases/"
     ]
   },
   {
@@ -891,8 +993,15 @@
     "text": "<a href=\"/blog/multilingual-task-capture.html\">Capture tasks in the language you think in</a>",
     "pages": [
       "/blog/",
-      "/blog/voice-to-tasks.html",
       "/features/"
+    ]
+  },
+  {
+    "id": "202e8128166a",
+    "kind": "html",
+    "text": "Shared groceries",
+    "pages": [
+      "/blog/"
     ]
   },
   {
@@ -1003,6 +1112,17 @@
     ]
   },
   {
+    "id": "3ef393a5b466",
+    "kind": "text",
+    "text": "A shared voice grocery list app for families and couples",
+    "pages": [
+      "/blog/",
+      "/blog/shared-grocery-list.html",
+      "/features/",
+      "/use-cases/"
+    ]
+  },
+  {
     "id": "40c79464097d",
     "kind": "text",
     "text": "Read How to Build a Neurodivergent-Friendly Productivity System That Actually Works",
@@ -1051,7 +1171,6 @@
     "pages": [
       "/blog/",
       "/blog/multilingual-task-capture.html",
-      "/blog/voice-to-tasks.html",
       "/features/"
     ]
   },
@@ -1071,28 +1190,6 @@
     "text": "The Blurts library",
     "pages": [
       "/blog/"
-    ]
-  },
-  {
-    "id": "57e197218bc2",
-    "kind": "text",
-    "text": "Shared grocery list: add by voice and shop together in Blurts",
-    "pages": [
-      "/blog/",
-      "/blog/shared-grocery-list.html",
-      "/features/",
-      "/use-cases/"
-    ]
-  },
-  {
-    "id": "5b929ec366eb",
-    "kind": "html",
-    "text": "<span>From the Blurts team</span> <span>Reviewed December 12, 2026</span>",
-    "pages": [
-      "/blog/",
-      "/compare/",
-      "/features/",
-      "/use-cases/"
     ]
   },
   {
@@ -1150,7 +1247,6 @@
     "text": "Read Capture tasks in the language you think in",
     "pages": [
       "/blog/",
-      "/blog/voice-to-tasks.html",
       "/features/"
     ]
   },
@@ -1370,6 +1466,16 @@
     ]
   },
   {
+    "id": "86ea6f5a4e1d",
+    "kind": "html",
+    "text": "<span>From the Blurts team</span> <span>Reviewed December 15, 2026</span>",
+    "pages": [
+      "/blog/",
+      "/features/",
+      "/use-cases/"
+    ]
+  },
+  {
     "id": "882c89733361",
     "kind": "text",
     "text": "Read Blurts vs Microsoft To Do: spoken capture alongside your workday",
@@ -1386,8 +1492,7 @@
     "pages": [
       "/blog/",
       "/blog/sign-in-with-apple.html",
-      "/features/",
-      "/use-cases/"
+      "/features/"
     ]
   },
   {
@@ -1408,6 +1513,14 @@
       "/blog/use-ai-without-endless-prompts.html",
       "/blog/which-notifications-to-keep-on-while-working.html",
       "/blog/why-your-brain-struggles-to-return-after-interruptions.html"
+    ]
+  },
+  {
+    "id": "9367a09116fe",
+    "kind": "html",
+    "text": "Create a grocery list by voice.",
+    "pages": [
+      "/blog/"
     ]
   },
   {
@@ -1518,16 +1631,6 @@
     "pages": [
       "/blog/",
       "/blog/why-your-brain-keeps-unfinished-tasks-in-mind.html"
-    ]
-  },
-  {
-    "id": "b3310350912e",
-    "kind": "text",
-    "text": "Read Shared grocery list: add by voice and shop together in Blurts",
-    "pages": [
-      "/blog/",
-      "/features/",
-      "/use-cases/"
     ]
   },
   {
@@ -1778,6 +1881,7 @@
     "text": "Read Blurts vs Apple Reminders and Siri: when built-in capture is enough",
     "pages": [
       "/blog/",
+      "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/compare/"
     ]
@@ -1861,16 +1965,6 @@
     "text": "Make room for the next thing.",
     "pages": [
       "/blog/"
-    ]
-  },
-  {
-    "id": "e8b200924435",
-    "kind": "html",
-    "text": "<a href=\"/blog/shared-grocery-list.html\">Shared grocery list: add by voice and shop together in Blurts</a>",
-    "pages": [
-      "/blog/",
-      "/features/",
-      "/use-cases/"
     ]
   },
   {
@@ -1977,8 +2071,7 @@
     "pages": [
       "/blog/",
       "/blog/task-archive.html",
-      "/features/",
-      "/use-cases/"
+      "/features/"
     ]
   },
   {
@@ -2022,7 +2115,65 @@
     "pages": [
       "/blog/",
       "/blog/multilingual-task-capture.html",
+      "/features/"
+    ]
+  },
+  {
+    "id": "025d590debcc",
+    "kind": "html",
+    "text": "<a href=\"/blog/shared-grocery-list.html\">Shared grocery list</a>",
+    "pages": [
+      "/blog/alternatives-to-apple-notes.html",
+      "/blog/alternatives-to-google-keep.html",
+      "/blog/alternatives-to-microsoft-to-do.html",
+      "/blog/alternatives-to-things-3.html",
+      "/blog/alternatives-to-todoist.html",
+      "/blog/automatic-task-organization.html",
+      "/blog/blurts-vs-apple-reminders.html",
+      "/blog/blurts-vs-google-tasks.html",
+      "/blog/blurts-vs-microsoft-to-do.html",
+      "/blog/blurts-vs-notion.html",
+      "/blog/blurts-vs-otter.html",
+      "/blog/blurts-vs-ticktick.html",
+      "/blog/blurts-vs-todoist.html",
+      "/blog/daily-task-reminder.html",
+      "/blog/edit-complete-tasks.html",
+      "/blog/google-tasks-integration.html",
+      "/blog/home-screen-widgets.html",
+      "/blog/how-to-break-down-tasks-adhd-executive-dysfunction.html",
+      "/blog/how-to-build-a-neurodivergent-friendly-productivity-system.html",
+      "/blog/how-to-capture-tasks-before-you-forget-them.html",
+      "/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html",
+      "/blog/how-to-stay-focused-on-tasks-neurodivergent.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
+      "/blog/",
+      "/blog/lens-task-filters.html",
+      "/blog/live-transcription.html",
+      "/blog/microsoft-planner-integration.html",
+      "/blog/multilingual-task-capture.html",
+      "/blog/natural-language-due-dates.html",
+      "/blog/notion-integration.html",
+      "/blog/shared-grocery-list.html",
+      "/blog/sign-in-with-apple.html",
+      "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
+      "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
+      "/blog/why-completing-tasks-is-hard-for-neurodivergent-people.html",
+      "/blog/why-writing-tasks-down-helps-your-brain.html",
+      "/blog/why-you-forget-tasks.html",
+      "/blog/why-your-brain-avoids-overwhelming-tasks.html",
+      "/blog/why-your-brain-chooses-easy-tasks.html",
+      "/blog/why-your-brain-forgets-why-you-entered-a-room.html",
+      "/blog/why-your-brain-gets-ideas-before-sleep.html",
+      "/blog/why-your-brain-gets-ideas-in-the-shower-or-on-a-walk.html",
+      "/blog/why-your-brain-keeps-unfinished-tasks-in-mind.html",
+      "/blog/why-your-brain-likes-tasks-at-night.html",
+      "/blog/why-your-brain-puts-urgent-tasks-before-important-work.html",
+      "/blog/why-your-brain-struggles-to-return-after-interruptions.html",
+      "/compare/",
       "/features/",
+      "/",
       "/use-cases/"
     ]
   },
@@ -2292,57 +2443,6 @@
       "/compare/",
       "/features/",
       "/",
-      "/use-cases/"
-    ]
-  },
-  {
-    "id": "1039401d80fc",
-    "kind": "html",
-    "text": "<a href=\"/use-cases/\">Use cases</a> <a href=\"/features/#integrations\">Integrations</a> <a href=\"/blog/#focus\">Focus &amp; attention</a> <a href=\"/blog/#alternatives\">App alternatives</a> <a href=\"/blog/#brain\">Brain &amp; behavior</a> <a href=\"/blog/#guides\">Practical guides</a> <a href=\"/#how\">How it works</a> <a href=\"/#lang\">Languages</a> <a href=\"/#price\">Pricing</a> <a href=\"/#qs\">Questions</a>",
-    "pages": [
-      "/blog/alternatives-to-apple-notes.html",
-      "/blog/alternatives-to-google-keep.html",
-      "/blog/alternatives-to-microsoft-to-do.html",
-      "/blog/alternatives-to-things-3.html",
-      "/blog/alternatives-to-todoist.html",
-      "/blog/automatic-task-organization.html",
-      "/blog/blurts-vs-apple-reminders.html",
-      "/blog/blurts-vs-google-tasks.html",
-      "/blog/blurts-vs-microsoft-to-do.html",
-      "/blog/blurts-vs-notion.html",
-      "/blog/blurts-vs-otter.html",
-      "/blog/blurts-vs-ticktick.html",
-      "/blog/blurts-vs-todoist.html",
-      "/blog/daily-task-reminder.html",
-      "/blog/edit-complete-tasks.html",
-      "/blog/google-tasks-integration.html",
-      "/blog/home-screen-widgets.html",
-      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
-      "/blog/",
-      "/blog/lens-task-filters.html",
-      "/blog/live-transcription.html",
-      "/blog/microsoft-planner-integration.html",
-      "/blog/multilingual-task-capture.html",
-      "/blog/natural-language-due-dates.html",
-      "/blog/notion-integration.html",
-      "/blog/shared-grocery-list.html",
-      "/blog/sign-in-with-apple.html",
-      "/blog/task-archive.html",
-      "/blog/use-ai-without-endless-prompts.html",
-      "/blog/voice-to-tasks.html",
-      "/blog/which-notifications-to-keep-on-while-working.html",
-      "/blog/why-writing-tasks-down-helps-your-brain.html",
-      "/blog/why-your-brain-avoids-overwhelming-tasks.html",
-      "/blog/why-your-brain-chooses-easy-tasks.html",
-      "/blog/why-your-brain-forgets-why-you-entered-a-room.html",
-      "/blog/why-your-brain-gets-ideas-before-sleep.html",
-      "/blog/why-your-brain-gets-ideas-in-the-shower-or-on-a-walk.html",
-      "/blog/why-your-brain-keeps-unfinished-tasks-in-mind.html",
-      "/blog/why-your-brain-likes-tasks-at-night.html",
-      "/blog/why-your-brain-puts-urgent-tasks-before-important-work.html",
-      "/blog/why-your-brain-struggles-to-return-after-interruptions.html",
-      "/compare/",
-      "/features/",
       "/use-cases/"
     ]
   },
@@ -4017,6 +4117,57 @@
     ]
   },
   {
+    "id": "8d230c97e430",
+    "kind": "html",
+    "text": "<a href=\"/blog/shared-grocery-list.html\">Shared grocery list</a> <a href=\"/use-cases/\">Use cases</a> <a href=\"/features/#integrations\">Integrations</a> <a href=\"/blog/#focus\">Focus &amp; attention</a> <a href=\"/blog/#alternatives\">App alternatives</a> <a href=\"/blog/#brain\">Brain &amp; behavior</a> <a href=\"/blog/#guides\">Practical guides</a> <a href=\"/#how\">How it works</a> <a href=\"/#lang\">Languages</a> <a href=\"/#price\">Pricing</a> <a href=\"/#qs\">Questions</a>",
+    "pages": [
+      "/blog/alternatives-to-apple-notes.html",
+      "/blog/alternatives-to-google-keep.html",
+      "/blog/alternatives-to-microsoft-to-do.html",
+      "/blog/alternatives-to-things-3.html",
+      "/blog/alternatives-to-todoist.html",
+      "/blog/automatic-task-organization.html",
+      "/blog/blurts-vs-apple-reminders.html",
+      "/blog/blurts-vs-google-tasks.html",
+      "/blog/blurts-vs-microsoft-to-do.html",
+      "/blog/blurts-vs-notion.html",
+      "/blog/blurts-vs-otter.html",
+      "/blog/blurts-vs-ticktick.html",
+      "/blog/blurts-vs-todoist.html",
+      "/blog/daily-task-reminder.html",
+      "/blog/edit-complete-tasks.html",
+      "/blog/google-tasks-integration.html",
+      "/blog/home-screen-widgets.html",
+      "/blog/how-to-stay-focused-with-ai-and-notifications.html",
+      "/blog/",
+      "/blog/lens-task-filters.html",
+      "/blog/live-transcription.html",
+      "/blog/microsoft-planner-integration.html",
+      "/blog/multilingual-task-capture.html",
+      "/blog/natural-language-due-dates.html",
+      "/blog/notion-integration.html",
+      "/blog/shared-grocery-list.html",
+      "/blog/sign-in-with-apple.html",
+      "/blog/task-archive.html",
+      "/blog/use-ai-without-endless-prompts.html",
+      "/blog/voice-to-tasks.html",
+      "/blog/which-notifications-to-keep-on-while-working.html",
+      "/blog/why-writing-tasks-down-helps-your-brain.html",
+      "/blog/why-your-brain-avoids-overwhelming-tasks.html",
+      "/blog/why-your-brain-chooses-easy-tasks.html",
+      "/blog/why-your-brain-forgets-why-you-entered-a-room.html",
+      "/blog/why-your-brain-gets-ideas-before-sleep.html",
+      "/blog/why-your-brain-gets-ideas-in-the-shower-or-on-a-walk.html",
+      "/blog/why-your-brain-keeps-unfinished-tasks-in-mind.html",
+      "/blog/why-your-brain-likes-tasks-at-night.html",
+      "/blog/why-your-brain-puts-urgent-tasks-before-important-work.html",
+      "/blog/why-your-brain-struggles-to-return-after-interruptions.html",
+      "/compare/",
+      "/features/",
+      "/use-cases/"
+    ]
+  },
+  {
     "id": "8d6e35ae735b",
     "kind": "html",
     "text": "<a href=\"/blog/blurts-vs-ticktick.html\">vs TickTick</a>",
@@ -4152,7 +4303,6 @@
       "/blog/alternatives-to-microsoft-to-do.html",
       "/blog/alternatives-to-things-3.html",
       "/blog/alternatives-to-todoist.html",
-      "/blog/shared-grocery-list.html",
       "/blog/why-writing-tasks-down-helps-your-brain.html",
       "/blog/why-your-brain-gets-ideas-in-the-shower-or-on-a-walk.html"
     ]
@@ -4652,7 +4802,6 @@
       "/blog/alternatives-to-microsoft-to-do.html",
       "/blog/alternatives-to-things-3.html",
       "/blog/alternatives-to-todoist.html",
-      "/blog/blurts-vs-apple-reminders.html",
       "/blog/blurts-vs-google-tasks.html",
       "/blog/blurts-vs-microsoft-to-do.html",
       "/blog/blurts-vs-notion.html",
@@ -5095,7 +5244,6 @@
       "/blog/multilingual-task-capture.html",
       "/blog/natural-language-due-dates.html",
       "/blog/notion-integration.html",
-      "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
       "/blog/use-ai-without-endless-prompts.html",
@@ -5220,7 +5368,6 @@
       "/blog/multilingual-task-capture.html",
       "/blog/natural-language-due-dates.html",
       "/blog/notion-integration.html",
-      "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
       "/blog/use-ai-without-endless-prompts.html",
@@ -7837,7 +7984,6 @@
     "text": "<a href=\"/blog/lens-task-filters.html\">Use Lens to focus your Blurts task list</a>",
     "pages": [
       "/blog/automatic-task-organization.html",
-      "/blog/blurts-vs-apple-reminders.html",
       "/blog/blurts-vs-otter.html",
       "/blog/blurts-vs-ticktick.html",
       "/blog/blurts-vs-todoist.html",
@@ -7845,7 +7991,6 @@
       "/blog/",
       "/blog/live-transcription.html",
       "/blog/natural-language-due-dates.html",
-      "/blog/shared-grocery-list.html",
       "/blog/task-archive.html",
       "/features/",
       "/use-cases/"
@@ -7935,7 +8080,6 @@
       "/blog/multilingual-task-capture.html",
       "/blog/natural-language-due-dates.html",
       "/blog/notion-integration.html",
-      "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
       "/blog/voice-to-tasks.html"
@@ -8019,7 +8163,6 @@
     "text": "Read Use Lens to focus your Blurts task list",
     "pages": [
       "/blog/automatic-task-organization.html",
-      "/blog/blurts-vs-apple-reminders.html",
       "/blog/blurts-vs-otter.html",
       "/blog/blurts-vs-ticktick.html",
       "/blog/blurts-vs-todoist.html",
@@ -8027,7 +8170,6 @@
       "/blog/",
       "/blog/live-transcription.html",
       "/blog/natural-language-due-dates.html",
-      "/blog/shared-grocery-list.html",
       "/blog/task-archive.html",
       "/features/",
       "/use-cases/"
@@ -8047,7 +8189,6 @@
     "text": "Filter Blurts tasks by area, switch between priority and time order, and bring waiting items into view without moving the underlying tasks.",
     "pages": [
       "/blog/automatic-task-organization.html",
-      "/blog/blurts-vs-apple-reminders.html",
       "/blog/blurts-vs-otter.html",
       "/blog/blurts-vs-ticktick.html",
       "/blog/blurts-vs-todoist.html",
@@ -8056,7 +8197,6 @@
       "/blog/lens-task-filters.html",
       "/blog/live-transcription.html",
       "/blog/natural-language-due-dates.html",
-      "/blog/shared-grocery-list.html",
       "/blog/task-archive.html",
       "/features/",
       "/use-cases/"
@@ -8192,7 +8332,6 @@
       "/blog/multilingual-task-capture.html",
       "/blog/natural-language-due-dates.html",
       "/blog/notion-integration.html",
-      "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/blog/task-archive.html",
       "/blog/voice-to-tasks.html"
@@ -8274,6 +8413,14 @@
     "id": "1882ed4d9770",
     "kind": "html",
     "text": "Give the two examples different checks",
+    "pages": [
+      "/blog/blurts-vs-apple-reminders.html"
+    ]
+  },
+  {
+    "id": "1a210a6dc5fe",
+    "kind": "html",
+    "text": "If groceries are the sticking point, try the <a href=\"/blog/shared-grocery-list.html\">Blurts shared grocery list</a> with a partner on one shopping trip. Check that both shoppers can join, add items and see updated checkmarks before moving your existing list.",
     "pages": [
       "/blog/blurts-vs-apple-reminders.html"
     ]
@@ -8409,6 +8556,19 @@
     ]
   },
   {
+    "id": "523257a2f1be",
+    "kind": "html",
+    "text": "Create a shared grocery list by voice. Add multiple items at once, automatically sort groceries by category, and shop together with your family.",
+    "pages": [
+      "/blog/blurts-vs-apple-reminders.html",
+      "/blog/",
+      "/blog/shared-grocery-list.html",
+      "/blog/voice-to-tasks.html",
+      "/features/",
+      "/use-cases/"
+    ]
+  },
+  {
     "id": "550fad0d8e85",
     "kind": "html",
     "text": "What Apple Reminders already does",
@@ -8432,6 +8592,7 @@
       "/blog/",
       "/blog/microsoft-planner-integration.html",
       "/blog/notion-integration.html",
+      "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/compare/"
     ]
@@ -8470,6 +8631,14 @@
     "id": "6514d60839ad",
     "kind": "html",
     "text": "Where a separate capture app may help",
+    "pages": [
+      "/blog/blurts-vs-apple-reminders.html"
+    ]
+  },
+  {
+    "id": "6abcfc06b106",
+    "kind": "html",
+    "text": "Reviewed December 15, 2026. Product plans and availability can change.",
     "pages": [
       "/blog/blurts-vs-apple-reminders.html"
     ]
@@ -8536,6 +8705,18 @@
     "text": "<a href=\"#make-a-small-trial-before-moving-your-lists\">Make a small trial before moving your lists</a>",
     "pages": [
       "/blog/blurts-vs-apple-reminders.html"
+    ]
+  },
+  {
+    "id": "84f8d7d27e16",
+    "kind": "text",
+    "text": "Read A shared voice grocery list app for families and couples",
+    "pages": [
+      "/blog/blurts-vs-apple-reminders.html",
+      "/blog/",
+      "/blog/voice-to-tasks.html",
+      "/features/",
+      "/use-cases/"
     ]
   },
   {
@@ -8636,6 +8817,7 @@
     "pages": [
       "/blog/blurts-vs-apple-reminders.html",
       "/blog/",
+      "/blog/shared-grocery-list.html",
       "/blog/sign-in-with-apple.html",
       "/compare/"
     ]
@@ -8830,6 +9012,18 @@
     "text": "Choose the capture problem to test",
     "pages": [
       "/blog/blurts-vs-apple-reminders.html"
+    ]
+  },
+  {
+    "id": "ff687c70ab4e",
+    "kind": "html",
+    "text": "<a href=\"/blog/shared-grocery-list.html\">A shared voice grocery list app for families and couples</a>",
+    "pages": [
+      "/blog/blurts-vs-apple-reminders.html",
+      "/blog/",
+      "/blog/voice-to-tasks.html",
+      "/features/",
+      "/use-cases/"
     ]
   },
   {
@@ -13470,8 +13664,7 @@
     "pages": [
       "/blog/home-screen-widgets.html",
       "/blog/",
-      "/features/",
-      "/use-cases/"
+      "/features/"
     ]
   },
   {
@@ -13927,21 +14120,6 @@
     ]
   },
   {
-    "id": "2276399fb677",
-    "kind": "html",
-    "text": "<a href=\"/use-cases/\">Use cases</a><a href=\"/features/#integrations\">Integrations</a><a href=\"/blog/#focus\">Focus &amp; attention</a><a href=\"/blog/#alternatives\">App alternatives</a><a href=\"/blog/#brain\">Brain &amp; behavior</a><a href=\"/blog/#guides\">Practical guides</a><a href=\"/#how\">How it works</a><a href=\"/#lang\">Languages</a><a href=\"/#price\">Pricing</a><a href=\"/#qs\">Questions</a>",
-    "pages": [
-      "/blog/how-to-break-down-tasks-adhd-executive-dysfunction.html",
-      "/blog/how-to-build-a-neurodivergent-friendly-productivity-system.html",
-      "/blog/how-to-capture-tasks-before-you-forget-them.html",
-      "/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html",
-      "/blog/how-to-stay-focused-on-tasks-neurodivergent.html",
-      "/blog/why-completing-tasks-is-hard-for-neurodivergent-people.html",
-      "/blog/why-you-forget-tasks.html",
-      "/"
-    ]
-  },
-  {
     "id": "2624c2b87e14",
     "kind": "html",
     "text": "Not forever. Not until it is done. Just two minutes.",
@@ -14144,6 +14322,21 @@
     "text": "A better first step is: \"Open the tax folder.\"",
     "pages": [
       "/blog/how-to-break-down-tasks-adhd-executive-dysfunction.html"
+    ]
+  },
+  {
+    "id": "962d36a05314",
+    "kind": "html",
+    "text": "<a href=\"/blog/shared-grocery-list.html\">Shared grocery list</a><a href=\"/use-cases/\">Use cases</a><a href=\"/features/#integrations\">Integrations</a><a href=\"/blog/#focus\">Focus &amp; attention</a><a href=\"/blog/#alternatives\">App alternatives</a><a href=\"/blog/#brain\">Brain &amp; behavior</a><a href=\"/blog/#guides\">Practical guides</a><a href=\"/#how\">How it works</a><a href=\"/#lang\">Languages</a><a href=\"/#price\">Pricing</a><a href=\"/#qs\">Questions</a>",
+    "pages": [
+      "/blog/how-to-break-down-tasks-adhd-executive-dysfunction.html",
+      "/blog/how-to-build-a-neurodivergent-friendly-productivity-system.html",
+      "/blog/how-to-capture-tasks-before-you-forget-them.html",
+      "/blog/how-to-finish-tasks-instead-of-leaving-them-almost-done.html",
+      "/blog/how-to-stay-focused-on-tasks-neurodivergent.html",
+      "/blog/why-completing-tasks-is-hard-for-neurodivergent-people.html",
+      "/blog/why-you-forget-tasks.html",
+      "/"
     ]
   },
   {
@@ -18598,17 +18791,33 @@
     ]
   },
   {
-    "id": "0132b98fc621",
-    "kind": "html",
-    "text": "Try one small trip before relying on it",
+    "id": "044284b025c0",
+    "kind": "text",
+    "text": "Can everyone on the list add groceries?",
     "pages": [
       "/blog/shared-grocery-list.html"
     ]
   },
   {
-    "id": "044284b025c0",
+    "id": "0a5e9c176ee8",
+    "kind": "html",
+    "text": "Try Blurts with your next shopping trip",
+    "pages": [
+      "/blog/shared-grocery-list.html"
+    ]
+  },
+  {
+    "id": "0e2ad6c9b3df",
     "kind": "text",
-    "text": "Can everyone on the list add groceries?",
+    "text": "Is there a grocery list app I can add items to by voice?",
+    "pages": [
+      "/blog/shared-grocery-list.html"
+    ]
+  },
+  {
+    "id": "10104dc66a0f",
+    "kind": "text",
+    "text": "Can my partner and I use the same grocery list?",
     "pages": [
       "/blog/shared-grocery-list.html"
     ]
@@ -18625,6 +18834,14 @@
     "id": "17426feff8ab",
     "kind": "html",
     "text": "Up to 20 shoppers; shared updates need an internet connection.",
+    "pages": [
+      "/blog/shared-grocery-list.html"
+    ]
+  },
+  {
+    "id": "1947643a5c40",
+    "kind": "html",
+    "text": "How Blurts carries unfinished groceries forward",
     "pages": [
       "/blog/shared-grocery-list.html"
     ]
@@ -18654,9 +18871,25 @@
     ]
   },
   {
+    "id": "293a19a18612",
+    "kind": "html",
+    "text": "Download Blurts and create your first grocery list.",
+    "pages": [
+      "/blog/shared-grocery-list.html"
+    ]
+  },
+  {
     "id": "299978b6876b",
     "kind": "html",
     "text": "Open the Groceries tab and choose the list you intend to use. If you have several personal or shared lists, use Switch list first. Tap the microphone control labeled “Say what you need to buy,” allow microphone access when requested, and speak a short list. Stop recording and wait for the items to appear. A recording can run for up to two minutes.",
+    "pages": [
+      "/blog/shared-grocery-list.html"
+    ]
+  },
+  {
+    "id": "2a06a86623d0",
+    "kind": "html",
+    "text": "Shared Voice Grocery List App | Blurts",
     "pages": [
       "/blog/shared-grocery-list.html"
     ]
@@ -18694,17 +18927,9 @@
     ]
   },
   {
-    "id": "3d052b9d0c54",
+    "id": "4468e1cc937e",
     "kind": "html",
-    "text": "Check things off while you shop",
-    "pages": [
-      "/blog/shared-grocery-list.html"
-    ]
-  },
-  {
-    "id": "4619ce6b1c41",
-    "kind": "html",
-    "text": "Speak the items, then check the result",
+    "text": "<a href=\"#understand-what-happens-after-the-trip\">How Blurts carries unfinished groceries forward</a>",
     "pages": [
       "/blog/shared-grocery-list.html"
     ]
@@ -18742,6 +18967,14 @@
     ]
   },
   {
+    "id": "4928c1fa6ee9",
+    "kind": "html",
+    "text": "Shopping together with a shared checklist",
+    "pages": [
+      "/blog/shared-grocery-list.html"
+    ]
+  },
+  {
     "id": "4b1b8aa3608a",
     "kind": "html",
     "text": "Owner",
@@ -18774,9 +19007,41 @@
     ]
   },
   {
+    "id": "5290f36a08a0",
+    "kind": "text",
+    "text": "Yes. Both shoppers can join the active list using an invitation link and contribute to it.",
+    "pages": [
+      "/blog/shared-grocery-list.html"
+    ]
+  },
+  {
+    "id": "52af791ec563",
+    "kind": "html",
+    "text": "How to create a grocery list by voice",
+    "pages": [
+      "/blog/shared-grocery-list.html"
+    ]
+  },
+  {
+    "id": "5d4d5b984e9a",
+    "kind": "html",
+    "text": "Carry unpurchased items forward to your next grocery list.",
+    "pages": [
+      "/blog/shared-grocery-list.html"
+    ]
+  },
+  {
     "id": "627b3eac4c13",
     "kind": "html",
     "text": "Join the same shopping trip",
+    "pages": [
+      "/blog/shared-grocery-list.html"
+    ]
+  },
+  {
+    "id": "647403d944d9",
+    "kind": "html",
+    "text": "<a href=\"#invite-someone-to-the-current-trip\">How to share a grocery list with your family</a>",
     "pages": [
       "/blog/shared-grocery-list.html"
     ]
@@ -18798,6 +19063,14 @@
     ]
   },
   {
+    "id": "673b7eaac7be",
+    "kind": "text",
+    "text": "Yes. Products are grouped into general supermarket categories.",
+    "pages": [
+      "/blog/shared-grocery-list.html"
+    ]
+  },
+  {
     "id": "68e585a058af",
     "kind": "html",
     "text": "Invite again",
@@ -18814,17 +19087,17 @@
     ]
   },
   {
-    "id": "732ca05522a4",
+    "id": "6fc50f10dadc",
     "kind": "html",
-    "text": "Open Shopping history to review the dated trip. Archived trips are read-only. Previous collaborators can still see that archive, but they do not automatically join the owner’s new list. The owner needs to share the new invite link, and the shoppers need to join again. An expired invitation is therefore a reason to ask for the new shopping link, rather than repeatedly reopening the old one.",
+    "text": "A shared grocery list for your household",
     "pages": [
       "/blog/shared-grocery-list.html"
     ]
   },
   {
-    "id": "76a7b45480c0",
+    "id": "732ca05522a4",
     "kind": "html",
-    "text": "Understand what happens after the trip",
+    "text": "Open Shopping history to review the dated trip. Archived trips are read-only. Previous collaborators can still see that archive, but they do not automatically join the owner’s new list. The owner needs to share the new invite link, and the shoppers need to join again. An expired invitation is therefore a reason to ask for the new shopping link, rather than repeatedly reopening the old one.",
     "pages": [
       "/blog/shared-grocery-list.html"
     ]
@@ -18841,6 +19114,22 @@
     "id": "77755c02d986",
     "kind": "html",
     "text": "Keep the invitation within the group you want to share that trip with.",
+    "pages": [
+      "/blog/shared-grocery-list.html"
+    ]
+  },
+  {
+    "id": "79467b4b60de",
+    "kind": "text",
+    "text": "Illustration of voice input turning into a shared grocery checklist",
+    "pages": [
+      "/blog/shared-grocery-list.html"
+    ]
+  },
+  {
+    "id": "7ca8debbed57",
+    "kind": "html",
+    "text": "<a href=\"#one-shopping-trip-one-list-you-can-both-use\">A shared grocery list for your household</a>",
     "pages": [
       "/blog/shared-grocery-list.html"
     ]
@@ -18878,25 +19167,17 @@
     ]
   },
   {
-    "id": "8f2919764922",
+    "id": "9235e35494c3",
     "kind": "html",
-    "text": "<a href=\"#invite-someone-to-the-current-trip\">Invite someone to the current trip</a>",
+    "text": "Shared voice grocery list FAQ",
     "pages": [
       "/blog/shared-grocery-list.html"
     ]
   },
   {
-    "id": "91819e51102d",
+    "id": "95c5ff91c35a",
     "kind": "html",
-    "text": "<a href=\"#check-things-off-while-you-shop\">Check things off while you shop</a>",
-    "pages": [
-      "/blog/shared-grocery-list.html"
-    ]
-  },
-  {
-    "id": "952cd661de7f",
-    "kind": "html",
-    "text": "<a href=\"#understand-what-happens-after-the-trip\">Understand what happens after the trip</a>",
+    "text": "<a href=\"#speak-the-items-then-check-the-result\">How to create a grocery list by voice</a>",
     "pages": [
       "/blog/shared-grocery-list.html"
     ]
@@ -18905,6 +19186,30 @@
     "id": "9bbb6d9c4411",
     "kind": "html",
     "text": "How a trip becomes the next trip",
+    "pages": [
+      "/blog/shared-grocery-list.html"
+    ]
+  },
+  {
+    "id": "9edd12b008c1",
+    "kind": "html",
+    "text": "<a href=\"#questions\">Shared voice grocery list FAQ</a>",
+    "pages": [
+      "/blog/shared-grocery-list.html"
+    ]
+  },
+  {
+    "id": "a66dad8dfe14",
+    "kind": "html",
+    "text": "How to share a grocery list with your family",
+    "pages": [
+      "/blog/shared-grocery-list.html"
+    ]
+  },
+  {
+    "id": "a8973c217a45",
+    "kind": "html",
+    "text": "<a href=\"#check-things-off-while-you-shop\">Shopping together with a shared checklist</a>",
     "pages": [
       "/blog/shared-grocery-list.html"
     ]
@@ -18926,6 +19231,14 @@
     ]
   },
   {
+    "id": "ab86e1138a4e",
+    "kind": "text",
+    "text": "Does Blurts automatically organize my shopping list?",
+    "pages": [
+      "/blog/shared-grocery-list.html"
+    ]
+  },
+  {
     "id": "b5e17032978a",
     "kind": "html",
     "text": "An invite allows collaboration on the active list, not a read-only preview.",
@@ -18934,9 +19247,9 @@
     ]
   },
   {
-    "id": "b73e101dd17f",
+    "id": "b5ef14afb747",
     "kind": "html",
-    "text": "One shopping trip, one list you can both use",
+    "text": "<a href=\"#try-one-small-trip-before-relying-on-it\">Try Blurts with your next shopping trip</a>",
     "pages": [
       "/blog/shared-grocery-list.html"
     ]
@@ -18958,25 +19271,18 @@
     ]
   },
   {
-    "id": "c1d8b1bb0e41",
+    "id": "c56e646d6ca3",
     "kind": "html",
-    "text": "Invite someone to the current trip",
+    "text": "Add multiple groceries in one recording.",
     "pages": [
-      "/blog/shared-grocery-list.html"
+      "/blog/shared-grocery-list.html",
+      "/"
     ]
   },
   {
-    "id": "c62de027e020",
+    "id": "c9813ee6e855",
     "kind": "html",
-    "text": "<a href=\"#speak-the-items-then-check-the-result\">Speak the items, then check the result</a>",
-    "pages": [
-      "/blog/shared-grocery-list.html"
-    ]
-  },
-  {
-    "id": "c761db2d5d69",
-    "kind": "html",
-    "text": "<a href=\"#try-one-small-trip-before-relying-on-it\">Try one small trip before relying on it</a>",
+    "text": "Create your first grocery list",
     "pages": [
       "/blog/shared-grocery-list.html"
     ]
@@ -18990,6 +19296,30 @@
     ]
   },
   {
+    "id": "d2afbd9d2746",
+    "kind": "html",
+    "text": "Your family should not need another group chat to remember what to buy. Blurts is available on iPhone and Android: speak your groceries, organize the list and invite the people shopping with you.",
+    "pages": [
+      "/blog/shared-grocery-list.html"
+    ]
+  },
+  {
+    "id": "d461215586a8",
+    "kind": "text",
+    "text": "Yes. Blurts can recognize multiple items and quantities from a single recording.",
+    "pages": [
+      "/blog/shared-grocery-list.html"
+    ]
+  },
+  {
+    "id": "de503591c8dc",
+    "kind": "text",
+    "text": "Can I add several groceries in one voice recording?",
+    "pages": [
+      "/blog/shared-grocery-list.html"
+    ]
+  },
+  {
     "id": "de665125aba7",
     "kind": "html",
     "text": "For example, try “two cartons of milk, six apples, a loaf of bread, and dish soap.” Check the product names and quantities before shopping. The app groups items into sections such as Produce, Bakery, Dairy &amp; eggs, and Household &amp; personal care. These are broad supermarket categories, not aisle numbers for your particular store. A spoken list can still be misheard; seeing a plausible product name does not prove it was the product you meant.",
@@ -18998,17 +19328,17 @@
     ]
   },
   {
-    "id": "e3639fc48589",
-    "kind": "html",
-    "text": "Shared Grocery List with Voice Capture | Blurts",
+    "id": "e5e80d1621d2",
+    "kind": "text",
+    "text": "Can I add groceries while offline?",
     "pages": [
       "/blog/shared-grocery-list.html"
     ]
   },
   {
-    "id": "e5e80d1621d2",
+    "id": "e6dcdace455b",
     "kind": "text",
-    "text": "Can I add groceries while offline?",
+    "text": "Yes. Blurts separates a spoken list of products into individual grocery items.",
     "pages": [
       "/blog/shared-grocery-list.html"
     ]
@@ -19038,6 +19368,14 @@
     ]
   },
   {
+    "id": "ed944071ae52",
+    "kind": "html",
+    "text": "<span>By the Blurts team</span> <time datetime=\"2026-12-06\">December 6, 2026</time> <span>5 min read</span>",
+    "pages": [
+      "/blog/shared-grocery-list.html"
+    ]
+  },
+  {
     "id": "f717e8b102e3",
     "kind": "html",
     "text": "Confirm that both people have selected the same list.",
@@ -19046,11 +19384,20 @@
     ]
   },
   {
-    "id": "fa80fcd6e1a9",
+    "id": "fa088d0ca4ef",
     "kind": "html",
-    "text": "<a href=\"#one-shopping-trip-one-list-you-can-both-use\">One shopping trip, one list you can both use</a>",
+    "text": "Invite up to 20 shoppers.",
     "pages": [
       "/blog/shared-grocery-list.html"
+    ]
+  },
+  {
+    "id": "ff8bf3f88951",
+    "kind": "html",
+    "text": "Automatically organize items by category.",
+    "pages": [
+      "/blog/shared-grocery-list.html",
+      "/"
     ]
   },
   {
@@ -20538,6 +20885,14 @@
     "id": "e522a1da7c25",
     "kind": "text",
     "text": "Does one recording create only one task?",
+    "pages": [
+      "/blog/voice-to-tasks.html"
+    ]
+  },
+  {
+    "id": "eafc1d6baab9",
+    "kind": "html",
+    "text": "Shopping for your household? You can also <a href=\"/blog/shared-grocery-list.html\">create a shared grocery list by voice</a> and review the products before you shop.",
     "pages": [
       "/blog/voice-to-tasks.html"
     ]
@@ -25768,6 +26123,14 @@
     ]
   },
   {
+    "id": "5b929ec366eb",
+    "kind": "html",
+    "text": "<span>From the Blurts team</span> <span>Reviewed December 12, 2026</span>",
+    "pages": [
+      "/compare/"
+    ]
+  },
+  {
     "id": "74d2223e9d82",
     "kind": "html",
     "text": "Compare Blurts: 7 Task &amp; Voice App Comparisons",
@@ -26123,14 +26486,6 @@
     ]
   },
   {
-    "id": "27275f9fea32",
-    "kind": "text",
-    "text": "Blurts Features: Voice Tasks, Lens & Integrations",
-    "pages": [
-      "/features/"
-    ]
-  },
-  {
     "id": "2adb0e5870b8",
     "kind": "html",
     "text": "Keep your existing destination.",
@@ -26147,9 +26502,33 @@
     ]
   },
   {
+    "id": "304a90177781",
+    "kind": "html",
+    "text": "Blurts Features: Voice Tasks, Shared Groceries &amp; Integrations",
+    "pages": [
+      "/features/"
+    ]
+  },
+  {
+    "id": "3d96d805b1b4",
+    "kind": "text",
+    "text": "Blurts Features: Voice Tasks, Shared Groceries & Integrations",
+    "pages": [
+      "/features/"
+    ]
+  },
+  {
     "id": "3dd3926a30c2",
     "kind": "html",
     "text": "<a href=\"#capture\">Capture & organize</a> <a href=\"#integrations\">Integrations</a> <a href=\"#daily\">Your daily workflow</a> <a href=\"#account\">Account setup</a>",
+    "pages": [
+      "/features/"
+    ]
+  },
+  {
+    "id": "43dd098bf82f",
+    "kind": "text",
+    "text": "Explore Blurts voice task capture, shared grocery lists, smart task organization, daily planning, and integrations with your favorite productivity tools.",
     "pages": [
       "/features/"
     ]
@@ -26198,22 +26577,6 @@
     "id": "bcb1fa4f9443",
     "kind": "html",
     "text": "Connect the destination you use. Each guide explains account requirements, delivery behavior, and what stays separate.",
-    "pages": [
-      "/features/"
-    ]
-  },
-  {
-    "id": "c3a9232626d4",
-    "kind": "text",
-    "text": "Explore Blurts features for voice capture, task review, daily planning, and the tools where your work already lives.",
-    "pages": [
-      "/features/"
-    ]
-  },
-  {
-    "id": "d097d4a30cd0",
-    "kind": "html",
-    "text": "Blurts Features: Voice Tasks, Lens &amp; Integrations",
     "pages": [
       "/features/"
     ]
@@ -27964,9 +28327,9 @@
     ]
   },
   {
-    "id": "50363e784e91",
+    "id": "433883f8bc68",
     "kind": "html",
-    "text": "Remember it once. Shop together.",
+    "text": "Shared grocery list for families",
     "pages": [
       "/use-cases/"
     ]

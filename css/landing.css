@@ -314,3 +314,11 @@ footer a:hover { color: var(--ink) }
   .wv i { animation: none; height: 15px }
   .voice-demo[open] .result { animation: none }
 }
+
+/* Shared grocery list: static, accessible illustration (not an app screenshot). */
+.grocery-home{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.92fr);align-items:center;gap:clamp(28px,5vw,64px);padding-top:0}
+.grocery-home-copy{display:flex;flex-direction:column;align-items:flex-start;gap:22px;min-width:0}
+.grocery-home-benefits{padding-inline-start:1.2rem;margin:0;line-height:1.6;color:var(--ink)}
+.grocery-home-example{margin:0;min-width:0}.grocery-home-example figcaption{font-size:.8rem;font-weight:650;color:var(--muted);margin-bottom:12px}
+.grocery-example-list{margin-top:22px}.grocery-example-list .rtask{font-weight:600}.grocery-example-list .rsub{margin-bottom:3px}
+@media(max-width:760px){.grocery-home{grid-template-columns:1fr}.grocery-home .btn{white-space:normal}}
