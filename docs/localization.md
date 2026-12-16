@@ -4,9 +4,9 @@ Initially prepared December 6, 2026. The December 15 grocery collection builds o
 
 ## Scope
 
-English plus Spanish (`es`), German (`de`), Korean (`ko`), Japanese (`ja`), Russian (`ru`), French (`fr`), and Brazilian Portuguese (`pt-BR`). The 98 pages in each language produce 784 HTML files. The sitemap covers 760 URLs and excludes 24 OAuth and payment utility pages.
+English plus Spanish (`es`), German (`de`), Korean (`ko`), Japanese (`ja`), Russian (`ru`), French (`fr`), and Brazilian Portuguese (`pt-BR`). The 105 pages in each language produce 840 HTML files. The sitemap covers 816 URLs and excludes 24 OAuth and payment utility pages.
 
-The blog contains 87 articles in each language.
+The blog contains 94 articles in each language.
 
 - Seven Blurts competitor comparisons.
 - Fifteen feature/account guides, including the new shared grocery list guide.
@@ -15,7 +15,7 @@ The blog contains 87 articles in each language.
 - Ten articles on everyday attention, memory, task selection, creativity, and sleep timing.
 - Three articles on staying focused around AI and notifications.
 - Twenty [illustrated grocery guides](grocery-guides.md) linked to the shared grocery list feature.
-- Twenty [voice capture guides](voice-capture-guides.md) with spoken examples and interactive checklists.
+- Twenty-seven [voice capture guides](voice-capture-guides.md) with spoken examples and interactive checklists.
 
 The alternatives guides compare three or four close substitutes, explain tradeoffs, disclose Blurts authorship, and do not insert an unrelated Blurts recommendation. No similarity percentages or comparative performance measurements are invented. The research articles distinguish laboratory findings from everyday applications and retain sample sizes and study limitations. See `alternatives-research.md` and `brain-research.md` for sources and review notes.
 
@@ -34,6 +34,7 @@ Use Python 3.9 or newer; all build and validation scripts use the standard libra
 
 ```sh
 python3 scripts/check-content.py
+node scripts/check-analytics.mjs
 PYTHONDONTWRITEBYTECODE=1 python3 scripts/check-localization.py
 ```
 

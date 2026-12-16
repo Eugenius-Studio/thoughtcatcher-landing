@@ -387,6 +387,207 @@
           "dictate-grocery-quantities-and-pack-sizes"
         ],
         "guide": "shared-grocery-list"
+      },
+      {
+        "slug": "google-keep-vs-google-tasks-voice-notes",
+        "title": "Google Keep or Google Tasks? Where should a voice note go?",
+        "description": "One recording can contain a reference number, a dated follow-up and a shopping request. Sort the three without making duplicate reminders.",
+        "publishedAt": "2026-12-15",
+        "opening": "Keep the information you will want to look up in Google Keep. Put an action with a date in Google Tasks. If someone else might buy the item, put it on the shopping list they actually open. You can make all three decisions from one short recording.",
+        "sections": [
+          {
+            "heading": "Save the detail you might need again",
+            "paragraphs": [
+              "On Android, open a new text note in Keep and use the recording option in the note. Give it a searchable title such as “Lamp repair.” Check the spoken reference against the receipt. Letters and digits are the part you are least likely to reconstruct from memory."
+            ]
+          },
+          {
+            "heading": "Give the call one home",
+            "paragraphs": [
+              "In Google Tasks, create “Call the repair shop,” add Friday at ten and copy B17 into the details. If you already set a reminder on the note, check Tasks for an existing entry before creating another. If you capture the call with Blurts, first check the connected Google Tasks list. Blurts does not send the recording to Keep."
+            ]
+          },
+          {
+            "heading": "Test the split from the other end",
+            "paragraphs": [
+              "The next day, start in Tasks. Could you call without replaying the whole note? Now imagine the bulb purchase is complete. Tick it off in the shopping list. You should still have the ticket for the next repair. If you always open the same app for both jobs, keep the simpler setup."
+            ]
+          }
+        ],
+        "voiceExample": "The lamp ticket is B17. Call the repair shop on Friday at ten. Pick up two warm white bulbs.",
+        "illustration": "keep",
+        "checklist": {
+          "title": "Three places to check",
+          "lines": [
+            {
+              "text": "Keep finds the ticket when you search for the lamp.",
+              "icon": "check"
+            },
+            {
+              "text": "Tasks shows one dated call with the number.",
+              "icon": "search"
+            },
+            {
+              "text": "The shopper sees two warm white bulbs.",
+              "icon": "clock"
+            }
+          ]
+        },
+        "faqs": [
+          {
+            "q": "Do I need a separate task for every note?",
+            "a": "Only create one when there is an action to take. A warranty number on its own can stay in the note."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Google Keep",
+            "url": "https://support.google.com/keep/answer/2888246?co=GENIE.Platform%3DAndroid&hl=en"
+          },
+          {
+            "label": "Google Tasks",
+            "url": "https://support.google.com/tasks/answer/7675838?co=GENIE.Platform%3DAndroid&hl=en"
+          }
+        ],
+        "sourceNote": "These exercises draw on the sources below. We have not tested the examples on a device.",
+        "related": [
+          "alternatives-to-google-keep",
+          "google-tasks-integration"
+        ],
+        "guide": "voice-to-tasks"
+      },
+      {
+        "slug": "microsoft-to-do-vs-planner-voice-tasks",
+        "title": "Microsoft To Do or Planner? Where should a spoken follow-up go?",
+        "description": "Choose a destination for a personal reminder, a flagged Outlook email or a team task. Check who can see and finish each one before you record more.",
+        "publishedAt": "2026-12-15",
+        "opening": "A reminder to check a delivery can belong to you alone. A request to approve a delivery date may need a teammate’s name and a shared record. Decide who must be able to close the item before choosing the microphone.",
+        "sections": [
+          {
+            "heading": "Keep a reply next to the email",
+            "paragraphs": [
+              "If the request arrived in your primary Outlook mailbox, flag it and check the Flagged Email list in Microsoft To Do with the same supported account. Enable that list if needed. A shared mailbox is a poor test for this feature. For a private follow-up with no email, a personal To Do list may be enough."
+            ]
+          },
+          {
+            "heading": "Send team work to the right plan",
+            "paragraphs": [
+              "For a team decision, choose the plan and the bucket where the team reviews deliveries. In Blurts, connect Microsoft Planner with a work or school account and select that destination. Open Planner after capture. Check the task and explicitly confirm the assignee. Speaking Jo’s name alone is no proof of assignment."
+            ]
+          },
+          {
+            "heading": "Check for a second view of the same work",
+            "paragraphs": [
+              "Planner tasks assigned to you can also appear in To Do under Assigned to me when connected. Open the task and check the plan before making a copy. Blurts delivers new tasks to Planner. Make later changes in Planner and verify them there."
+            ]
+          }
+        ],
+        "voiceExample": "Ask Jo to confirm the delivery window for the exhibition. Check the answer before booking the van.",
+        "illustration": "board",
+        "checklist": {
+          "title": "Before booking the van",
+          "lines": [
+            {
+              "text": "The delivery task is in the team’s plan.",
+              "icon": "check"
+            },
+            {
+              "text": "The person responsible can see the request.",
+              "icon": "search"
+            },
+            {
+              "text": "My private booking reminder is still open.",
+              "icon": "clock"
+            }
+          ]
+        },
+        "faqs": [
+          {
+            "q": "Can I send a Blurts recording directly to Microsoft To Do?",
+            "a": "The supported Microsoft destination is Planner. If you only use To Do, add your personal reminder there and skip the team setup."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Microsoft To Do",
+            "url": "https://support.microsoft.com/en-us/todo/using-microsoft-to-do-with-flagged-email-from-outlook"
+          },
+          {
+            "label": "Microsoft Planner",
+            "url": "https://support.microsoft.com/en-us/planner/training/manage-your-tasks-in-microsoft-planner"
+          }
+        ],
+        "sourceNote": "These exercises draw on the sources below. We have not tested the examples on a device.",
+        "related": [
+          "alternatives-to-microsoft-to-do",
+          "microsoft-planner-integration"
+        ],
+        "guide": "voice-to-tasks"
+      },
+      {
+        "slug": "todoist-ramble-correct-a-task",
+        "title": "How to correct a task mid-sentence in Todoist Ramble",
+        "description": "Try three short dictations to fix a date, separate two actions and remove an unwanted suggestion before adding tasks in Todoist.",
+        "publishedAt": "2026-12-15",
+        "opening": "Open Ramble from the waveform in Quick Add. Say a complete action and wait for a suggestion. Todoist describes a live preview where you can revise a task as you speak. The exercises below give you specific things to check before you accept it.",
+        "sections": [
+          {
+            "heading": "Change only the date",
+            "paragraphs": [
+              "Start with one disposable task. Say the first sentence below, wait until it appears and then make the correction. Find the scheduling field. You want a single call on Thursday. If Tuesday survives in the date field, fix the task manually before relying on it."
+            ]
+          },
+          {
+            "heading": "Listen for the second job",
+            "paragraphs": [
+              "Next try “Ask Lee for the final proof. Send the approved file to Jo.” These actions finish at different times. Check that you can complete the request without closing the delivery. Lee and Jo are recipients in this example. If you need an assignee, verify the assignment separately in the shared project."
+            ]
+          },
+          {
+            "heading": "Remove one suggestion without losing the others",
+            "paragraphs": [
+              "In a fresh trial, add “Order sample paper,” then tell Ramble to remove that suggestion. Check what disappeared. If the add button is unavailable, look for an actual suggested task. A microphone test or a removed suggestion can leave an empty preview. Finish with the add control on your device and inspect the saved list."
+            ]
+          }
+        ],
+        "voiceExample": "Call the printer Tuesday at ten. Actually, make that Thursday at ten.",
+        "illustration": "correct",
+        "checklist": {
+          "title": "Check the preview before saving",
+          "lines": [
+            {
+              "text": "One printer call, on Thursday at ten",
+              "icon": "check"
+            },
+            {
+              "text": "Two separate jobs for the proof and the file",
+              "icon": "search"
+            },
+            {
+              "text": "No extra task for the spoken correction",
+              "icon": "clock"
+            }
+          ]
+        },
+        "faqs": [
+          {
+            "q": "What if I already saved the wrong date?",
+            "a": "Open the saved task and edit its date. Dictating the whole request again risks a duplicate. Delete only the practice tasks you created."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Todoist · Ramble",
+            "url": "https://www.todoist.com/help/todoist/todoist-and-ai/dictate-to-add-tasks-with-ramble-P1Raq7vVF"
+          }
+        ],
+        "sourceNote": "",
+        "related": [
+          "blurts-vs-todoist",
+          "multiple-tasks-one-voice-note"
+        ],
+        "guide": "voice-to-tasks",
+        "notice": "This walkthrough follows the official instructions. We haven’t run a live device test. Use the checks below to verify the result on your setup."
       }
     ]
   },
@@ -783,6 +984,83 @@
           "capture-tasks-and-groceries-by-voice"
         ],
         "guide": "voice-to-tasks"
+      },
+      {
+        "slug": "homepod-shared-grocery-list-iphone",
+        "title": "How to add groceries by HomePod and check them on another iPhone",
+        "description": "Set up a shared iCloud Reminders list and use one test item to find out whether Siri, your HomePod profile or list sharing needs attention.",
+        "publishedAt": "2026-12-15",
+        "opening": "Start with the two phones. If a manually added item fails to reach the shopper, changing your Siri phrase will not solve the problem. This walkthrough uses Apple Reminders and the HomePod owner’s voice profile.",
+        "sections": [
+          {
+            "heading": "Prove the list is shared",
+            "paragraphs": [
+              "Both people need iCloud Reminders enabled under their own Apple Accounts. On the first iPhone, open a list with a distinctive name like Saturday Market. Use Share to invite the shopper to collaborate. After acceptance, add a lemon by hand. Ask the shopper to mark it complete and check that change on your phone."
+            ]
+          },
+          {
+            "heading": "Check the speaker’s voice profile",
+            "paragraphs": [
+              "On the speaker’s Wi-Fi network, open Home on the iPhone of the person speaking. In Home Settings, select that person under People. Check voice recognition and enable personal content or personal requests for that HomePod. Only enable access you want on a shared speaker. Say the list name and check the speaker owner’s phone first."
+            ]
+          },
+          {
+            "heading": "Find the first place the item went missing",
+            "paragraphs": [
+              "If the milk is missing on your phone, search other lists and repeat the request on the iPhone only after checking for duplicates. If the iPhone works and HomePod does not, revisit the voice profile. If your phone has the right entry, compare the shared invitation and list on the shopper’s phone."
+            ]
+          }
+        ],
+        "voiceExample": "Siri, add two cartons of oat milk to my Saturday Market list.",
+        "illustration": "speaker",
+        "checklist": {
+          "title": "Follow one item through the kitchen",
+          "lines": [
+            {
+              "text": "The manual lemon test worked both ways.",
+              "icon": "check"
+            },
+            {
+              "text": "The oat milk is in Saturday Market on the first iPhone.",
+              "icon": "search"
+            },
+            {
+              "text": "The other shopper sees the correct quantity.",
+              "icon": "clock"
+            }
+          ]
+        },
+        "faqs": [
+          {
+            "q": "Does everyone need a HomePod profile?",
+            "a": "Someone who only reads the shared list on an iPhone needs access to that list. Set up a personal voice profile for each person who wants to make personal requests on the speaker."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Apple · HomePod",
+            "url": "https://support.apple.com/guide/homepod/add-and-manage-profiles-r245688v9hlx/homepod"
+          },
+          {
+            "label": "Apple · Siri",
+            "url": "https://support.apple.com/guide/homepod/make-personal-content-requests-apde0a4edb55/homepod"
+          },
+          {
+            "label": "Apple · iCloud",
+            "url": "https://support.apple.com/en-gb/guide/iphone/iph2a8f9121e/27/ios/27"
+          },
+          {
+            "label": "Apple · Reminders",
+            "url": "https://support.apple.com/guide/iphone/create-reminders-iph88463e18/27/ios/27"
+          }
+        ],
+        "sourceNote": "Use a Siri language supported by your HomePod. The shopping list in this example belongs to Apple Reminders.",
+        "related": [
+          "add-groceries-by-voice-while-cooking",
+          "voice-assistant-adds-to-wrong-shopping-list"
+        ],
+        "guide": "shared-grocery-list",
+        "notice": "This walkthrough follows the official instructions. We haven’t run a live device test. Use the checks below to verify the result on your setup."
       }
     ]
   },
@@ -1139,6 +1417,138 @@
           "capture-tasks-by-voice-on-a-walk"
         ],
         "guide": "voice-to-tasks"
+      },
+      {
+        "slug": "stop-working-before-a-task-feels-perfect",
+        "title": "Why is it so hard to stop working before a task feels perfect?",
+        "description": "A slide still looks wrong and your next meeting starts in five minutes. Try a stopping rule that preserves your place without another round of polishing.",
+        "publishedAt": "2026-12-15",
+        "opening": "You promised a draft. Somewhere along the way, the question changed from “Can Jo check these prices?” to “Would I show this to a customer?” Those are two different deadlines. Write down who needs the work next and what they need to decide.",
+        "sections": [
+          {
+            "heading": "Name the risk of stopping",
+            "paragraphs": [
+              "An unverified price could mislead Jo. Uneven margins can wait. Mark the price as provisional and put the layout on a separate list. If the next reader needs verified numbers, hold the file and send a question instead. A stopping rule should protect the person relying on your work."
+            ]
+          },
+          {
+            "heading": "Give yourself a way back",
+            "paragraphs": [
+              "In four studies, Leroy and Glomb found that planning how to resume interrupted work helped people focus on the intervening task under time pressure. The studies examined interruptions. They cannot tell you whether perfectionism explains your evening. Try recording one return instruction while the details are fresh."
+            ]
+          },
+          {
+            "heading": "Run the test when you return",
+            "paragraphs": [
+              "Hide the slides and read yesterday’s note. Can you open the right invoice and make a decision without rereading the deck? If you still have to hunt, add the file location next time. If a price was wrong, change the checking rule. Another hour spent choosing fonts would have fixed neither problem."
+            ]
+          }
+        ],
+        "voiceExample": "Slide four needs the shipping quote. Tomorrow at nine, compare it with the invoice before sending Jo the draft.",
+        "illustration": "slides",
+        "checklist": {
+          "title": "Can I leave this draft here?",
+          "lines": [
+            {
+              "text": "The next reader can tell what is provisional.",
+              "icon": "check"
+            },
+            {
+              "text": "I know which file and figure to check.",
+              "icon": "search"
+            },
+            {
+              "text": "I have time set aside to reopen it.",
+              "icon": "clock"
+            }
+          ]
+        },
+        "faqs": [
+          {
+            "q": "What if something still feels off?",
+            "a": "Describe one possible error and how to detect it. If you cannot name one, set a later review time and close the file."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Leroy & Glomb",
+            "url": "https://pubsonline.informs.org/doi/10.1287/orsc.2017.1184"
+          },
+          {
+            "label": "Masicampo & Baumeister",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/21688924/"
+          }
+        ],
+        "sourceNote": "This example is a practice exercise inspired by the reading below.",
+        "related": [
+          "why-your-brain-keeps-unfinished-tasks-in-mind",
+          "why-your-brain-struggles-to-return-after-interruptions"
+        ],
+        "guide": "voice-to-tasks"
+      },
+      {
+        "slug": "evening-voice-note-morning-handoff",
+        "title": "How to hand off work when your teammate starts before you wake up",
+        "description": "Leave an evening voice note that turns into a usable morning handoff. Give your teammate a decision, a working file and a way forward if you are offline.",
+        "publishedAt": "2026-12-15",
+        "opening": "Imagine opening a message at seven in the morning that says “Proposal nearly ready.” You have the client call in an hour. Which version can you open? Can you send it? Write tonight’s handoff around those two questions.",
+        "sections": [
+          {
+            "heading": "Separate your reminder from their request",
+            "paragraphs": [
+              "Record a messy first pass in a private place. Pull out the one decision your teammate owns. Keep your reminders about chasing a supplier and checking the budget on your own list. Before sharing anything, remove private commentary and confirm that the recipient can open the file."
+            ]
+          },
+          {
+            "heading": "Leave a fallback they can use",
+            "paragraphs": [
+              "Try this message. “Please check the cover of Proposal 7 in the team folder before your 8 a.m. call. Prices are pending. If the quote is missing, show the cover and timeline only. Please leave your decision in the file.” For different time zones, include the date and local zone of the call."
+            ]
+          },
+          {
+            "heading": "Close the loop on your next shift",
+            "paragraphs": [
+              "Open the shared file first. If Jo already approved the cover, check off that item and continue with the quote. Agree where to record decisions so a private voice reminder never becomes the team’s only record. GitLab’s distributed team documents a similar preference for written communication across time zones."
+            ]
+          }
+        ],
+        "voiceExample": "I’ll call the supplier. Jo can review proposal seven in the team folder and approve the cover before the client call.",
+        "illustration": "shift",
+        "checklist": {
+          "title": "The morning reader needs three things",
+          "lines": [
+            {
+              "text": "A link to the current version",
+              "icon": "check"
+            },
+            {
+              "text": "One decision with a clear owner",
+              "icon": "search"
+            },
+            {
+              "text": "A safe next step if nobody replies",
+              "icon": "clock"
+            }
+          ]
+        },
+        "faqs": [
+          {
+            "q": "What if we share errands instead of projects?",
+            "a": "Leave a cutoff and a backup. “If the bakery hasn’t confirmed by nine, buy rolls on your way home. Mark them off in our shared list.”"
+          }
+        ],
+        "sources": [
+          {
+            "label": "GitLab",
+            "url": "https://handbook.gitlab.com/handbook/engineering/devops/verify/pipeline-authoring/"
+          }
+        ],
+        "sourceNote": "This example is a practice exercise inspired by the reading below.",
+        "related": [
+          "why-your-brain-likes-tasks-at-night",
+          "multiple-tasks-one-voice-note"
+        ],
+        "guide": "voice-to-tasks"
       }
     ]
   },
@@ -1211,8 +1621,8 @@
           }
         ],
         "related": [
-          "voice-shopping-list-splits-items",
-          "capture-tasks-and-groceries-by-voice"
+          "homepod-shared-grocery-list-iphone",
+          "voice-assistant-adds-to-wrong-shopping-list"
         ],
         "guide": "shared-grocery-list"
       },
@@ -1508,6 +1918,74 @@
         "related": [
           "add-tasks-by-voice-iphone-siri-reminders",
           "add-groceries-by-voice-while-cooking"
+        ],
+        "guide": "shared-grocery-list"
+      },
+      {
+        "slug": "things-3-android-shared-shopping-list",
+        "title": "How to share a household list with Android when you use Things 3",
+        "description": "Keep your personal projects in Things and share the errands that either person can finish. Try one small shopping trip before moving a whole list.",
+        "publishedAt": "2026-12-15",
+        "opening": "Sharing a list from Things sends a text copy. It cannot show you which items the other person just bought. Keep one private reminder in Things and give the household a single editable shopping list that both phones can reach.",
+        "sections": [
+          {
+            "heading": "Choose what leaves your planner",
+            "paragraphs": [
+              "Suppose your weekend project contains a gift idea, a budget and three ingredients. Create a fresh shopping list containing only the ingredients. Copy the selected text or enter the three items by hand. Preview the text before sharing so your private notes stay private."
+            ]
+          },
+          {
+            "heading": "Choose one place for both shoppers",
+            "paragraphs": [
+              "For an ongoing list, create a checklist in Google Keep and add the other shopper as a collaborator. For a single trip in Blurts, open Groceries, choose the list and share its invitation. Have the Android shopper open that same list. Neither route creates a live connection to Things."
+            ]
+          },
+          {
+            "heading": "Keep the next trip simple",
+            "paragraphs": [
+              "In Things, leave one action such as “Review the shared list before leaving.” Avoid recreating every ingredient there. If cream is unavailable, leave it unchecked in the shared list and agree on a substitute. For another Blurts trip, check which list is active and invite your shopper again."
+            ]
+          }
+        ],
+        "voiceExample": "I’ll collect the cake. We need lemons, sugar and two cartons of cream. Either of us can buy those.",
+        "illustration": "phones",
+        "checklist": {
+          "title": "A two-phone test before leaving",
+          "lines": [
+            {
+              "text": "The Android shopper adds sugar.",
+              "icon": "check"
+            },
+            {
+              "text": "The iPhone shopper checks off the lemons.",
+              "icon": "search"
+            },
+            {
+              "text": "Both phones still show two cartons of cream.",
+              "icon": "clock"
+            }
+          ]
+        },
+        "faqs": [
+          {
+            "q": "Can I send a text copy just once?",
+            "a": "Yes, when one person is doing the entire shop. Agree that the recipient owns the copy and send any later changes directly to that person."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Things 3",
+            "url": "https://culturedcode.com/things/support/articles/2803566/"
+          },
+          {
+            "label": "Google Keep",
+            "url": "https://support.google.com/keep/answer/6101196?hl=en"
+          }
+        ],
+        "sourceNote": "These exercises draw on the sources below. We have not tested the examples on a device.",
+        "related": [
+          "alternatives-to-things-3",
+          "shared-grocery-list-iphone-android"
         ],
         "guide": "shared-grocery-list"
       }

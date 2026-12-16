@@ -331,6 +331,10 @@
         ],
         "note": "Inspect transferred content and access before deleting originals."
       }
+    ],
+    "related": [
+      "google-keep-vs-google-tasks-voice-notes",
+      "google-tasks-integration"
     ]
   },
   {
@@ -663,6 +667,10 @@
         ],
         "note": "Retain originals until necessary details are accounted for."
       }
+    ],
+    "related": [
+      "microsoft-to-do-vs-planner-voice-tasks",
+      "microsoft-planner-integration"
     ]
   },
   {
@@ -843,6 +851,10 @@
           }
         ]
       }
+    ],
+    "related": [
+      "things-3-android-shared-shopping-list",
+      "shared-grocery-list-iphone-android"
     ]
   }
 ]

@@ -20,10 +20,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&amp;family=Instrument+Sans:ital,wght@0,400..700;1,400..700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/tokens.css">
-<link rel="stylesheet" href="/css/content.css?v=daaee5ce32">
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-9QP1NHP4F2">
+<link rel="stylesheet" href="/css/content.css?v=aa804d5e6b">
+<script src="/js/analytics.js">
 </script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-9QP1NHP4F2');</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Blurts에서 할 일 수정, 완료, 다시 열기 및 삭제하기", "description": "Blurts의 할 일 편집기, 완료 조작, 실행 취소, 연결된 전송 대상의 명확한 동작을 활용해 기록한 할 일을 정확하게 유지하세요.", "datePublished": "2026-11-09T12:00:00-05:00", "dateModified": "2026-12-12T12:00:00-05:00", "mainEntityOfPage": "https://blurts.app/ko/blog/edit-complete-tasks.html", "author": {"@type": "Organization", "name": "Blurts 팀", "url": "https://blurts.app/ko/"}, "publisher": {"@type": "Organization", "name": "Blurts", "url": "https://blurts.app/ko/"}, "inLanguage": "ko", "articleSection": "기능 안내"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://blurts.app/ko/"}, {"@type": "ListItem", "position": 2, "name": "블로그", "item": "https://blurts.app/ko/blog/"}, {"@type": "ListItem", "position": 3, "name": "Blurts에서 할 일 수정, 완료, 다시 열기 및 삭제하기", "item": "https://blurts.app/ko/blog/edit-complete-tasks.html"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "직접 타이핑해서 수정할 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 편집기에는 제목과 설명을 입력하는 텍스트 필드가 있어요. 그렇다고 타이핑으로 새 할 일을 만드는 별도 기록 화면이 있다는 뜻은 아니에요."}}, {"@type": "Question", "name": "실수로 다른 할 일을 완료하면 어떻게 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "잠시 나타나는 Undo를 누르거나 완료 섹션을 열어 항목을 다시 미완료로 전환하세요."}}, {"@type": "Question", "name": "Notion에서 변경하면 자동으로 Blurts에 반영되나요?", "acceptedAnswer": {"@type": "Answer", "text": "여기서는 역방향 동기화를 보장하지 않아요. 설명된 흐름은 연결이 성공하는 경우 Blurts에서 연결된 전송 대상으로 보내는 업데이트예요."}}]}</script>
@@ -60,7 +59,7 @@ function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.key
 <div class="menu-links"><a href="/ko/use-cases/">활용 사례</a> <a href="/ko/features/#integrations">연동</a> <a href="/ko/blog/#voice">음성 입력 가이드</a> <a href="/ko/blog/#groceries">장보기 목록</a> <a href="/ko/blog/#focus">집중과 주의</a> <a href="/ko/blog/#alternatives">대체 앱</a> <a href="/ko/blog/#brain">뇌와 행동</a> <a href="/ko/blog/#guides">실용 가이드</a> <a href="/ko/#how">사용 방법</a> <a href="/ko/#lang">언어</a> <a href="/ko/#price">요금</a> <a href="/ko/#qs">질문</a></div>
 </details>
 </div>
-<a class="site-cta" href="/ko/#start" onclick="gtag(&#x27;event&#x27;,&#x27;click&#x27;,{event_category:&#x27;Nav&#x27;,event_label:&#x27;Get Blurts&#x27;});">Blurts 다운로드</a>
+<a class="site-cta" href="/ko/#start">Blurts 다운로드</a>
 </nav>
 </header>
 <main id="main" class="content-wrap">
@@ -157,9 +156,13 @@ function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.key
 <p>여기서는 역방향 동기화를 보장하지 않아요. 설명된 흐름은 연결이 성공하는 경우 Blurts에서 연결된 전송 대상으로 보내는 업데이트예요.</p>
 </section>
 <div class="article-cta">
-<h2>지금 떠오른 생각 하나로 시작해 보세요.</h2>
+<h2>Blurts에서 음성 입력 사용해 보기</h2>
 <p>실제로 해야 하는 일 하나로 시작하세요. 결과를 확인하고 이 흐름이 일상에 맞는지 판단해 보세요.</p>
-<a href="/ko/#start">Blurts 다운로드</a>
+<p><a class="guide-link" data-product-link="voice-to-tasks" href="/ko/blog/voice-to-tasks.html">Blurts의 음성 입력 방법</a></p>
+<div class="store-choices">
+<a href="https://apps.apple.com/us/app/blurts-voice-to-any-task-app/id6759391044">App Store</a>
+<a href="https://play.google.com/store/apps/details?id=com.blurts.app">Google Play</a>
+</div>
 </div>
 </div>
 <aside class="article-toc" aria-label="이 페이지에서">
