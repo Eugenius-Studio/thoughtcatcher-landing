@@ -45,7 +45,8 @@ for group in voice_groups:
     for p in group['posts']:
         p['category'] = 'Voice capture guides'
         p['tone'] = group['tone']
-        p['sourceNote'] = 'The Reddit discussion illustrates one person’s experience. The example above is a practice exercise. Features and menus can vary by device and app version.'
+        if 'sourceNote' not in p:
+            p['sourceNote'] = 'The Reddit discussion illustrates one person’s experience. The example above is a practice exercise. Features and menus can vary by device and app version.'
         voices.append(p)
 VOICE_STYLE = '/css/voice.css?v=' + hashlib.sha256((ROOT/'css/voice.css').read_bytes()).hexdigest()[:10]
 articles = comparisons + features + alternatives + brain + focus + groceries + voices
@@ -83,7 +84,7 @@ LOGO = '<svg viewBox="0 0 48 48" aria-hidden="true"><g fill="var(--orange)"><rec
 
 def header(current=''):
     links = ''.join(f'<a href="{url}"' + (' aria-current="page"' if current == url else '') + f'>{label}</a>' for url, label in [('/features/', 'Features'), ('/compare/', 'Compare'), ('/blog/', 'Blog')])
-    return '<header class="site-header"><nav class="site-nav" aria-label="Primary"><a class="site-brand" href="/" aria-label="Blurts home">' + LOGO + 'blurts</a><div class="site-links">' + links + '<details class="site-menu"><summary>Explore<svg class="menu-caret" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="menu-links"><a href="/use-cases/">Use cases</a><a href="/features/#integrations">Integrations</a><a href="/blog/#voice">Voice capture guides</a><a href="/blog/#groceries">Grocery lists</a><a href="/blog/#focus">Focus &amp; attention</a><a href="/blog/#alternatives">App alternatives</a><a href="/blog/#brain">Brain &amp; behavior</a><a href="/blog/#guides">Practical guides</a><a href="/#how">How it works</a><a href="/#lang">Languages</a><a href="/#price">Pricing</a><a href="/#qs">Questions</a></div></details></div><a class="site-cta" href="/#start" onclick="gtag(\'event\',\'click\',{event_category:\'Nav\',event_label:\'Get Blurts\'});">Get Blurts</a></nav></header>'
+    return '<header class="site-header"><nav class="site-nav" aria-label="Primary"><a class="site-brand" href="/" aria-label="Blurts home">' + LOGO + 'blurts</a><div class="site-links">' + links + '<details class="site-menu"><summary>Explore<svg class="menu-caret" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="menu-links"><a href="/use-cases/">Use cases</a><a href="/features/#integrations">Integrations</a><a href="/blog/#voice">Voice capture guides</a><a href="/blog/#groceries">Grocery lists</a><a href="/blog/#focus">Focus &amp; attention</a><a href="/blog/#alternatives">App alternatives</a><a href="/blog/#brain">Brain &amp; behavior</a><a href="/blog/#guides">Practical guides</a><a href="/#how">How it works</a><a href="/#lang">Languages</a><a href="/#price">Pricing</a><a href="/#qs">Questions</a></div></details></div><a class="site-cta" href="/#start">Get Blurts</a></nav></header>'
 
 def integration(p):
     return any(t in p['slug'] for t in ('notion', 'google-tasks', 'microsoft-planner'))
@@ -126,8 +127,7 @@ def head(title, desc, path, kind='website', extra=''):
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&amp;family=Instrument+Sans:ital,wght@0,400..700;1,400..700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/tokens.css"><link rel="stylesheet" href="/css/content.css?v={CSS_VERSION}">
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-9QP1NHP4F2"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag('js',new Date());gtag('config','G-9QP1NHP4F2');</script>
+<script src="/js/analytics.js"></script>
 {extra}</head><body class="editorial"><a class="site-skip" href="#main">Skip to content</a>{header(path)}'''
 
 def card(p):
@@ -178,6 +178,21 @@ def decision_table(p):
 def figure(image):
     layout = 'screenshot screenshot-wide' if image.get('width',1206) > image.get('height',2622) else 'screenshot'
     return f'<figure class="{layout}"><a href="{image["src"]}" aria-label="Open full-size screenshot"><img src="{image["src"]}" alt="{E(image["alt"])}" width="{image.get("width",1206)}" height="{image.get("height",2622)}" loading="lazy" decoding="async"></a><figcaption>{E(image["caption"])}</figcaption></figure>'
+
+def product_links(p):
+    """Offer a relevant example and two direct store links after the article."""
+    grocery = p in groceries or p['slug']==GROCERY_HUB or p.get('guide')==GROCERY_HUB
+    dest = GROCERY_HUB if grocery else 'voice-to-tasks'
+    heading = 'Try voice capture in Blurts'
+    sentence = ('Open Groceries, say three items and invite the person who shops with you.' if grocery else
+                'Start with something you actually need to do. Review the result and decide whether the workflow fits your day.')
+    label = 'Read the shared grocery list guide' if grocery else 'How voice capture works in Blurts'
+    guide = '' if dest == p['slug'] or p.get('voiceExample') or p in groceries else (
+        f'<p><a class="guide-link" data-product-link="{dest}" href="/blog/{dest}.html">{label}</a></p>')
+    return (f'<div class="article-cta"><h2>{heading}</h2><p>{sentence}</p>{guide}'
+            '<div class="store-choices">'
+            '<a href="https://apps.apple.com/us/app/blurts-voice-to-any-task-app/id6759391044">App Store</a>'
+            '<a href="https://play.google.com/store/apps/details?id=com.blurts.app">Google Play</a></div></div>')
 
 def article(p):
     path = href(p)
@@ -235,25 +250,22 @@ def article(p):
     output += '<section class="faq" aria-labelledby="questions"><h2 id="questions">Common questions</h2>'+''.join('<h3>'+E(f['q'])+'</h3><p>'+md(f['a'])+'</p>' for f in faqs)+'</section>'
     if p.get('sources'):
         source_note=p.get('sourceNote','Reviewed '+date_label(updated)+'. Product plans and availability can change.')
-        output += '<section class="sources"><h2>Sources & further reading</h2><p>'+md(source_note)+'</p><ul>'+''.join('<li><a href="'+E(s['url'])+'">'+E(s['label'])+'</a></li>' for s in p['sources'] if s['url'].startswith(('https://','/')))+'</ul></section>'
+        note_html = '<p>'+md(source_note)+'</p>' if source_note else ''
+        output += '<section class="sources"><h2>Sources & further reading</h2>'+note_html+'<ul>'+''.join('<li><a href="'+E(s['url'])+'">'+E(s['label'])+'</a></li>' for s in p['sources'] if s['url'].startswith(('https://','/')))+'</ul></section>'
     if p.get('competitor'):
         output += '<p class="sources">Written by the Blurts team. Competitor details come from the official sources above; the examples are evaluation suggestions, not benchmark results.</p>'
     if p.get('voiceExample'):
         guide_link = ('<a href="/blog/shared-grocery-list.html">Read the shared grocery list guide</a>'
                       if p['guide'] == GROCERY_HUB else '<a href="/blog/voice-to-tasks.html">How voice capture works in Blurts</a>')
-        output += ('<div class="voice-more"><a href="/">Explore the Blurts voice to-do list app</a>'
+        output += (f'<div class="voice-more" data-product-link="{p["guide"]}"><a href="/">Explore the Blurts voice to-do list app</a>'
                    +guide_link+'<a href="/blog/#voice">Browse all voice guides</a></div>')
     elif p in groceries:
-        output += ('<div class="market-next"><a href="/blog/shared-grocery-list.html">Read the shared grocery list guide</a>'
+        output += ('<div class="market-next" data-product-link="shared-grocery-list"><a href="/blog/shared-grocery-list.html">Read the shared grocery list guide</a>'
                    '<a href="/blog/#groceries">Browse all grocery articles</a></div>')
     elif p['slug']==GROCERY_HUB:
-        output += ('<div class="article-cta"><h2>Start a shared grocery list</h2>'
-                   '<p>Open Groceries, say three items and invite the person who shops with you.</p>'
-                   '<a href="https://apps.apple.com/us/app/blurts-voice-to-any-task-app/id6759391044">iPhone</a> '
-                   '<a href="https://play.google.com/store/apps/details?id=com.blurts.app">Android</a></div>'
-                   '<div class="market-next"><a href="/blog/#groceries">Browse all grocery articles</a></div>')
-    elif p.get('cta',True):
-        output += '<div class="article-cta"><h2>Try one real thought.</h2><p>Start with something you actually need to do. Review the result and decide whether the workflow fits your day.</p><a href="/#start">Get Blurts</a></div>'
+        output += '<div class="market-next"><a href="/blog/#groceries">Browse all grocery articles</a></div>'
+    if p.get('cta', True) or p in brain or p in focus or p in groceries or p in voices:
+        output += product_links(p)
     output += '</div><aside class="article-toc" aria-label="On this page"><strong>On this page</strong><ol>'+''.join('<li><a href="#'+i+'">'+E(t)+'</a></li>' for i,t in toc)+'</ol></aside></div></article>'
     related_map = {
       'sign-in-with-apple':['google-tasks-integration','blurts-vs-apple-reminders'],
@@ -271,7 +283,7 @@ def article(p):
       'blurts-vs-microsoft-to-do':['microsoft-planner-integration','voice-to-tasks']}
     editorial_peers = [x['slug'] for x in (alternatives if p in alternatives else focus if p in focus else brain) if x['slug']!=p['slug']] if p in alternatives or p in brain or p in focus else []
     wanted = p.get('related', editorial_peers or related_map.get(p['slug'],['voice-to-tasks','lens-task-filters','edit-complete-tasks']))
-    related = [x for k in wanted for x in articles if x['slug']==k and x['slug']!=p['slug']][:2]
+    related = [x for k in wanted for x in articles+GUIDES if x['slug']==k and x['slug']!=p['slug']][:2]
     output += '<section class="related"><h2>Keep exploring</h2>'+cards(related)+'</section></main>'+footer()+'</body></html>'
     write(path,output)
 

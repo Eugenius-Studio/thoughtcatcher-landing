@@ -55,6 +55,12 @@ for lang in L.LANGUAGES:
         if path.endswith('/'): file=file/'index.html'
         if not file.exists(): errors.append(f'Missing page: {route}'); continue
         raw=file.read_text(); tree=L.Parser(raw).root; ns=list(L.nodes(tree)); all_pages[route]=(tree,ns)
+        trackers=[n for n in ns if n.tag=='script' and n.attrs.get('src')=='/js/analytics.js']
+        if len(trackers)!=(0 if path=='/connection/notion.html' else 1) or 'googletagmanager.com' in raw:
+            errors.append(f'{route}: incorrect production analytics loader')
+        if path.startswith('/blog/') and path.endswith('.html') and 'id6759391044' in raw:
+            if 'com.blurts.app' not in raw or "Blog Post - Download iOS" in raw:
+                errors.append(f'{route}: missing or duplicate store tracking')
         html=next((n for n in ns if n.tag=='html'),None)
         if not html or html.attrs.get('lang')!=lang: errors.append(f'{route}: wrong document language')
         ids=[n.attrs['id'] for n in ns if n.attrs.get('id')]

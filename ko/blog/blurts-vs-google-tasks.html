@@ -20,10 +20,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&amp;family=Instrument+Sans:ital,wght@0,400..700;1,400..700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/tokens.css">
-<link rel="stylesheet" href="/css/content.css?v=daaee5ce32">
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-9QP1NHP4F2">
+<link rel="stylesheet" href="/css/content.css?v=aa804d5e6b">
+<script src="/js/analytics.js">
 </script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-9QP1NHP4F2');</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Blurts와 Google Tasks 비교: Google 작업 흐름을 유지하면서 생각 기록하기", "description": "할 일 기록, Gmail 및 Calendar 작업 흐름, 계정 요구 사항, 일상적인 검토를 기준으로 Blurts와 Google Tasks 및 Gemini를 비교해 보세요.", "datePublished": "2026-11-09T12:00:00-05:00", "dateModified": "2026-12-12T12:00:00-05:00", "mainEntityOfPage": "https://blurts.app/ko/blog/blurts-vs-google-tasks.html", "author": {"@type": "Organization", "name": "Blurts 팀", "url": "https://blurts.app/ko/"}, "publisher": {"@type": "Organization", "name": "Blurts", "url": "https://blurts.app/ko/"}, "inLanguage": "ko", "articleSection": "비교"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://blurts.app/ko/"}, {"@type": "ListItem", "position": 2, "name": "블로그", "item": "https://blurts.app/ko/blog/"}, {"@type": "ListItem", "position": 3, "name": "Blurts와 Google Tasks 비교: Google 작업 흐름을 유지하면서 생각 기록하기", "item": "https://blurts.app/ko/blog/blurts-vs-google-tasks.html"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Gemini로 Google Tasks 할 일을 만들 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. Google은 연결 및 계정 요구 사항에 따라 Gemini로 Tasks를 생성, 수정, 확인하는 방법을 안내해요. 이는 비교에 포함되는 정식 방법이며, 지원되지 않는 우회 방법이 아니에요."}}, {"@type": "Question", "name": "Blurts가 Google Calendar를 대체하나요?", "acceptedAnswer": {"@type": "Answer", "text": "이 글은 할 일 기록을 평가해요. 음성 기록 앱이 일정 관리나 Google Tasks의 모든 기능을 대체한다고 가정하지 말고, 구체적으로 지원되는 기능을 확인하세요."}}, {"@type": "Question", "name": "기존 Google Tasks 사용자에게 가장 유용한 시험 방법은 무엇인가요?", "acceptedAnswer": {"@type": "Answer", "text": "현재 목록을 유지하세요. Gmail에서 시작된 할 일과 책상 밖에서 떠올라 기록한 여러 생각을 비교한 뒤, 결과 할 일이 각각 어디에 나타나고 얼마나 손질해야 하는지 살펴보세요."}}]}</script>
@@ -60,7 +59,7 @@ function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.key
 <div class="menu-links"><a href="/ko/use-cases/">활용 사례</a> <a href="/ko/features/#integrations">연동</a> <a href="/ko/blog/#voice">음성 입력 가이드</a> <a href="/ko/blog/#groceries">장보기 목록</a> <a href="/ko/blog/#focus">집중과 주의</a> <a href="/ko/blog/#alternatives">대체 앱</a> <a href="/ko/blog/#brain">뇌와 행동</a> <a href="/ko/blog/#guides">실용 가이드</a> <a href="/ko/#how">사용 방법</a> <a href="/ko/#lang">언어</a> <a href="/ko/#price">요금</a> <a href="/ko/#qs">질문</a></div>
 </details>
 </div>
-<a class="site-cta" href="/ko/#start" onclick="gtag(&#x27;event&#x27;,&#x27;click&#x27;,{event_category:&#x27;Nav&#x27;,event_label:&#x27;Get Blurts&#x27;});">Blurts 다운로드</a>
+<a class="site-cta" href="/ko/#start">Blurts 다운로드</a>
 </nav>
 </header>
 <main id="main" class="content-wrap">
@@ -254,9 +253,13 @@ function blurtsT(key,values){var text=window.BLURTS_STRINGS[key]||key;Object.key
 </section>
 <p class="sources">Blurts 팀이 작성했어요. 경쟁 제품의 세부 정보는 위의 공식 출처를 바탕으로 하며, 예시는 평가를 위한 제안이지 벤치마크 결과가 아니에요.</p>
 <div class="article-cta">
-<h2>지금 떠오른 생각 하나로 시작해 보세요.</h2>
+<h2>Blurts에서 음성 입력 사용해 보기</h2>
 <p>실제로 해야 하는 일 하나로 시작하세요. 결과를 확인하고 이 흐름이 일상에 맞는지 판단해 보세요.</p>
-<a href="/ko/#start">Blurts 다운로드</a>
+<p><a class="guide-link" data-product-link="voice-to-tasks" href="/ko/blog/voice-to-tasks.html">Blurts의 음성 입력 방법</a></p>
+<div class="store-choices">
+<a href="https://apps.apple.com/us/app/blurts-voice-to-any-task-app/id6759391044">App Store</a>
+<a href="https://play.google.com/store/apps/details?id=com.blurts.app">Google Play</a>
+</div>
 </div>
 </div>
 <aside class="article-toc" aria-label="이 페이지에서">

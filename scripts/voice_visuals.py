@@ -31,6 +31,27 @@ def mic():
             +path('M22 23L12 17M19 35H8M98 23L108 17M101 35H112','none',3))
 
 DRAWINGS = {
+    'slides':(rect(14,15,91,65,5,paper)+rect(10,11,99,10,4,blue)
+              +path('M59 80V87L45 101M59 87L73 101M27 35H49M27 46H41')
+              +path('M53 66V52H65V66M71 66V33H83V66',leaf)
+              +path('M76 89 79 75 100 54 110 64 89 85Z',gold)+path('M79 75 89 85M94 60 104 70')),
+    'shift':(path('M44 9A32 32 0 1 0 69 56A35 35 0 0 1 44 9Z',blue)
+             +path('M76 26H97L86 15M97 26 86 37M45 88H20L31 76M20 88 31 99','none',4)
+             +circle(82,76,18,gold)+path('M82 48V53M82 99V104M54 76H59M105 76H110M62 56 66 60M98 92 102 96M62 96 66 92M98 60 102 56')),
+    'keep':(rect(25,22,69,73,6,red)+path('M13 12H81V64L64 81H13Z',gold)
+            +path('M64 81V64H81Z',paper)+path('M26 28H65M26 40H56M26 52H47')
+            +circle(83,74,24,blue)+path('M70 74 79 83 96 64','none',5)),
+    'board':(rect(9,17,103,78,8,paper)+path('M9 34H112M43 34V94M77 34V94')
+             +rect(16,43,20,21,3,gold)+rect(16,70,20,15,3,red)+rect(50,43,20,27,3,blue)
+             +circle(94,55,12,leaf)+path('M88 55 93 60 101 50')),
+    'correct':(mic()+circle(86,75,24,paper)+path('M72 70H90A8 8 0 0 1 90 86H81M80 61 71 70 80 79','none',4)),
+    'phones':(rect(9,13,44,83,9,blue)+rect(15,23,32,58,3,paper)+circle(31,88,2,ink)
+              +rect(68,18,44,83,9,gold)+rect(74,28,32,58,3,paper)+circle(90,93,2,ink)
+              +path('M32 45H88L80 37M88 45 80 53M88 65H32L40 57M32 65 40 73','none',4)),
+    'speaker':(path('M22 53C22 20 98 20 98 53V73C98 107 22 107 22 73Z',blue)
+               +path('M30 39C39 25 81 25 90 39C87 56 33 56 30 39Z',paper)
+               +path('M50 41V37M57 44V34M64 42V36M71 40V38M39 19 32 12M59 15V6M80 19 87 12')
+               +''.join(circle(x,y,1,ink) for y in (62,72,82) for x in range(40,90,10))),
     'bike':wheel(32)+wheel(88)+path('M32 74L48 42L65 74H32L46 50H79L65 74M88 74L75 32H87Q94 32 90 41M39 40H54','none',4),
     'chair':path('M30 23Q50 10 81 16L84 45Q57 40 33 54Z',gold)+path('M33 54V92M84 45V84M55 67L52 100M95 60V93','none',5)+path('M33 54 84 45 98 59 55 70Z',red),
     'calendar':calendar()+clock(),

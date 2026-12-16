@@ -39,3 +39,12 @@ body.editorial{margin:0;background:var(--paper);color:var(--ink);font-family:var
 .editorial .site-brand{color:var(--ink)}.editorial .site-links a{color:var(--muted)}.editorial .site-links a:hover,.editorial .site-links a[aria-current=page]{color:var(--orange-text)}
 .screenshot img{width:300px;max-height:none;aspect-ratio:1206/2622;object-fit:contain}
 .screenshot-wide img{width:100%;aspect-ratio:auto;border-radius:4px}
+
+/* Separate the store links from the editorial content and let labels wrap. */
+.article-cta .store-choices{display:flex;flex-wrap:wrap;gap:12px}
+.article-cta .store-choices a{min-height:44px;display:inline-flex;align-items:center}
+.article-cta .store-choices a:is(:hover,:focus-visible){text-decoration:underline}
+.article-cta .guide-link{display:inline;color:inherit;font:inherit;background:none;text-decoration:underline;padding:0}
+.article-cta .guide-link:hover{text-decoration-thickness:2px}
+.article-cta h2{font-size:clamp(1.45rem,4vw,2rem);line-height:1.2}
+@media(max-width:480px){.article-cta{padding:20px}.article-cta .store-choices a{padding:10px 14px}}

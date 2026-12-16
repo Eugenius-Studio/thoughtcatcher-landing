@@ -58,6 +58,23 @@ Changes start in [voice.json](../content/seo/voice.json). Follow the [localizati
 
 The December 15 review covered 160 article pages and eight indexes at 320, 390, 768 and 1280 pixels. The comparison worksheet also passed at 901 pixels. The rendered text matched 2,720 draft fields. The full site check covered 784 pages and 760 sitemap URLs. The separate privacy and account review remains open.
 
+## Seven additional guides
+
+The new articles cover stopping mid-task, handing work to an early shift, Google Keep versus Tasks, Microsoft To Do versus Planner, Todoist Ramble corrections, Things with Android, and checking a HomePod shopping request on another iPhone. Each guide links its sources and contains an original illustrated prompt and a three-step practice checklist. The HomePod and Ramble guides identify their device checks as exercises before the first instruction. Keep these seven articles separate from the original twenty when comparing results.
+
+## Measurement
+
+The production loader in [analytics.js](../js/analytics.js) accepts only the exact live origin. Keep filtering historical reports by host because data collected by earlier builds remains in GA4. Run `node scripts/check-analytics.mjs` to test the event queue without sending events. Existing generic clicks and custom events can overlap.
+
+| Event | What it counts |
+|---|---|
+| `app_store_click` | A click to the Blurts listing on the App Store |
+| `google_play_click` | A click to the Blurts listing on Google Play |
+| `article_product_click` | A marked article link to a product guide or homepage, including related integration guides |
+| `get_blurts_click` | An internal jump to the homepage download section |
+
+Use event name and page path for attribution. The custom parameters include placement, page language and article slug where applicable. Use an event-filtered session count divided by landing sessions for a session rate. Store clicks measure outbound intent. Installs need separate evidence.
+
 ## After publication
 
 Check the homepage, an article from each group and a translated URL in Google Search Console. Once there is enough data, compare clicks and impressions by query and page over equal periods, split by language or market. Look for the homepage on broad product searches and individual guides on specific questions. If two pages repeatedly appear for the same question, inspect the snippets and the answers before creating another page. Track visits to the app stores separately from search clicks.
